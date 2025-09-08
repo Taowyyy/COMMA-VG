@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a black rectangle at the top displaying \"YOU'RE\" in green text. Below the black rectangle are six white buttons arranged in two columns and three rows. The buttons, from top to bottom and left to right, read \"WHAT\", \"UH UH\", \"UHHH\", \"YOUR\", \"WHAT?\", and \"NO\". At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner of the panel. I need to press the button that matches the text in the black rectangle.\npress_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"YOU'RE\" in step 1. Then, using that label, push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the black rectangle at the top displays \"YOU'RE\". The button that matches that text is \"YOUR\", which is the middle right button.\npress_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using \"YOUR\", push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the black rectangle at the top displays \"YOU'RE\". The button that matches that text is \"YOUR\", which is the middle right button. I need to press the button that matches the text in the black rectangle.\npress_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

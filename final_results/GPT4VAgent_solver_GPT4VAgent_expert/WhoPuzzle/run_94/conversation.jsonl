@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image displays a module with a display and six buttons arranged in two columns and three rows. The display at the top shows the word \"CEE\" in green letters. To the right of the display, there is a circular indicator that is unlit. Below the display, the six buttons are labeled with the following words from top to bottom, left to right: \"U\", \"WHAT\", \"PRESS\", \"YOU'RE\", \"SURE\", \"WHAT?\". At the bottom of the module, there is a timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\". \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Ask the solver to press the button labeled \"BOTTOM RIGHT\" and then tell me what that label is."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"WHAT?\" and tell me what the new display reads."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"WHAT?\" and tell me what the new display reads."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

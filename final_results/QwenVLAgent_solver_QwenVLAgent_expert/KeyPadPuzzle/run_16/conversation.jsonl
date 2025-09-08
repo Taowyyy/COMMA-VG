@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a different symbol. The symbols are: a capital letter 'A', a lowercase letter 'e', a lowercase letter 'k', and a lowercase letter 'n'. There is also a timer indicating 50:00 seconds left and a serial number '123456'. The expert cannot see the image, so I will describe it in detail.\n\nThe expert should now attempt to solve the puzzle based on the description provided."}
+{"from": "EXPERT", "value": "Thank you for the description. Based on the information provided, the expert should look for a column that contains all four symbols: 'A', 'e', 'k', and 'n'. The order of the symbols should be from top to bottom within that column. Once found, press the buttons in the order of the symbols they contain."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

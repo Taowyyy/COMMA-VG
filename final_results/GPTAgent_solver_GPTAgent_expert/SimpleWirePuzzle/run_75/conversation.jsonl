@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a bomb with four wires running from the left bar to the right bar:\n\n\u2022 Wire\u00a01: Blue, slanted down steeply  \n\u2022 Wire\u00a02: Yellow, slanted down less steeply (parallel to #1)  \n\u2022 Wire\u00a03: White, slanted down even more shallowly  \n\u2022 Wire\u00a04: Red, perfectly horizontal  \n\nSerial number ends in 6. Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the first wire (the blue one)."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

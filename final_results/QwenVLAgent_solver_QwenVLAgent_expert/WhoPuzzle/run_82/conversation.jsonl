@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "I see a screen with a message \"THEY'RE\" at the top, and six buttons below it labeled \"FIRST,\" \"BLANK,\" \"YOUR,\" \"YOU ARE,\" \"WHAT,\" and \"UHHH.\" There's also a timer showing \"Time Left: 50:00\" and a serial number \"123456.\" I need to arrange the buttons to form a coherent sentence. Let me think for a moment."}
+{"from": "EXPERT", "value": "Please read the label of the \"FIRST\" button."}
+{"from": "SOLVER", "value": "The label on the \"FIRST\" button is \"FIRST.\""}
+{"from": "EXPERT", "value": "Using the label \"FIRST,\" push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have successfully arranged the buttons to form the sentence \"THEY'RE FIRST.\" Please proceed to the next step in the puzzle."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have completed the first part of the puzzle. Please provide the next set of instructions or any additional information needed to solve the remaining parts."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

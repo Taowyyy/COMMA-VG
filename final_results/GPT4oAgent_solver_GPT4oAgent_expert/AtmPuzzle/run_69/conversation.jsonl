@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface from COMMA Bank. The screen displays a welcome message and prompts the user to select a transaction type, with options for \"Deposit\" and \"Withdrawal.\" The current selection is \"Deposit,\" indicated by an arrow pointing to it. There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The time left is 50:00, and the serial number is 135790.\n\nI need to select \"Withdrawal\" and then enter the PIN number 7523.\n\npress_down_arrow\npress_enter\npress_7\npress_5\npress_2\npress_3\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please provide the current balance displayed on the screen."}
+{"from": "SOLVER", "value": "The current balance displayed on the screen is $642. The screen prompts to enter the amount for withdrawal or to go back. What amount should I enter for withdrawal?"}
+{"from": "EXPERT", "value": "Enter $300 for withdrawal."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

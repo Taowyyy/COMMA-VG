@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a grid of buttons. The top-left button has the word \"HOLD\" on it, the top-right button has a circle, the middle-left button has the word \"MIDDLE,\" the middle-right button has the word \"DONE,\" the bottom-left button has the word \"YOU,\" the bottom-right button has the word \"YES,\" and the bottom-middle button has the word \"UH UH.\" The top of the interface has the word \"THERE\" in green. Below the grid, there is a status bar showing \"Time Left: 50:00\" and \"Serial Number: 123456.\"\n\nTo solve the puzzle, I will press the top-left button.\n\npress_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the top-left button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the top-right button."}
+{"from": "SOLVER", "value": "press_middle_left_button\npress_middle_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

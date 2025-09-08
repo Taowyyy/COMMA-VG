@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The puzzle displays a screen with a message \"THEY'RE\" in green text at the top. Below the message, there are six buttons labeled \"UHHH,\" \"UR,\" \"RIGHT,\" \"FIRST,\" \"NO,\" and \"YES.\" At the bottom, there is a timer showing \"Time Left: 50:00\" and a serial number \"123456.\""}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"UHHH\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

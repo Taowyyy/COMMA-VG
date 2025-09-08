@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see five wires in this order from top (wire\u00a01) to bottom (wire\u00a05):  \n- Blue  \n- Blue  \n- Black  \n- White  \n- Red  \n\nSerial number ends in 6. What rule should I use to decide which wire to cut?"}
+{"from": "EXPERT", "value": "Follow the 5\u2011wire procedure:\n\n1. Last wire isn\u2019t black \u2192 skip rule\u00a01.  \n2. You have exactly one red but zero yellow \u2192 skip rule\u00a02.  \n3. You do have a black wire \u2192 skip rule\u00a03.  \n4. No other rules apply, so cut wire\u00a01."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

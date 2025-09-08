@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "The puzzle consists of five white boxes arranged in a row, each containing a letter. The letters are W, R, J, S, and E. There are arrows pointing up and down on the sides of the boxes, indicating that the letters can be moved up or down. The \"SUBMIT\" button is located at the bottom center. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. Please describe the current arrangement of the letters in the boxes."}
+{"from": "SOLVER", "value": "The current arrangement is W, R, J, S, and E from left to right."}
+{"from": "EXPERT", "value": "Great, let's start. Please move the letter 'W' up one box."}
+{"from": "SOLVER", "value": "up_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Now, move the letter 'R' down one box."}
+{"from": "SOLVER", "value": "down_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Continue to cycle through the letters and their positions until you find the correct combination that matches a password from the list. Remember, only one combination will work."}
+{"from": "SOLVER", "value": "down_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Keep going through the cycles and positions until you find the right match. Good luck!"}
+{"from": "SOLVER", "value": "down_button_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

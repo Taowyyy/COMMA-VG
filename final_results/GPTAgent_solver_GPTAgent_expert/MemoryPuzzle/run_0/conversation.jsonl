@@ -1,0 +1,28 @@
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The module has reset to Stage\u00a01. Remember: if the display is 1, you must press the button in the second position. What number does the display now show?"}
+{"from": "SOLVER", "value": "The display is showing 4."}
+{"from": "EXPERT", "value": "Press the fourth button (stage\u00a01). What label did you read on that button?"}
+{"from": "SOLVER", "value": "4"}
+{"from": "EXPERT", "value": "We\u2019re now at Stage\u00a02. What number does the display show?"}
+{"from": "SOLVER", "value": "The display is showing 4."}
+{"from": "EXPERT", "value": "Press the fourth button. What label did you read on it?"}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "We\u2019re now at Stage\u00a03. What number does the display show?"}
+{"from": "SOLVER", "value": "The display is showing 4."}
+{"from": "EXPERT", "value": "Press the button labeled \u201c4.\u201d Then tell me its position and label as you press it."}
+{"from": "SOLVER", "value": "press_4  \nPosition 4, Label 4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "We\u2019re now at Stage\u00a04. What number does the display show?"}
+{"from": "SOLVER", "value": "The display is showing 3."}
+{"from": "EXPERT", "value": "Press the button in the same position you used in Stage\u00a02 (position\u00a04). Then tell me its label."}
+{"from": "SOLVER", "value": "press_4  \nLabel 4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "We\u2019re now at Stage\u00a05. What number does the display show?"}
+{"from": "SOLVER", "value": "The display is showing 4."}
+{"from": "EXPERT", "value": "Press the button labeled \u201c4.\u201d"}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.2"}

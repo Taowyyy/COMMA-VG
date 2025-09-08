@@ -1,0 +1,24 @@
+{"from": "SOLVER", "value": "I see a module with five letter slots currently showing \u201cV\u00a0P\u00a0U\u00a0K\u00a0D,\u201d each slot having up/down arrows to cycle through A\u2013Z, and a \u201cSUBMIT\u201d button beneath. At the bottom it reads \u201cTime Left: 100:00\u201d and \u201cSerial Number: 123456.\u201d It looks exactly like the Password module from Keep Talking and Nobody Explodes. Which valid password word should I spell out?"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please press an arrow on each slot and tell me the three letters it cycles through. For example, \u201cSlot\u00a01: U, V, W; Slot\u00a02: O, P, Q; \u2026\u201d Once I have each trio, I\u2019ll filter the list and give you the exact password."}
+{"from": "SOLVER", "value": "up_button_1\ndown_button_1\nup_button_2\ndown_button_2\nup_button_3\ndown_button_3\nup_button_4\ndown_button_4\nup_button_5\ndown_button_5"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "After each press, read out the three letters you see in that slot (previous, current, next). For example:  \nSlot\u00a01: U,\u00a0V,\u00a0W  \nSlot\u00a02: O,\u00a0P,\u00a0Q  \n\u2026and so on for slots\u00a03,\u00a04,\u00a05.  \nList them all and I\u2019ll filter the word list."}
+{"from": "SOLVER", "value": "Slot 1: U, V, W  \nSlot 2: O, P, Q  \nSlot 3: T, U, V  \nSlot 4: J, K, L  \nSlot 5: C, D, E"}
+{"from": "EXPERT", "value": "Only \u201cwould\u201d fits. Set the slots to W\u00a0O\u00a0U\u00a0L\u00a0D and then press SUBMIT."}
+{"from": "SOLVER", "value": "up_button_1\ndown_button_2\nup_button_4\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

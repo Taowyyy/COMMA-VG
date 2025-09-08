@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons arranged in a square, each button has a different symbol on it. The top left button has a symbol that looks like a smiley face with a closed eye and a tongue sticking out. The top right button has a symbol resembling an \"@\" sign. The bottom left button has a symbol similar to the top left one but with the tongue on the right side and the eye open. The bottom right button has a symbol that looks like a female gender sign (a circle with a small cross extending down).\n\nThere is a timer at the bottom of the panel that reads \"Time Left: 50:00\" and a serial number \"Serial Number: 135790\". At the top right corner outside the panel, there is a small circle which could be a light or indicator of some sort.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the buttons in this order: Smiley face with tongue on the right and eye open, smiley face with closed eye and tongue sticking out, female gender sign, and then the \"@\" symbol."}
+{"from": "SOLVER", "value": "press_bottom_left_button\npress_top_left_button\npress_bottom_right_button\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

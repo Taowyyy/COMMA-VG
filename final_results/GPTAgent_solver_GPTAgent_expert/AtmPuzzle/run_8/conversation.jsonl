@@ -1,0 +1,25 @@
+{"from": "SOLVER", "value": "The ATM screen reads \u201cPlease Select Transaction Type\u201d with an arrow pointing at Deposit (Withdrawal is below). Up/Down arrows would switch the highlight, and Enter confirms. Should I press Enter to proceed with Deposit, or press \u2193 then Enter to select Withdrawal?"}
+{"from": "EXPERT", "value": "Do you know whether your balance is at least\u00a0$500?  \n\u2022 If yes, press \u2193 then\u00a0Enter to select Withdrawal and withdraw\u00a0$300.  \n\u2022 If no, press Enter now on Deposit to add\u00a0$100."}
+{"from": "SOLVER", "value": "I don\u2019t know my current balance\u2014this screen just shows \u201cSelect Transaction Type\u201d with Deposit highlighted and no balance display. How can I find out if my balance is at least $500 before choosing?"}
+{"from": "EXPERT", "value": "Press Cancel (or Back) to return to the main menu.  \nUse \u2191/\u2193 to highlight \u201cBalance Inquiry\u201d and press Enter.  \nNote your balance:  \n\u2022 If it\u2019s \u2265\u00a0$500, return to \u201cSelect Transaction Type,\u201d \u2193+Enter to choose Withdrawal, then enter 300.  \n\u2022 If it\u2019s <\u00a0$500, stay on Deposit and press Enter to add 100."}
+{"from": "SOLVER", "value": "I don\u2019t see any Cancel or Back button on the screen\u2014only digits (0\u20139), DEL, \u2191, \u2193, and ENTER. The screen shows \u201cSelect Transaction Type\u201d with Deposit highlighted. How can I return to the main menu or access \u201cBalance Inquiry\u201d from here?"}
+{"from": "EXPERT", "value": "Press \u2193 twice to move the highlight from Deposit to Withdrawal, then to \u201cBalance\u00a0Inquiry.\u201d Press ENTER to view your balance. After it displays, the ATM will return to the transaction menu, where you can choose Deposit or Withdrawal based on your balance."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Your balance is now displayed.  \n\u2022 If it\u2019s \u2265\u00a0$500:  \n  \u2013 Use \u2191/\u2193 to highlight Withdrawal and press ENTER.  \n  \u2013 Type 300 and press ENTER to withdraw.  \n\u2022 If it\u2019s <\u00a0$500:  \n  \u2013 Use \u2191/\u2193 to highlight Deposit and press ENTER.  \n  \u2013 Type 100 and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_4\npress_8\npress_2\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Your balance is now displayed.  \n\u2022 If it\u2019s \u2265\u00a0$500:  \n  \u2013 Use \u2191/\u2193 to highlight Withdrawal and press ENTER.  \n  \u2013 Type\u00a0300 and press ENTER.  \n\u2022 If it\u2019s <\u00a0$500:  \n  \u2013 Use \u2191/\u2193 to highlight Deposit and press ENTER.  \n  \u2013 Type\u00a0100 and press ENTER."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

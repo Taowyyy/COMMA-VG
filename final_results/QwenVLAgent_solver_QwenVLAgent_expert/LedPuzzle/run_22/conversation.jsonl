@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four squares labeled B, R, Q, and P. There is also a circle on the right side of the image. The stage is 1, and there is a time left of 50:00. The serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The letters B, R, Q, and P correspond to the numbers 1, 15, 16, and 17, respectively. The current stage's multiplier is 2. Calculate the regular value of the letter on the diagonally opposite button for each letter, multiply by 2, and take the result modulo 26. Press the correct button for each stage."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Press the button with the letter that corresponds to the regular value of the letter on the diagonally opposite button for each stage, multiplied by 2 and taken modulo 26. Continue until the module is disarmed."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct. Press the button with the letter that corresponds to the regular value of the letter on the diagonally opposite button for each stage, multiplied by 2 and taken modulo 26. Continue until the module is disarmed."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct. Press the button with the letter that corresponds to the regular value of the letter on the diagonally opposite button for each stage, multiplied by 2 and taken modulo 26. Continue until the module is disarmed."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct. Press the button with the letter that corresponds to the regular value of the letter on the diagonally opposite button for each stage, multiplied by 2 and taken modulo 26. Continue until the module is disarmed."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.75"}

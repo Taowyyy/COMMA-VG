@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "I see a display with the word \"THERE\" and six buttons labeled \"OKAY,\" \"LEFT,\" \"YOU,\" \"HOLD,\" \"YES,\" and \"UHHH.\" The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button."}
+{"from": "SOLVER", "value": "The bottom right button is labeled \"UHHH.\" Which button should I press?"}
+{"from": "EXPERT", "value": "Press the button labeled \"READY.\""}
+{"from": "SOLVER", "value": "None of the buttons are labeled \"READY.\" What should I do?"}
+{"from": "EXPERT", "value": "Press the button labeled \"LEFT.\""}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

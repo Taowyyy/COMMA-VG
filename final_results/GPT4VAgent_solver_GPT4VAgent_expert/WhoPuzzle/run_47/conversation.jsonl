@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image displays a module with a display and six buttons arranged in two columns and three rows. The display reads \"HOLD ON\" in green letters. To the right of the display is a small circular indicator that is not illuminated. Below the display and indicator are the six buttons, each with a word on them. From top to bottom, left to right, the words are: \"WHAT,\" \"UR,\" \"READY,\" \"BLANK,\" \"UHHH,\" \"LIKE.\" At the bottom of the module, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790.\" The background of the module is gray, and the buttons are white with black text.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button labeled \"WHAT.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, read the label of the bottom right button and tell me what it says."}
+{"from": "SOLVER", "value": "The label on the bottom right button says \"LIKE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU'RE.\""}
+{"from": "SOLVER", "value": "The button labeled \"YOU'RE\" is not visible in the current configuration. The available buttons are \"WHAT,\" \"UR,\" \"READY,\" \"BLANK,\" \"UHHH,\" and \"LIKE.\" Please advise on the next step based on the available information."}
+{"from": "EXPERT", "value": "Press the button labeled \"UH HUH.\""}
+{"from": "SOLVER", "value": "The button labeled \"UH HUH\" is not visible in the current configuration. The available buttons are \"WHAT,\" \"UR,\" \"READY,\" \"BLANK,\" \"UHHH,\" and \"LIKE.\" Please advise on the next step based on the available information."}
+{"from": "EXPERT", "value": "Press the button labeled \"NEXT.\""}
+{"from": "SOLVER", "value": "The button labeled \"NEXT\" is not visible in the current configuration. The available buttons are \"WHAT,\" \"UR,\" \"READY,\" \"BLANK,\" \"UHHH,\" and \"LIKE.\" Please advise on the next step based on the available information."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

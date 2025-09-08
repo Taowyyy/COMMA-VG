@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with six wires of different colors (blue, black, yellow, white, blue, and black) running from one side to another. There are five buttons labeled \"CUT\" positioned above each wire. The time left is 50:00, and the serial number is 123456. The expert should be able to solve this puzzle by cutting the wires in the correct order to complete the puzzle."}
+{"from": "EXPERT", "value": "Cut the fourth wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Cut the fourth wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Cut the fourth wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

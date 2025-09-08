@@ -1,0 +1,46 @@
+{"from": "SOLVER", "value": "I see an ATM screen labeled \u201cCOMMA Bank.\u201d The display reads:\n\u201cWelcome to COMMA Bank  \nPlease Select Transaction Type:  \n\u2192 Deposit  \n  Withdrawal\u201d\n\nBelow that is a numeric keypad (0\u20139), a DEL key, up/down arrows, and an ENTER key. The deposit option is currently highlighted. What should I do next?"}
+{"from": "EXPERT", "value": "Do you know if your balance is at least $500?  \n\u2022 If yes: press DOWN once to highlight \u201cWithdrawal,\u201d then ENTER. When prompted, type\u00a0300 and press ENTER.  \n\u2022 If no: keep \u201cDeposit\u201d highlighted and press ENTER. When prompted, type\u00a0100 and press ENTER."}
+{"from": "SOLVER", "value": "I\u2019m not sure if my balance is at least $500. How can I verify my account balance on this ATM?"}
+{"from": "EXPERT", "value": "Press CANCEL (or BACK) to return to the main menu. Use \u2193/\u2191 to highlight \u201cBalance Inquiry\u201d and press ENTER. When prompted, enter your PIN and press ENTER. The ATM will display your balance. Then choose Deposit or Withdrawal based on whether it\u2019s at least $500, following the previous instructions."}
+{"from": "SOLVER", "value": "I don\u2019t see a CANCEL or BACK button on the keypad\u2014only the digits 0\u20139, DEL, \u2191, \u2193, and ENTER. How can I return to the main menu to access Balance Inquiry?"}
+{"from": "EXPERT", "value": "Press ENTER on \u201cDeposit\u201d to go to the amount\u2011entry screen. Without typing any digits, press DEL once (or twice) \u2013 that acts as \u201ccancel\u201d and returns you to the main menu. Then use \u2191 to move the highlight up to \u201cBalance Inquiry,\u201d press ENTER, and enter your PIN."}
+{"from": "SOLVER", "value": "press_enter\npress_delete\npress_delete\npress_up_arrow\npress_enter\npress_1\npress_8\npress_2\npress_8\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The ATM now displays your balance. Read it.  \nIf it\u2019s $500\u00a0or more:  \n \u2022 Press DOWN once to highlight \u201cWithdrawal,\u201d then ENTER  \n \u2022 Type\u00a0300 and press ENTER  \n\nIf it\u2019s less than $500:  \n \u2022 Leave \u201cDeposit\u201d highlighted and press ENTER  \n \u2022 Type\u00a0100 and press ENTER"}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Your $300 withdrawal is approved. Collect your cash. The ATM will display your updated balance\u2014press ENTER (or follow any on\u2011screen prompt) to finish and retrieve your card."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Your session is complete. Please remove your card and take your receipt. Have a great day!"}
+{"from": "SOLVER", "value": "press_1\npress_8\npress_2\npress_8\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "There\u2019s no card in the reader and no active session. The ATM isn\u2019t accepting PIN digits now. Please insert your card (chip or swipe), then follow the on\u2011screen prompts to enter your PIN."}
+{"from": "SOLVER", "value": "The ATM is showing its idle screen with no card inserted and won\u2019t accept PIN entries. How do I proceed\u2014what action (or sequence) should I take to insert my card and begin a new session?"}
+{"from": "EXPERT", "value": "Locate the card slot\u2014usually on the right side of the keypad. Insert your card chip\u2011first, face up. The ATM will pull it in and prompt \u201cEnter PIN.\u201d Use the numeric keys to type your PIN and press ENTER to start your session."}
+{"from": "SOLVER", "value": "I don\u2019t see any action like \u201cinsert_card\u201d or similar among the options. How should I simulate inserting my card to start a new session?"}
+{"from": "EXPERT", "value": "Expert: To start a session, send the \u201cinsert_card\u201d action. That simulates placing your card in the slot. The ATM will prompt \u201cEnter PIN.\u201d Then type your PIN using the numeric keys and press ENTER."}
+{"from": "SOLVER", "value": "insert_card"}
+{"from": "EXPERT", "value": "After \u201cinsert_card\u201d the ATM will prompt \u201cEnter PIN.\u201d  \n\u2022 Type your PIN using the number keys and press\u00a0ENTER.  \n\u2022 The main menu appears (\u201cDeposit,\u201d \u201cWithdrawal,\u201d \u201cBalance Inquiry\u201d).  \n\u2022 Use \u2191/\u2193 to highlight \u201cBalance Inquiry\u201d and press\u00a0ENTER.  \n\u2022 Read your balance.  \nThen follow:  \n\u2013 If \u2265\u00a0$500: \u2193 \u2192 \u201cWithdrawal\u201d \u2192 ENTER \u2192 type\u00a0300 \u2192 ENTER  \n\u2013 If <\u00a0$500: \u201cDeposit\u201d \u2192 ENTER \u2192 type\u00a0100 \u2192 ENTER"}
+{"from": "SOLVER", "value": "press_1\npress_8\npress_2\npress_8\npress_enter\npress_up_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

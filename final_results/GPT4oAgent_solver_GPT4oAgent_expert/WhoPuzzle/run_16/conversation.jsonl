@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The display shows the word \"THEY'RE\" in green text. There are six buttons below it with the following labels:\n- Top left: NO\n- Top right: UH UH\n- Middle left: YOU ARE\n- Middle right: YOU'RE\n- Bottom left: WHAT?\n- Bottom right: UHHH\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom left button (\"WHAT?\"). \n\nNow, press the first button in this list: \n- YOU\n- HOLD\n- YOU'RE\n- YOUR\n- U\n- DONE\n- UH UH\n- LIKE\n- YOU ARE\n- UH HUH\n- UR\n- NEXT\n- WHAT?\n- SURE"}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The middle left button label is \"YOU ARE.\" Press the first button in this list:\n\n- YOUR\n- NEXT\n- LIKE\n- UH HUH\n- WHAT?\n- DONE\n- UH UH\n- HOLD\n- YOU\n- U\n- YOU'RE\n- SURE\n- UR\n- YOU ARE\n\nSo, press the button labeled \"YOUR.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The top left button label is \"NO.\" Press the first button in this list:\n\n- BLANK\n- UHHH\n- WAIT\n- FIRST\n- WHAT\n- READY\n- RIGHT\n- YES\n- NOTHING\n- LEFT\n- PRESS\n- OKAY\n- NO\n- MIDDLE\n\nSo, press the button labeled \"BLANK.\""}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

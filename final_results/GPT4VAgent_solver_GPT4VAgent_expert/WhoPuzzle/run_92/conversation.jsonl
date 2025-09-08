@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"READ\" in green text. Below the display, there are six buttons arranged in two columns and three rows. The labels on the buttons from top to bottom, left to right are: \"RIGHT\", \"MIDDLE\", \"UH HUH\", \"PRESS\", \"UHHH\", \"LEFT\". There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Read the label of the middle right button and tell me what it says."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"RIGHT\"."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons arranged in a square, each button has a different symbol on it. The top left button has a symbol that looks like an \"@\" sign with extra loops. The top right button has a symbol resembling a smiley face with a tongue sticking out. The bottom left button has a symbol that looks like a \"C\" with a dot in the middle. The bottom right button has a star symbol. Above the square of buttons, there is a timer showing \"Time Left: 50:00\" and a \"Serial Number: 135790\". There is also a small circle at the top right corner outside of the square. \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the buttons in this order: the \"C\" with a dot in the middle, the \"@\" sign with extra loops, the star symbol, and then the smiley face with the tongue sticking out."}
+{"from": "SOLVER", "value": "press_bottom_left_button\n\\npress_top_left_button\n\\npress_bottom_right_button\n\\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

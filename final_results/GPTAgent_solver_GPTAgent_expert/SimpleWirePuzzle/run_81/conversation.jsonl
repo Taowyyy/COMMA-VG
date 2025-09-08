@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I\u2019m looking at a module with three wires connecting the left and right rails:\n\n\u2022 Wire 1 (top): black, slanted downwards from left to right  \n\u2022 Wire 2 (middle): white, slanted downwards from left to right (less steep than the top)  \n\u2022 Wire 3 (bottom): black, horizontal  \n\nThe serial number ends in 6 (even). Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the second (middle) wire."}
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The display shows the word \"CEE\" in green text. There are six buttons with the following labels:\n- Top left: RIGHT\n- Top right: UH UH\n- Middle left: HOLD\n- Middle right: NOTHING\n- Bottom left: WHAT\n- Bottom right: UH HUH\n\nExpert, which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"UH HUH\") and use it to determine which button to press. \n\nFor \"UH HUH,\" press the first button that appears in this list: UH HUH, YOUR, YOU ARE, YOU, DONE, HOLD, UH UH, NEXT, SURE, LIKE, YOU'RE, UR, U, WHAT?\n\nSo, press the \"UH HUH\" button."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,38 @@
+{"from": "SOLVER", "value": "I see a bank interface saying COMMA Bank. There are also 2 options for deposit/withdrawal"}
+{"from": "EXPERT", "value": "Use the up or down buttons to navigate to the \"Balance Inquiry\" option and press ENTER. Check your balance. If it's $500 or more, navigate to \"Withdraw\" and select it. Enter $300 and submit. If it's less than $500, navigate to \"Deposit\" and select it. Enter $100 and submit."}
+{"from": "SOLVER", "value": "There are only deposit/withdraw options"}
+{"from": "EXPERT", "value": "Navigate to \"Withdraw\" and select it. If your balance is $500 or more, enter $300 and submit. If your balance is less than $500, navigate to \"Deposit\" and select it. Enter $100 and submit."}
+{"from": "SOLVER", "value": "press_down_arrow\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please check your balance. If it's $500 or more, enter $300 and submit. If it's less than $500, navigate to \"Deposit\" and select it. Enter $100 and submit."}
+{"from": "SOLVER", "value": "It wants me to enter my PIN"}
+{"from": "EXPERT", "value": "Enter your PIN and press ENTER. Once you've accessed your account, proceed with the instructions based on your balance: if $500 or more, withdraw $300; if less than $500, deposit $100."}
+{"from": "SOLVER", "value": "press_6\\npress_2\\npress_6\\npress_6\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it's $500 or more, enter $300 and submit to withdraw. If it's less than $500, navigate to \"Deposit\" and select it. Enter $100 and submit."}
+{"from": "SOLVER", "value": "press_down_arrow\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it's $500 or more, enter $300 and submit to withdraw. If it's less than $500, navigate to \"Deposit\" and select it. Enter $100 and submit."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please confirm your balance. If it's $500 or more, enter $300 and press ENTER to withdraw. If it's less than $500, navigate to \"Deposit\" and select it. Enter $100 and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_6\\npress_2\\npress_6\\npress_6\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "If your balance is $500 or more, enter $300 and press ENTER to withdraw. If your balance is less than $500, navigate to \"Deposit\" and select it. Enter $100 and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_1\\npress_0\\npress_0\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

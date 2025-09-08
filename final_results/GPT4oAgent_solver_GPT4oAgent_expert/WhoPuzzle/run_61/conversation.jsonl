@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the word \"NOTHING\" and six buttons labeled \"WHAT,\" \"UHHH,\" \"LEFT,\" \"READY,\" \"YOU ARE,\" and \"UR.\" Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the middle left button and tell me what it says."}
+{"from": "SOLVER", "value": "The middle left button says \"LEFT.\""}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: \"RIGHT,\" \"LEFT,\" \"FIRST,\" \"NO,\" \"MIDDLE,\" \"YES,\" \"BLANK,\" \"WHAT,\" \"UHHH,\" \"WAIT,\" \"PRESS,\" \"READY,\" \"OKAY,\" \"NOTHING.\""}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

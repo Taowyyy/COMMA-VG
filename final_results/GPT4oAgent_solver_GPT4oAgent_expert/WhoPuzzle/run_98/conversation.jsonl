@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the word \"RED\" in green text. Below the display, there are six buttons with the following labels:\n\nTop left: NOTHING\nTop right: OKAY\nMiddle left: NEXT\nMiddle right: DONE\nBottom left: FIRST\nBottom right: WHAT?\n\nExpert, what should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the \"Middle Right\" button. What does it say?"}
+{"from": "SOLVER", "value": "The \"Middle Right\" button says \"DONE\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: SURE, UH HUH, NEXT, WHAT?, YOUR, UR, YOU'RE, HOLD, LIKE, YOU, U, YOU ARE, UH UH, DONE."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

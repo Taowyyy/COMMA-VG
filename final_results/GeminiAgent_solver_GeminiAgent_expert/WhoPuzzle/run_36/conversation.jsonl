@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a gray screen with a black rectangle at the top displaying \"YOU'RE\" in green text. Below that are six white buttons arranged in two columns and three rows. The buttons from top to bottom and left to right read \"YOUR\", \"BLANK\", \"SURE\", \"READY\", \"WAIT\", and \"YES\". There is a circle in the top right corner of the screen. At the bottom of the screen, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to press the button that matches the text in the black rectangle. I should press the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Read the label of the button in the top left position.\n"}
+{"from": "SOLVER", "value": "The top left button says \"YOUR\". The black rectangle says \"YOU'RE\". I need to press the button that matches the text in the black rectangle. I should press the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using \"YOU'RE\", push the first button in its list.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The black rectangle says \"YOU'RE\". The first button in the list of buttons is \"YOUR\". I should press the button that matches the text in the black rectangle. I should press the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

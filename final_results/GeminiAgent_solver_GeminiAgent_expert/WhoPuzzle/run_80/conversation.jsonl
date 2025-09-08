@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a gray rectangle with a black rectangle at the top containing the word \"THERE\" in green. Below that are six white buttons arranged in two columns of three. The buttons from top to bottom and left to right read \"WHAT\", \"WAIT\", \"OKAY\", \"BLANK\", \"LEFT\", and \"YOU\". In the top right corner of the gray rectangle is a small circle. At the bottom of the gray rectangle is the text \"Time Left: 100:00\" and \"Serial Number: 123456\". I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"THERE\" in step 1. Then, using that label, push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the label of the button indicated by \"THERE\" is \"LEFT\". So I should press the \"LEFT\" button.\npress_bottom_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "No, using \"LEFT\" from step 1, push the first button in its corresponding list from step 2.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The label of the button indicated by \"THERE\" is \"LEFT\". The first button in the list corresponding to \"LEFT\" is \"WHAT\". So I should press the \"WHAT\" button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "No, the first button in the list corresponding to \"LEFT\" is \"RIGHT\". Push the \"RIGHT\" button.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The label of the button indicated by \"THERE\" is \"LEFT\". The first button in the list corresponding to \"LEFT\" is \"RIGHT\". So I should press the \"WAIT\" button.\npress_top_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

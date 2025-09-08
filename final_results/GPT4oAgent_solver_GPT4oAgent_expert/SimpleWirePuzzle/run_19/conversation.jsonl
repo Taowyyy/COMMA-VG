@@ -1,0 +1,5 @@
+{"from": "SOLVER", "value": "I see a panel with six wires of different colors. From top to bottom, the wires are yellow, white, black, red, white, and blue. The serial number is 135790. Which wires should I cut?"}
+{"from": "EXPERT", "value": "Since there is exactly one yellow wire and more than one white wire, cut the fourth wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

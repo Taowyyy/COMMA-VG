@@ -1,0 +1,36 @@
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Which option is highlighted now, and what does the screen show after your ENTER press? I need the current menu choice to know whether to select Withdraw or Deposit."}
+{"from": "SOLVER", "value": "The screen title reads \u201cMaking a Deposit\u2026\u201d. Below are two options:\n\u2022 Enter your PIN\u2003\u2190 this is highlighted (indicated by the arrow)\n\u2022 Go Back (unhighlighted)"}
+{"from": "EXPERT", "value": "Use \u2193 to highlight \u201cGo Back,\u201d then press ENTER to return to the main menu. Next, navigate to \u201cAccount Info\u201d \u2192 \u201cCheck Balance.\u201d After you see whether your balance is at least $500, tell me \u201c\u2265500\u201d or \u201c<500\u201d (don\u2019t state the exact amount), and I\u2019ll guide you to Withdraw or Deposit."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_down_arrow\npress_down_arrow\npress_enter\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What does the Check\u00a0Balance screen show? Please answer \u201c\u2265500\u201d or \u201c<500\u201d (no exact amount)."}
+{"from": "SOLVER", "value": "I\u2019m still on the Account Info menu. It shows:\n\n \u2022 Check Balance  (highlighted)  \n \u2022 Transaction History  \n\nPressing ENTER on \u201cCheck Balance\u201d just returns me to this menu\u2014I haven\u2019t seen any dollar amount. How do I actually view my balance so I can tell you \u201c\u2265500\u201d or \u201c<500\u201d?"}
+{"from": "EXPERT", "value": "After selecting \u201cCheck\u00a0Balance,\u201d the screen will prompt you to enter your PIN. Type your PIN (it will display as asterisks), then press ENTER. The next screen will show your balance. Then tell me \u201c\u2265500\u201d or \u201c<500.\u201d"}
+{"from": "SOLVER", "value": "press_5\npress_7\npress_6\npress_3\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The screen will now display your balance. Please tell me \u201c\u2265500\u201d or \u201c<500\u201d (do not give the exact amount), and I\u2019ll guide you to withdraw $300 if you have \u2265$500, or deposit $100 if you have <\u2009$500."}
+{"from": "SOLVER", "value": "\u2265500"}
+{"from": "EXPERT", "value": "Use \u2193 to highlight \u201cGo Back,\u201d then press ENTER to return to the main menu.  \nNext, \u2193 to \u201cWithdraw,\u201d press ENTER.  \nEnter 300 when prompted, press ENTER, then press ENTER again to confirm the $300 withdrawal."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_down_arrow\npress_enter\npress_3\npress_0\npress_0\npress_enter\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

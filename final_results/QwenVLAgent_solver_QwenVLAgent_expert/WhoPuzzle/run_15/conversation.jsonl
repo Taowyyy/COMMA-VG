@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The puzzle interface shows a screen with the word \"SEE\" displayed at the top. Below the screen, there are six buttons labeled \"LEFT,\" \"YOU ARE,\" \"RIGHT,\" \"UR,\" \"HOLD,\" and \"BLANK.\" At the bottom of the interface, there is a timer showing \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\""}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"LEFT\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using the label \"LEFT,\" push the first button that appears in its corresponding list: \"LEFT.\""}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

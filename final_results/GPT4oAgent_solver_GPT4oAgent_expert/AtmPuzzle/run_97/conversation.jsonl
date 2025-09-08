@@ -1,0 +1,45 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- A screen displaying \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to \"Deposit\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an ENTER button, and a DELETE button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to select the transaction type and then enter the PIN number 5752.\n\nEXPERT: The screen shows an ATM interface asking to select a transaction type with options \"Deposit\" and \"Withdrawal\". The arrow is currently pointing to \"Deposit\". How should I proceed to select \"Withdrawal\" and enter the PIN number 5752?"}
+{"from": "EXPERT", "value": "Press the down arrow once to move the selection to \"Withdrawal\". Press ENTER to select it. Then, use the keypad to enter the PIN number 5752 and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_5\npress_7\npress_5\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What do you see on the screen now?"}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- A screen displaying \"Making a Withdrawal...\" and \"Your Current Balance is $491\".\n- An arrow pointing to \"Enter Amount: Go Back\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an ENTER button, and a DELETE button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to enter the amount to withdraw. How should I proceed?"}
+{"from": "EXPERT", "value": "Since your balance is less than $500, you need to deposit $100 instead of withdrawing. Press the down arrow to move the selection to \"Go Back\" and press ENTER. Then, select \"Deposit\" and press ENTER. Enter the amount 100 using the keypad and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up arrow to select \"Deposit\" and press ENTER. Use the keypad to enter the amount 100 and press ENTER."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What do you see on the screen now?"}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- A screen displaying \"Making a Deposit...\" and \"Enter your PIN: ***\".\n- An arrow pointing to \"Enter your PIN: ***\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an ENTER button, and a DELETE button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to enter the PIN number 5752 again. How should I proceed?"}
+{"from": "EXPERT", "value": "Use the keypad to enter the PIN number 5752 and press ENTER."}
+{"from": "SOLVER", "value": "press_5\npress_7\npress_5\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What do you see on the screen now?"}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- A screen displaying \"Making a Deposit...\" and \"Enter your PIN: ****\".\n- An arrow pointing to \"Enter your PIN: ****\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an ENTER button, and a DELETE button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to enter the PIN number 5752 again. How should I proceed?"}
+{"from": "EXPERT", "value": "Use the keypad to enter the PIN number 5752 again and press ENTER. If the issue persists, try pressing the DELETE button to clear the entry and re-enter the PIN 5752, then press ENTER."}
+{"from": "SOLVER", "value": "press_delete\npress_5\npress_7\npress_5\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

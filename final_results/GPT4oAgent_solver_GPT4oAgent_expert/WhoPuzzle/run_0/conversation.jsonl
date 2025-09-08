@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The display shows the word \"READ\" in green text. The six buttons below it are labeled as follows:\n- Top left: SURE\n- Top right: PRESS\n- Middle left: LIKE\n- Middle right: RIGHT\n- Bottom left: YOU'RE\n- Bottom right: YOU ARE\n\nExpert, which button should I press?"}
+{"from": "EXPERT", "value": "EXPERT: Read the label of the middle right button."}
+{"from": "SOLVER", "value": "The middle right button is labeled \"RIGHT\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YES\"."}
+{"from": "SOLVER", "value": "There is no button labeled \"YES\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"NOTHING\"."}
+{"from": "SOLVER", "value": "There is no button labeled \"NOTHING\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"READY\"."}
+{"from": "SOLVER", "value": "There is no button labeled \"READY\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"PRESS\"."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

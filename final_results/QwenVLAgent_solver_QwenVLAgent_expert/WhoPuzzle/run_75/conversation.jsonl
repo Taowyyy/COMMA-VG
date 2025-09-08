@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a display area at the top center that reads \"SAYS\" in green text. Below the display area, there are six buttons arranged in two rows of three. The buttons are labeled \"LIKE,\" \"PRESS,\" \"WAIT,\" \"OKAY,\" \"YES,\" and \"FIRST.\" At the bottom of the interface, there is a timer displaying \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\" The background of the interface is gray."}
+{"from": "EXPERT", "value": "Based on the display \"SAYS,\" push the \"OKAY\" button."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

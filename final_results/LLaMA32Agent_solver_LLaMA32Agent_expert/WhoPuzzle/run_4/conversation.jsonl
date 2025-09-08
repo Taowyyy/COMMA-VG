@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "I'm not sure what to do here. The image shows a gray box with a black rectangle at the top that says \"HOLD ON\" in green letters. Below that are six white rectangles, each with a different phrase: \"YOUR\", \"UH HUH\", \"BLANK\", \"UH\", \"YOU\", and \"READY\". There's also a small circle in the upper-right corner of the gray box.\n\nI'm not sure what any of this means or how to interact with it. I don't see any buttons or controls that I can press. I'm going to have to ask the expert for help with this one."}
+{"from": "EXPERT", "value": "Based on the display, I need you to read the label of a particular button. The label is \"HOLD ON\" at the top, and below that, there are six white rectangles with different phrases. Since the top label is \"HOLD ON\", I need you to read the label of the button below it. Which one of the six white rectangles is directly below \"HOLD ON\"?"}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The label directly below \"HOLD ON\" is \"YOUR\". Now, I need you to use step 2 to determine which button to push. Please look at the list for \"YOUR\" and find the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The list for \"YOUR\" is quite long, but I need you to find the first button that appears in its list. Let me guide you through it. The list for \"YOUR\" starts with \"YOUR ARE, NEXT, LIKE, UH HUH, WHAT?, DONE, UH UH, HOLD, YOU, U, YOU'RE, SURE, UR, YOU ARE\". The first button in this list is \"YOUR ARE\"."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

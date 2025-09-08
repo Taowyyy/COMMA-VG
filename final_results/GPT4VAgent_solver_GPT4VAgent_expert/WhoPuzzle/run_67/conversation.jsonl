@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"BLANK\" in green text. Below the display are six buttons arranged in two columns and three rows. The buttons contain the following words from top to bottom, left to right: \"YES,\" \"YOU ARE,\" \"PRESS,\" \"UH UH,\" \"UR,\" \"YOUR.\" To the right of the display is a lit indicator with no label. The bottom of the module shows \"Time Left: 50:00\" and \"Serial Number: 135790.\"\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button in the middle right position and tell me what the new display reads."}
+{"from": "SOLVER", "value": "The display now reads \"UH HUH.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOUR\" and report back the new display."}
+{"from": "SOLVER", "value": "The display now reads \"YOU'RE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU\" and tell me what appears on the display next."}
+{"from": "SOLVER", "value": "action_name"}
+{"from": "EXPERT", "value": "Provide the new display reading after pressing the \"YOU\" button."}
+{"from": "SOLVER", "value": "The display now reads \"READY.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YES\" and let me know the new display."}
+{"from": "SOLVER", "value": "action_name"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

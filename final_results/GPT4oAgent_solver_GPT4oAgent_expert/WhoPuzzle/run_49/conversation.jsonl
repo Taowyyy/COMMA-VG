@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The display shows the word \"SEE\" in green text. The six buttons below it are labeled as follows:\n- Top left: UR\n- Top right: LIKE\n- Middle left: NO\n- Middle right: OKAY\n- Bottom left: PRESS\n- Bottom right: YES\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"YES\") and tell me what it says."}
+{"from": "SOLVER", "value": "YES"}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: OKAY, RIGHT, UHHH, MIDDLE, FIRST, WHAT, PRESS, READY, NOTHING, YES, LEFT, BLANK, NO, WAIT."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

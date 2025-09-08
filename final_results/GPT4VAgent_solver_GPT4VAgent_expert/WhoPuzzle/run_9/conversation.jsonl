@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"REED\" in green letters. Below the display, there are six buttons arranged in two columns and three rows. The buttons from top to bottom on the left column are labeled \"NEXT,\" \"PRESS,\" and \"WHAT.\" The buttons on the right column from top to bottom are labeled \"LIKE,\" \"NOTHING,\" and \"YOU.\" To the right of the display, there is a black circular indicator that is unlit. At the bottom of the module, there is a timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790.\"\n\nBased on this information, could you provide the necessary instructions to solve this module?"}
+{"from": "EXPERT", "value": "Tell me the label of the bottom left button."}
+{"from": "SOLVER", "value": "The label of the bottom left button is \"WHAT.\""}
+{"from": "EXPERT", "value": "Press the first button that appears in its corresponding list: \"UHHH,\" \"WHAT,\" \"LEFT,\" \"NOTHING,\" \"READY,\" \"BLANK,\" \"MIDDLE,\" \"NO,\" \"OKAY,\" \"FIRST,\" \"WAIT,\" \"YES,\" \"PRESS,\" \"RIGHT.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, what does the display show?"}
+{"from": "SOLVER", "value": "The display now shows \"C.\""}
+{"from": "EXPERT", "value": "Tell me the label of the top right button."}
+{"from": "SOLVER", "value": "The label of the top right button is \"LIKE.\""}
+{"from": "EXPERT", "value": "There was a problem getting a response ..."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

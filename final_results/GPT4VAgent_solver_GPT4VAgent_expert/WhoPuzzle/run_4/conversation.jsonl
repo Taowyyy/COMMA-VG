@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The module on the screen shows a display with the word \"HOLD ON\" in green letters. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"YOUR,\" \"BLANK,\" \"YOU,\" \"UH HUH,\" \"UH UH,\" \"READY.\" There is a timer on the bottom left showing \"Time Left: 50:00\" and a serial number \"Serial Number: 135790\" on the bottom right. \n\nEXPERT, I need assistance with the Who's on First module. The display reads \"HOLD ON.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"UH UH.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Now, read the display again and tell me the new word."}
+{"from": "SOLVER", "value": "The display now reads \"YOUR.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"UH UH.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Read the display once more and inform me of the new word."}
+{"from": "SOLVER", "value": "The display now reads \"YOU ARE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOUR.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

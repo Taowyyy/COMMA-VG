@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The image shows a 2x2 grid with four symbols: a Greek letter Psi (\u03a8), a star, a crescent moon, and a smiley face. Below the grid, there is a timer indicating 50:00 and a serial number 123456. The available actions are to press the top left, bottom left, top right, and bottom right buttons.\n\nTo proceed, I will press the top left button."}
+{"from": "EXPERT", "value": "Great, you've started. Please continue pressing the buttons in the order their symbols appear from top to bottom within the column that has all four symbols."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Excellent. Now, please press the top right button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great. Now, please press the bottom right button."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

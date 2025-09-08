@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image displays a panel with a word displayed in green at the top, which reads \"THERE\". Below the word, there are six buttons arranged in two columns and three rows. Each button has a word on it. From top to bottom, left to right, the words are: \"WHAT\", \"WAIT\", \"OKAY\", \"BLANK\", \"LEFT\", \"YOU\". To the right of the panel, there is a circular indicator that is unlit. At the bottom of the panel, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\".\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button labeled \"WHAT\"."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, what does the display read?"}
+{"from": "SOLVER", "value": "The display now reads \"YOU ARE\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"YOUR\"."}
+{"from": "SOLVER", "value": "There is no \"YOUR\" button displayed. The available buttons now are \"WHAT\", \"WAIT\", \"OKAY\", \"BLANK\", \"LEFT\", \"YOU\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"NEXT\"."}
+{"from": "SOLVER", "value": "There is no \"NEXT\" button displayed. The available buttons now are \"WHAT\", \"WAIT\", \"OKAY\", \"BLANK\", \"LEFT\", \"YOU\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"UH HUH\"."}
+{"from": "SOLVER", "value": "There is no \"UH HUH\" button displayed. The available buttons now are \"WHAT\", \"WAIT\", \"OKAY\", \"BLANK\", \"LEFT\", \"YOU\"."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

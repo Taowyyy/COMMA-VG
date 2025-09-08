@@ -1,0 +1,11 @@
+{"from": "SOLVER", "value": "I see a display with the word \"BLANK\" and six buttons labeled \"UHHH\", \"UH HUH\", \"SURE\", \"NEXT\", \"UH UH\", and \"FIRST\". The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the button in the middle right position."}
+{"from": "SOLVER", "value": "The label of the button in the middle right position is \"NEXT\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: \"WHAT?\", \"UH HUH\", \"UH UH\", \"YOUR\", \"HOLD\", \"SURE\", \"NEXT\", \"LIKE\", \"DONE\", \"YOU ARE\", \"UR\", \"YOU'RE\", \"U\", \"YOU\"."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The first button in the list that appears among your options is \"UH HUH\". Press the button labeled \"UH HUH\"."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

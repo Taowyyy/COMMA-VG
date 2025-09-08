@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "The puzzle consists of five white boxes arranged in a row. Each box contains a letter, and the letters are H, Q, F, A, and T. There are arrows pointing up and down on the sides of the boxes, indicating that the letters can be moved up or down. The \"SUBMIT\" button is located at the bottom center. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. Please describe the current arrangement of the letters in the boxes."}
+{"from": "SOLVER", "value": "The current arrangement is H, Q, F, A, T from left to right."}
+{"from": "EXPERT", "value": "Great, let's start by trying to match the letters to the words in the list. Begin by checking if \"H\" matches any of the words starting with \"H\"."}
+{"from": "SOLVER", "value": "up_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up button on the \"H\" box to cycle through the possibilities."}
+{"from": "SOLVER", "value": "up_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up button on the \"Q\" box next."}
+{"from": "SOLVER", "value": "up_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up button on the \"F\" box."}
+{"from": "SOLVER", "value": "up_button_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

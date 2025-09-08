@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a dark screen in the center displaying a large green number \"1\". Above the screen is a small circle, and to the right of the screen is a vertical bar divided into six sections, with the bottom five sections shaded in, possibly indicating a level or a battery. Below the screen, there are four buttons labeled \"3\", \"1\", \"2\", and \"4\" from left to right. At the bottom of the interface, there is a timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\". The available actions are to press one of the four numbered buttons.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "action_press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "That's incorrect. Let's start over. Press the button in the second position again."}
+{"from": "SOLVER", "value": "action_press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You need to press the button labeled \"1\" as it is in the second position for stage 1."}
+{"from": "SOLVER", "value": "action_press_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You're still pressing the wrong button. For stage 1, since the display shows 1, you need to press the button in the second position, which is labeled \"1\". Please press the correct button."}
+{"from": "SOLVER", "value": "action_press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, tell me the new number on the display for stage 2."}
+{"from": "SOLVER", "value": "The image now shows a dark screen in the center with a large green number \"4\". The other elements of the interface appear unchanged."}
+{"from": "EXPERT", "value": "Press the button in the same position as you pressed in stage 1."}
+{"from": "SOLVER", "value": "action_press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.4"}

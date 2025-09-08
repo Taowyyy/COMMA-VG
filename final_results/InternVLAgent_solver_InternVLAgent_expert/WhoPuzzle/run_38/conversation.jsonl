@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a grid of buttons. The top-left button is labeled \"UR\" and the top-right button is labeled \"NO\". The middle-left button is labeled \"UH HUH\" and the middle-right button is labeled \"NO\". The bottom-left button is labeled \"U\" and the bottom-right button is labeled \"WAIT\". The time left is 50:00 and the serial number is 123456.\n\nTo solve the puzzle, I will press the top-right button, which is labeled \"NO\". \n\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the top-right button, which is labeled \"NO\"."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the middle-left button, which is labeled \"UH HUH\"."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a module with two vertical bus bars on the left and right and five wires strung between them. From top to bottom:\n\n1. A yellow wire, slanted down toward the right bus bar  \n2. A white wire, slanted down  \n3. A white wire, slanted down  \n4. A white wire, slanted down (more shallow angle)  \n5. A yellow wire, running straight horizontally  \n\nThe serial number is 123456 (even). There\u2019s also a circular port-looking hole in the upper right corner of the module. Which wire or wires should I be cutting?"}
+{"from": "EXPERT", "value": "There are no black wires on that 5\u2011wire module, so you should cut the second wire."}
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

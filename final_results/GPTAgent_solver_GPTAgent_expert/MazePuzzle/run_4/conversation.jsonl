@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "I see a square maze of white corridors on a black background, enclosed by a white border. Inside:\n\n- A large red circle sits near the maze center.\n- Four small colored circles sit near each corner of the maze\u2019s interior:\n  \u2022 Small green circle in the upper\u2010left  \n  \u2022 Small blue circle in the upper\u2010right  \n  \u2022 Small red circle in the lower\u2010left  \n  \u2022 Small yellow circle in the lower\u2010right  \n\nTime left is 100:00, serial number 123456. Which colored circle should I navigate to first, and do you have a recommended path?"}
+{"from": "EXPERT", "value": "The central torus is Red, so you must go to the small Green sphere (upper\u2010left corner). I need your mouse\u2019s exact start cell (e.g. \u201centrance corridor, 2 cells in from bottom border\u201d) and its facing direction (north/east/south/west) to plot a turn\u2011and\u2011move sequence."}
+{"from": "SOLVER", "value": "I\u2019m on the cell with the large red circle \u2013 it\u2019s the 4th column in from the left border and the 4th row down from the top border \u2013 and I\u2019m facing north."}
+{"from": "EXPERT", "value": "Move forward twice (to row\u00a02), turn left (now facing west), move forward twice into the green sphere\u2019s cell, then press the button."}
+{"from": "SOLVER", "value": "move_up\nmove_up\nmove_left\nmove_left\ncheck_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You\u2019re now on the small green sphere (the correct accepting cell). Press the circular labyrinth button to disarm."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}

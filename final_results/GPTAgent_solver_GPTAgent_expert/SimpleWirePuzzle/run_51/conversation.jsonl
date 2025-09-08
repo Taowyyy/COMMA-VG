@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see six wires running diagonally between two vertical terminal bars. From top to bottom the wire colors are:\n1. White  \n2. Blue  \n3. Black  \n4. Yellow  \n5. Black  \n6. Blue  \n\nThe serial number is 123456. Which wire should I cut?"}
+{"from": "EXPERT", "value": "There are no red wires, so you should cut the last wire (wire\u00a06)."}
+{"from": "SOLVER", "value": "cut_wire_6"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

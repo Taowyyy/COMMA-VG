@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "I see a display with the words \"HOLD ON\" and six buttons labeled \"NEXT,\" \"YOUR,\" \"UH UH,\" \"U,\" \"WAIT,\" and \"UR.\" The serial number is 135790. Expert, could you guide me on which button to press based on the display text \"HOLD ON\"?"}
+{"from": "EXPERT", "value": "Read the label of the button in the Bottom Right position."}
+{"from": "SOLVER", "value": "The label of the button in the Bottom Right position is \"UR.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button in the list for \"UR\": \"DONE.\""}
+{"from": "SOLVER", "value": "None of the buttons are labeled \"DONE.\" What should I do next?"}
+{"from": "EXPERT", "value": "EXPERT: Press the first button in the list for \"UR\": \"U.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

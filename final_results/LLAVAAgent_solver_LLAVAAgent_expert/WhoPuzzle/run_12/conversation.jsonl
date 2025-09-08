@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "I see a digital display with the word \"YOUR\" at the top, followed by four buttons labeled \"NO,\" \"NOTHING,\" \"UH,\" and \"FIRST.\" Below the buttons, there is a timer that reads \"Time Left: 50:00\" and a serial number \"123456.\" The buttons are arranged in a 2x2 grid. The \"FIRST\" button is highlighted, suggesting it is the current selection. The \"NO\" button is also highlighted, indicating it was previously selected. The \"NOTHING\" and \"UH\" buttons are not highlighted. The \"FIRST\" button is located in the bottom right corner of the grid. The \"NO\" button is in the top left corner. The \"NOTHING\" button is in the top right corner, and the \"UH\" button is in the bottom left corner. The timer and serial number are located at the bottom of the display. "}
+{"from": "EXPERT", "value": "Based on the display, the label for the \"FIRST\" button is \"FIRST.\" To proceed to step 2, please push the \"FIRST\" button. "}
+{"from": "SOLVER", "value": "press_bottom_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great! Now that you have selected the \"FIRST\" button, please proceed to step 2. "}
+{"from": "SOLVER", "value": "press_top_right_button "}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

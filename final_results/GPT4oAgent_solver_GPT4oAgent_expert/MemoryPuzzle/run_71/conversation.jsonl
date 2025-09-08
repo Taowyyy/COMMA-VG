@@ -1,0 +1,26 @@
+{"from": "SOLVER", "value": "The image shows a screen with the number 2 displayed in green. Below the screen, there are four buttons labeled 3, 1, 2, and 4 from left to right. There is also a serial number 135790 displayed at the bottom.\n\nEXPERT: The screen shows the number 2, and the buttons below are labeled 3, 1, 2, and 4. What should I press?"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What number is displayed on the screen now?"}
+{"from": "SOLVER", "value": "The image shows a screen with the number 1 displayed in green. Below the screen, there are four buttons labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I press?"}
+{"from": "EXPERT", "value": "Press the button labeled \"4\"."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What number is displayed on the screen now?"}
+{"from": "SOLVER", "value": "The image shows a screen with the number 4 displayed in green. Below the screen, there are four buttons labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I press?"}
+{"from": "EXPERT", "value": "Press the button labeled \"4\"."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What number is displayed on the screen now?"}
+{"from": "SOLVER", "value": "The image shows a screen with the number 4 displayed in green. Below the screen, there are four buttons labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I press?"}
+{"from": "EXPERT", "value": "Press the button in the same position as you pressed in stage 2, which is the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What number is displayed on the screen now?"}
+{"from": "SOLVER", "value": "The image shows a screen with the number 1 displayed in green. Below the screen, there are four buttons labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I press?"}
+{"from": "EXPERT", "value": "Press the button labeled \"3\"."}
+{"from": "SOLVER", "value": "press_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.4"}

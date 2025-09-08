@@ -1,0 +1,19 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons labeled M, F, K, and R. There is also a timer indicating 50:00 seconds left and a serial number 123456. The stage is 1, and there are three colored bars at the top, indicating possible stages or statuses. The expert should be able to solve this puzzle based on the given information."}
+{"from": "EXPERT", "value": "Understood. The current stage is 1, and the multiplier is 2. The letters on the buttons are M, F, K, and R. Assign each letter to a number from 0 to 25. For example, A = 0, B = 1, C = 2, and so on. The correct button is the one where the letter value, multiplied by the current stage's multiplier (2), modulo 26, equals the regular value of the letter on its diagonally opposite button. At each stage, press a correct button. There may be more than one possible answer."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the letter that satisfies the condition for the current stage. If there are multiple correct answers, choose any of them."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button with the letter that satisfies the condition for the current stage. If there are multiple correct answers, choose any of them."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button with the letter that satisfies the condition for the current stage. If there are multiple correct answers, choose any of them."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the letter that satisfies the condition for the current stage. If there are multiple correct answers, choose any of them."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a screen displaying the word \"THERE\" in green letters. Below the screen, there are six buttons labeled \"U,\" \"DONE,\" \"LEFT,\" \"UHHH,\" \"WAIT,\" and \"READY.\" At the bottom of the interface, there is a timer showing \"Time Left: 50:00\" and a serial number \"123456.\" Based on the word \"THERE\" and the available buttons, it seems the solver needs to input the word \"HERE\" by pressing the buttons in the correct order. The sequence appears to be \"U,\" \"DONE,\" \"LEFT,\" \"UHHH,\" \"WAIT,\" and \"READY.\""}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"U\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"U\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"DONE\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

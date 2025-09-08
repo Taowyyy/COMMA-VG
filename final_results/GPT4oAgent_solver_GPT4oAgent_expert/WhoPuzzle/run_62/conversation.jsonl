@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "I see a display with the word \"LED\" and six buttons labeled \"BLANK,\" \"NEXT,\" \"U,\" \"UH UH,\" \"UR,\" and \"UHHH.\" The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the middle left button."}
+{"from": "SOLVER", "value": "The middle left button is labeled \"U.\" Which button should I press?"}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: \"UH HUH,\" \"SURE,\" \"NEXT,\" \"WHAT?,\" \"YOU'RE,\" \"UR,\" \"UH UH,\" \"DONE,\" \"U,\" \"YOU,\" \"LIKE,\" \"HOLD,\" \"YOU ARE,\" \"YOUR.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "I need the label of the middle right button to proceed."}
+{"from": "SOLVER", "value": "The middle right button is labeled \"UH UH.\" Which button should I press?"}
+{"from": "EXPERT", "value": "Press the button labeled \"UR.\""}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "I need the label of the bottom left button to proceed."}
+{"from": "SOLVER", "value": "The bottom left button is labeled \"UR.\" Which button should I press?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

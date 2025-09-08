@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "I see a 2\u00d72 keypad with these symbols (positions given as TL, TR, BL, BR):\n\n\u2022 TL: the letter \u201cC\u201d enclosed in a circle (\u00a9)  \n\u2022 TR: a reversed \u201c3\u201d with a little serif on its lower curve  \n\u2022 BL: two overlapping oval loops resembling a stylized \u201cQ\u201d or linked \u2126 shapes  \n\u2022 BR: a wide, curly \u201cw\u201d\u2013shape with a small accent mark above its right hump  \n\nWhat order should I press these four symbols?"}
+{"from": "EXPERT", "value": "If you take a close look at the six vertical strips of symbols and simply ask yourself \u201cWhich one strip contains every one of the four little keypad\u2010glyphs?\u201d you find that there is exactly one \u2013 the very second column from the left.  In that column (reading down) you see, in order,\n\n  1.  the \u201cO with a bar\u201d (that is the schwa\u2013bar glyph),  \n  2.  the backward\u00a0C (with its bar),  \n  3.  the Q\u00a0with a macron,  \n  4.  the little n\u00a0with its caron.  \n\nThose are exactly the four shapes on the keypad.  So you must press those four keys in that top\u2010to\u2010bottom order."}
+{"from": "SOLVER", "value": "press_top_right_button  \npress_top_left_button  \npress_bottom_left_button  \npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

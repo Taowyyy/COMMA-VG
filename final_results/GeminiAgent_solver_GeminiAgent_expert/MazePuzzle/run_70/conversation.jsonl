@@ -1,0 +1,22 @@
+{"from": "SOLVER", "value": "The image shows a maze with a red circle in the center. There are four other colored circles: green in the top left, gray below the green, blue in the top right, and yellow in the bottom right. The maze is black and white, and there is a gray background. There is a black circle in the top right corner of the gray background. At the bottom of the image, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to move the red circle to the yellow circle. I will start by moving down.\nmove_down\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The torus is red, so the accepting position is the green sphere. You need to navigate the mouse to the green sphere, not the yellow one. Please describe your current position in the maze.\n"}
+{"from": "SOLVER", "value": "The red circle is now one square below its starting position. It is still in the center of the maze, but one square down. I need to move it to the green circle in the top left. I will move up, then left, then up, then left.\nmove_up\nmove_left\nmove_up\nmove_left\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the mouse is now two squares up and two squares left from its starting position. Continue moving left.\nmove_left\n"}
+{"from": "SOLVER", "value": "move_left\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the mouse is now three squares left from its starting position. Move up.\nmove_up\n"}
+{"from": "SOLVER", "value": "move_up\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the mouse is now two squares up and three squares left from its starting position. Move left.\nmove_left\n"}
+{"from": "SOLVER", "value": "move_left\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the mouse is now four squares left from its starting position. Move up.\nmove_up\n"}
+{"from": "SOLVER", "value": "move_up\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.5"}

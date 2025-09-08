@@ -1,0 +1,22 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a gray background. At the top, there are three black triangles pointing downwards and below them, a display with five panels, each containing a single letter. The letters displayed from left to right are \"A H A H M\". Below the letters, there are five pairs of black triangles pointing up and down, which seem to correspond to buttons that can change the letters in the panels above them. At the bottom, there is a \"SUBMIT\" button. Above the submit button, there's a timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\". There is also a small circle with a line through it in the top right corner of the interface.\n\nEXPERT:"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Start by cycling the first letter to check the three possibilities. Then, tell me the letters you see. We'll use that to narrow down the potential words."}
+{"from": "SOLVER", "value": "up_button_1\nup_button_1\nup_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What are the three letters you cycled through for the first position?"}
+{"from": "SOLVER", "value": "The three letters cycled through for the first position are \"A\", \"B\", and \"C\"."}
+{"from": "EXPERT", "value": "Set the first letter to \"A\" and cycle the second position to find \"B\", \"C\", or \"D\". Then, tell me those letters."}
+{"from": "SOLVER", "value": "up_button_1\ndown_button_2\ndown_button_2\ndown_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What are the three letters you cycled through for the second position?"}
+{"from": "SOLVER", "value": "The three letters cycled through for the second position are \"G\", \"H\", and \"I\"."}
+{"from": "EXPERT", "value": "Keep the first letter set to \"A\" and change the second letter to \"B\". Now, cycle the third position to find \"O\", \"P\", or \"Q\". Report back the letters you find."}
+{"from": "SOLVER", "value": "up_button_2\nup_button_2\nup_button_3\nup_button_3\nup_button_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

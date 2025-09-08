@@ -1,0 +1,19 @@
+{"from": "SOLVER", "value": "The image shows a maze with a yellow circle in the center. There are four other colored circles: green in the top left, blue in the top right, red in the bottom left, and yellow in the bottom right. There is also a gray circle below the red one. The maze is black and white, and there is a gray border around it. In the top right corner of the gray border, there is a gray circle. At the bottom of the image, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to move the yellow circle to the gray circle. I will start by moving down.\nmove_down\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The torus is yellow, so the target sphere is yellow. You need to move the gray mouse to the yellow sphere in the bottom right. You are currently below the red sphere. Move right.\n"}
+{"from": "SOLVER", "value": "move_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move right again.\n"}
+{"from": "SOLVER", "value": "move_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move up.\n"}
+{"from": "SOLVER", "value": "move_up\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move right.\n"}
+{"from": "SOLVER", "value": "move_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move down.\n"}
+{"from": "SOLVER", "value": "move_down\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

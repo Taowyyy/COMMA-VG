@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "I see a module with a black display showing a green \u201c2\u201d and, below it, four white buttons labeled (left to right) 3,\u00a01,\u00a02,\u00a04. This is stage\u00a02 of the memory module. What was the display in stage\u00a01, and which button did I press then?"}
+{"from": "EXPERT", "value": "I can\u2019t tell which button you pressed until I know what number showed in stage\u00a01. What was the display then?"}
+{"from": "SOLVER", "value": "At stage\u00a01, the display read \u201c4,\u201d and I pressed the second button (labeled \u201c1\u201d)."}
+{"from": "EXPERT", "value": "Press the button in the second position (labeled \u201c1\u201d)."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What number is displayed now on stage\u00a03?"}
+{"from": "SOLVER", "value": "The display shows \u201c1.\u201d"}
+{"from": "EXPERT", "value": "Press the button labeled \u201c1.\u201d"}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What number is displayed now on stage\u00a04?"}
+{"from": "SOLVER", "value": "The display shows \u201c3.\u201d"}
+{"from": "EXPERT", "value": "Press the button in the same position you pressed in stage\u00a02 (the second button, labeled \u201c1\u201d)."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

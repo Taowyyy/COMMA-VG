@@ -1,0 +1,30 @@
+{"from": "SOLVER", "value": "The screen displays a prompt to select a transaction type with options for \"Deposit\" and \"Withdrawal.\" The arrow is currently pointing to \"Deposit.\" There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The time left is 50:00, and the serial number is 135790.\n\nEXPERT: How should I proceed to select \"Withdrawal\" and enter the PIN number 1260?"}
+{"from": "EXPERT", "value": "Press the down arrow to move the selection to \"Withdrawal.\" Press ENTER to select it. Use the keypad to enter the PIN number 1260, then press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_1\npress_2\npress_6\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What options are displayed on the screen now?"}
+{"from": "SOLVER", "value": "The screen now displays a prompt for making a withdrawal. It shows the current balance as $410 and asks to enter the amount. There is an option to \"Go Back.\" The time left is 50:00, and the serial number is 135790.\n\nHow should I proceed to withdraw $100?"}
+{"from": "EXPERT", "value": "Use the keypad to enter 100, then press ENTER to submit the amount."}
+{"from": "SOLVER", "value": "press_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What options are displayed on the screen now?"}
+{"from": "SOLVER", "value": "The screen still displays the prompt for making a withdrawal. It shows the current balance as $410 and asks to enter the amount. The amount entered is 100. There is an option to \"Go Back.\" The time left is 50:00, and the serial number is 135790.\n\nHow should I proceed to confirm the withdrawal of $100?"}
+{"from": "EXPERT", "value": "Press ENTER to confirm the withdrawal of $100."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What options are displayed on the screen now?"}
+{"from": "SOLVER", "value": "The screen still displays the prompt for making a withdrawal. It shows the current balance as $410 and asks to enter the amount. The amount entered is 100. There is an option to \"Go Back.\" The time left is 50:00, and the serial number is 135790.\n\nHow should I proceed to confirm the withdrawal of $100?"}
+{"from": "EXPERT", "value": "EXPERT: It seems the transaction did not go through. Try pressing ENTER again to confirm the withdrawal of $100. If that doesn't work, press the \"Go Back\" option, then re-enter the withdrawal amount of 100 and press ENTER."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "I see a display with the word \"YOU'RE\" and six buttons labeled \"WHAT\", \"UH UH\", \"UHHH\", \"YOUR\", \"WHAT?\", and \"NO\". Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the button on the right."}
+{"from": "SOLVER", "value": "The label of the button on the right is \"UH UH\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"UR\"."}
+{"from": "SOLVER", "value": "None of the buttons are labeled \"UR\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"UH UH\"."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

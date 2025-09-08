@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "I see a \u201cMemory\u201d module in stage\u00a01:\n- The display shows a green \u201c1.\u201d\n- Below it are four buttons, left to right labeled \u201c3,\u201d \u201c1,\u201d \u201c2,\u201d and \u201c4.\u201d\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Press the button in the second position (it\u2019s labeled \u201c1\u201d)."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What\u2019s the display showing now, and what are the four button labels (left to right)?"}
+{"from": "SOLVER", "value": "The display is showing a green \u201c2.\u201d  \nThe four buttons, from left to right, are labeled \u201c3\u201d, \u201c1\u201d, \u201c2\u201d, and \u201c4.\u201d"}
+{"from": "EXPERT", "value": "Press the button in the second position (it\u2019s labeled \u201c1\u201d)."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What\u2019s the display showing now, and what are the four button labels (left to right)?"}
+{"from": "SOLVER", "value": "The display is showing a green \u201c3.\u201d  \nThe four buttons, from left to right, are labeled \u201c3\u201d, \u201c1\u201d, \u201c2\u201d, and \u201c4.\u201d"}
+{"from": "EXPERT", "value": "Press the button in the third position (it\u2019s labeled \u201c2\u201d)."}
+{"from": "SOLVER", "value": "press_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. There are four buttons labeled C, N, E, and J. The expert should be able to solve this puzzle."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. Press the button with the letter that, when multiplied by 2 and taken modulo 26, equals the regular value of the letter on the diagonally opposite button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the letter that, when multiplied by 2 and taken modulo 26, equals the regular value of the letter on the diagonally opposite button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the letter that, when multiplied by 2 and taken modulo 26, equals the regular value of the letter on the diagonally opposite button."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

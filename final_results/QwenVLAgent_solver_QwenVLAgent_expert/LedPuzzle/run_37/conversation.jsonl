@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. The letters S, I, E, and D are arranged in a 2x2 grid. The expert cannot see the image, so I will describe it. The letters are arranged as follows:\n\n- Top left: S\n- Top right: I\n- Bottom left: E\n- Bottom right: D\n\nThere is a circle on the right side of the puzzle. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The current stage is 1, and the letters are S, I, E, and D. The multiplier for stage 1 is 2. Please press the button with the letter that satisfies the given condition."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the letter 'S'."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the letter 'I'."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

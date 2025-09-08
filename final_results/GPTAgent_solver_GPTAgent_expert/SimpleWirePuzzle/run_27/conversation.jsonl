@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a bomb panel with four diagonal wires running left to right:\n\n1. Top wire: blue  \n2. Second wire: black  \n3. Third wire: red  \n4. Bottom wire: white  \n\nThe timer reads 100:00 and the serial number is 123456. There is also an unconnected circular panel in the upper right. Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the first (top) wire."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

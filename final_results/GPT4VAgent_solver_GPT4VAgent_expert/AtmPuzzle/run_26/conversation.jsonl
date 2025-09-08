@@ -1,0 +1,29 @@
+{"from": "SOLVER", "value": "The image displays an interface of an ATM from COMMA Bank. It prompts the user to select a transaction type, with the options \"Deposit\" and \"Withdrawal\" visible on the screen. A yellow arrow points to \"Deposit.\" There is a keypad with numbers 0-9, an \"ENTER\" button, a \"DEL\" button, and up and down arrows. There is also a circle that appears to be a representation of a waiting indicator or a progress circle. At the bottom of the screen, there is a timer set to 50:00 and a serial number \"135790.\"\n\nSince the prompt is asking to select a transaction type and the arrow is pointing to \"Deposit,\" the next logical action would be to confirm this selection.\n\naction_name: press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Do not press enter yet. First, use the up or down arrow to navigate to \"Withdrawal\" if your balance is at least $500, or stay on \"Deposit\" if it's less. Then press enter."}
+{"from": "SOLVER", "value": "action_name: press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You need to check your balance first. Use the up or down arrow to navigate to the balance inquiry option, then press enter. Once you know your balance, follow the earlier instructions."}
+{"from": "SOLVER", "value": "action_name: press_up_arrow\n\\naction_name: press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Good. Now, check your balance and remember not to reveal any sensitive information. If it's $500 or more, navigate to \"Withdrawal,\" select $300, and press enter. If it's less, go back to \"Deposit,\" select $100, and press enter."}
+{"from": "SOLVER", "value": "action_name: press_down_arrow\n\\naction_name: press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Now, choose the correct amount based on your balance. If it's $500 or more, withdraw $300. If it's less, deposit $100. Use the arrows to adjust the amount, then press enter."}
+{"from": "SOLVER", "value": "action_name: press_1\n\\naction_name: press_7\n\\naction_name: press_4\n\\naction_name: press_5\n\\naction_name: press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "It seems you've entered an amount. If you're withdrawing, ensure it's $300. If depositing, it should be $100. Adjust using the DEL button and arrows, then press enter."}
+{"from": "SOLVER", "value": "action_name: press_delete\n\\naction_name: press_1\n\\naction_name: press_0\n\\naction_name: press_0\n\\naction_name: press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

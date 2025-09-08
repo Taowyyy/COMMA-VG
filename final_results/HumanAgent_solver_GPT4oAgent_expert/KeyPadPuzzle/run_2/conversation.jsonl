@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "I see a 2x2 grid of square buttons. The top left button is an ae symbol. The top right button is a backwards N with some curve on top. The bottom left button looks like a trident, and the bottom right button is a backwards E with 2 dots on top."}
+{"from": "EXPERT", "value": "The symbols on the keypad are: \n1. Backwards N with a diagonal line above it\n2. A with a T inside it\n3. O with a line below it\n4. C with a dot in the center\n\nThese symbols match the second column from the left. Press the buttons in this order:\n1. O with a line below it\n2. Backwards N with a diagonal line above it\n3. A with a T inside it\n4. C with a dot in the center"}
+{"from": "SOLVER", "value": "I don't see those symbols. My symbols are just the ae symbol, backwards N, trident, and backwards E with 2 dots on top"}
+{"from": "EXPERT", "value": "The symbols on the keypad are: \n1. Backwards N with a diagonal line above it\n2. A with a T inside it\n3. O with a line below it\n4. C with a dot in the center\n\nThese symbols match the third column from the left. Press the buttons in this order:\n1. O with a line below it\n2. A with a T inside it\n3. Backwards N with a diagonal line above it\n4. C with a dot in the center"}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The symbols on the keypad are: \n1. O with a line at the bottom\n2. A with a T inside\n3. Backwards C with a dot\n4. H with a diagonal line\n\nThese symbols match the second column from the left. Press the buttons in this order:\n1. O with a line at the bottom\n2. A with a T inside\n3. H with a diagonal line\n4. Backwards C with a dot"}
+{"from": "SOLVER", "value": "press_top_right_button\\npress_bottom_right_button\\npress_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

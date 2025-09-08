@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a unique symbol. The symbols are as follows: the first button has a symbol that looks like a stylized 'k', the second button has a symbol that resembles a circle with a dot in the middle, the third button has a symbol that looks like a stylized 'e', and the fourth button has a symbol that resembles a stylized 'k' with a crossbar. There is also a timer indicating 50:00 and a serial number 123456."}
+{"from": "EXPERT", "value": "The puzzle involves matching symbols to buttons. The correct column has all four symbols from the keypad. Look for the column where all four symbols are present. Press the buttons in the order of their symbols from top to bottom within that column."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

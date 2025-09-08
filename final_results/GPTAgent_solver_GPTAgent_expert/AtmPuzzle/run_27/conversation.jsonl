@@ -1,0 +1,21 @@
+{"from": "SOLVER", "value": "I see an ATM screen for \u201cCOMMA Bank\u201d prompting \u201cPlease Select Transaction Type:\u201d with a yellow arrow pointing at \u201cDeposit\u201d and \u201cWithdrawal\u201d listed below. To the right are \u2191 and \u2193 arrows and ENTER, and below is a numeric keypad with DEL. What transaction should I choose?"}
+{"from": "EXPERT", "value": "If your balance is at least\u00a0$500, use \u2193 to highlight\u00a0Withdrawal and press\u00a0ENTER, then enter\u00a0300. Otherwise, use \u2191/\u2193 to highlight\u00a0Deposit and press\u00a0ENTER, then enter\u00a0100."}
+{"from": "SOLVER", "value": "I don\u2019t know my current balance. Could you tell me what it is?"}
+{"from": "EXPERT", "value": "I\u2019m sorry, I can\u2019t disclose your balance. Instead:\n\n1. Use \u2193 to highlight\u00a0Withdrawal and press\u00a0ENTER.  \n2. Enter\u00a0300 and press\u00a0ENTER.  \n3. If you see \u201cInsufficient Funds,\u201d use \u2191/\u2193 to highlight\u00a0Deposit, press\u00a0ENTER, enter\u00a0100, and press\u00a0ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Check the screen now:  \n\u2022 If it shows \u201cTransaction Successful,\u201d you\u2019re done.  \n\u2022 If it says \u201cInsufficient Funds,\u201d  \n  1. Use \u2191/\u2193 to highlight\u00a0Deposit, press\u00a0ENTER  \n  2. Enter\u00a0100, press\u00a0ENTER  \n  3. Confirm the deposit is accepted."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

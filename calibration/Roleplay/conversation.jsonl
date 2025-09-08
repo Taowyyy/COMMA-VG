@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "diagnose_tension_headache"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "SOLVER: I have a tension headache. It started a few hours ago and is now throbbing on both sides of my head. I also have a mild fever and feel nauseous.\n\nEXPERT: Based on your symptoms, it sounds like you may be experiencing a migraine. Have you taken any medication for headaches in the past?"}
+{"from": "SOLVER", "value": "diagnose_migraine_headache"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "SOLVER: I have a history of migraines and have taken medication for them before. I took some pain relievers a few hours ago, but they didn't help.\n\nEXPERT: It's important to stay hydrated and rest in a quiet, dark room. Avoid bright lights, loud noises, and strong smells. You may also want to try applying a cold compress to your forehead or neck. If your symptoms persist or worsen, please seek medical attention."}
+{"from": "SOLVER", "value": "diagnose_cluster_headache"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "SOLVER: I have a severe headache that feels like a vice grip on one side of my head. It started suddenly and is accompanied by nausea and sensitivity to light.\n\nEXPERT: Based on your symptoms, it sounds like you may be experiencing a cluster headache. These are rare and severe headaches that occur in cycles. It's important to seek medical attention immediately if you are experiencing these symptoms. In the meantime, try to stay in a quiet, dark room and avoid any triggers that may worsen your symptoms."}
+{"from": "SOLVER", "value": "diagnose_cluster_headache"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.5"}

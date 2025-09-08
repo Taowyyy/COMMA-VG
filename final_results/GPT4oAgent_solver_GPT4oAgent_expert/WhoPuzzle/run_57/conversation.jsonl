@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The display shows the word \"THEIR\" in green text. There are six buttons below it with the following labels:\n- Top left: \"YOU ARE\"\n- Top right: \"WAIT\"\n- Middle left: \"RIGHT\"\n- Middle right: \"UR\"\n- Bottom left: \"YOU'RE\"\n- Bottom right: \"DONE\"\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the button in the middle right position (\"UR\").\n\nUsing the label \"UR\", press the first button that appears in this list:\nDONE, U, UR, UH HUH, WHAT?, SURE, YOUR, HOLD, YOU'RE, LIKE, NEXT, UH UH, YOU ARE, YOU.\n\nSo, press the button labeled \"DONE\"."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

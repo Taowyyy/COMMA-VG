@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a black screen displaying the text \"CEE\" in green. There are six buttons arranged in two rows of three. The buttons are labeled \"UH UH,\" \"YOU ARE,\" \"WAIT,\" \"FIRST,\" \"U,\" and \"YOU'RE.\" At the bottom, there is a timer showing \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\""}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label of the button labeled \"CEE.\" This corresponds to the button labeled \"UH UH.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"UH UH.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"UH UH.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

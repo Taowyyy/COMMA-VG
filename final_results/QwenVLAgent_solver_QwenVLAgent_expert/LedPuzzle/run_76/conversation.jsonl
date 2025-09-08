@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. There are four buttons labeled U, S, T, and Z. The expert should be able to solve this puzzle."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. The correct button is the one where the letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button. For example, if U is the correct button, its letter value is 21. 21 * 2 % 26 = 4, which is the regular value of the letter on its diagonally opposite button. Try pressing U."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 1, the correct button is U. Press U to proceed to stage 2."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 2, the multiplier is 3. The correct button is the one where the letter value, multiplied by 3 and modulo 26, equals the regular value of the letter on its diagonally opposite button. For example, if S is the correct button, its letter value is 19. 19 * 3 % 26 = 13, which is the regular value of the letter on its diagonally opposite button. Try pressing S."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

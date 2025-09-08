@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a black rectangle at the top containing the green text \"LED\". To the right of the black rectangle is a small circle. Below the black rectangle are six white buttons arranged in two columns of three. The left column buttons read \"YOU ARE\", \"FIRST\", and \"YOU\" from top to bottom. The right column buttons read \"RIGHT\", \"LIKE\", and \"NEXT\" from top to bottom. At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, the display reads \"LED\". According to step 1, read the label of the \"Middle Left\" button. The solver should read the label of the \"FIRST\" button.\n"}
+{"from": "SOLVER", "value": "The middle left button reads \"FIRST\".\n"}
+{"from": "EXPERT", "value": "Okay, \"FIRST\" is the label. According to step 2, push the \"LEFT\" button.\n"}
+{"from": "SOLVER", "value": "press_middle_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, you pressed the \"FIRST\" button.\n"}
+{"from": "SOLVER", "value": "Okay, I pressed the \"FIRST\" button. I need to know what to do next.\n"}
+{"from": "EXPERT", "value": "Okay, what is the new display?\n"}
+{"from": "SOLVER", "value": "The display still shows the same image. The black rectangle at the top contains the green text \"LED\". To the right of the black rectangle is a small circle. Below the black rectangle are six white buttons arranged in two columns of three. The left column buttons read \"YOU ARE\", \"FIRST\", and \"YOU\" from top to bottom. The right column buttons read \"RIGHT\", \"LIKE\", and \"NEXT\" from top to bottom. At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\".\n"}
+{"from": "EXPERT", "value": "Okay, the display still reads \"LED\". According to step 1, read the label of the \"Middle Left\" button.\n"}
+{"from": "SOLVER", "value": "The middle left button reads \"FIRST\".\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

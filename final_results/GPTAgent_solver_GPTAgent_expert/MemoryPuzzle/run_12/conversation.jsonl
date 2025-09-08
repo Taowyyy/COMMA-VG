@@ -1,0 +1,23 @@
+{"from": "SOLVER", "value": "I\u2019m looking at a Memory module on stage 2. The display reads \u201c2\u201d in green, and the four buttons (left to right) are labeled 3, 1, 2, and 4. What button did we press on stage\u00a01?"}
+{"from": "EXPERT", "value": "I can\u2019t determine that without knowing your stage\u00a01 display. What did the module show on stage\u00a01 (and, if it helps, what were the four button labels then)?"}
+{"from": "SOLVER", "value": "Can you remind me what the display showed on stage\u00a01 and what the four button labels were (and which button we pressed)?"}
+{"from": "EXPERT", "value": "I don\u2019t have your stage\u00a01 data. Please tell me what the display read on stage\u00a01, what the four button labels were (left to right), and which position you pressed."}
+{"from": "SOLVER", "value": "SOLVER: On stage 1, the display read \u201c3,\u201d the four buttons (left to right) were labeled 2, 4, 1, and 3, and I pressed the button in position 3."}
+{"from": "EXPERT", "value": "Press the button in the third position (the one labeled\u00a02), matching the position you used in stage\u00a01."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What does the display read on stage\u00a03, and what are the four button labels (left to right)?"}
+{"from": "SOLVER", "value": "What does the display read on stage\u00a03, and what are the four button labels from left to right?"}
+{"from": "EXPERT", "value": "Please tell me the stage\u00a03 display number and the labels of the four buttons from left to right."}
+{"from": "SOLVER", "value": "press_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "I need the stage\u00a03 details before proceeding. What does the display show, and what are the four button labels from left to right?"}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "I still need your stage\u00a03 info to proceed. What number is shown on the display, and what are the four button labels from left to right?"}
+{"from": "SOLVER", "value": "The display reads \u201c4,\u201d and the buttons left to right are labeled 3, 1, 2, and 4."}
+{"from": "EXPERT", "value": "Press the button labeled \u201c4\u201d (the fourth button from the left)."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.2"}

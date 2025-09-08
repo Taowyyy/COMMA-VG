@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a black rectangle at the top displaying the word \"THERE\" in green. Below the rectangle are six gray buttons arranged in two columns and three rows. The buttons are labeled \"PRESS\", \"NOTHING\", \"DONE\", \"SURE\", \"UH HUH\", and \"YOU ARE\". At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner of the panel. I need to press the button that corresponds to the word displayed in the black rectangle. In this case, the word is \"THERE\", which is not a button. I need to ask the expert which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, read the label of the button indicated by \"THERE\" in step 1. Then, using that label, tell me which button to press according to step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the word displayed is \"THERE\". There is no button labeled \"THERE\". I need to ask the expert which button to press.\n"}
+{"from": "EXPERT", "value": "According to step 1, \"THERE\" corresponds to the Bottom Right button. Read the label on the Bottom Right button. Then, using that label, tell me which button to press according to step 2.\n"}
+{"from": "SOLVER", "value": "The bottom right button is labeled \"YOU ARE\". I need to ask the expert which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, using \"YOU ARE\" from step 1, press the button indicated by the first word in its corresponding list in step 2.\n"}
+{"from": "SOLVER", "value": "press_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct.\n"}
+{"from": "SOLVER", "value": "Okay, I made a mistake. I need to start over. The image shows a gray panel with a black rectangle at the top displaying the word \"THERE\" in green. Below the rectangle are six gray buttons arranged in two columns and three rows. The buttons are labeled \"PRESS\", \"NOTHING\", \"DONE\", \"SURE\", \"UH HUH\", and \"YOU ARE\". At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner of the panel. I need to press the button that corresponds to the word displayed in the black rectangle. In this case, the word is \"THERE\", which is not a button. I need to ask the expert which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, read the label of the button indicated by \"THERE\" in step 1. Then, using that label, tell me which button to press according to step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the word displayed is \"THERE\". There is no button labeled \"THERE\". I need to ask the expert which button to press.\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

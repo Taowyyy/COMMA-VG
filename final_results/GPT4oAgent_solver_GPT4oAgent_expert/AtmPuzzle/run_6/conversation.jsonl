@@ -1,0 +1,23 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface from COMMA Bank. The screen displays a prompt to select a transaction type with two options: \"Deposit\" and \"Withdrawal.\" The current selection is \"Deposit,\" indicated by an arrow pointing to it. There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The time left is 50:00, and the serial number is 135790.\n\nI need to select the transaction type and then enter the PIN number 7142.\n\npress_enter\npress_7\npress_1\npress_4\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the down arrow to select \"Withdrawal.\" Press ENTER. Check the balance displayed. If the balance is at least $500, proceed to withdraw $300. If not, select \"Deposit\" and deposit $100.\n\nTo withdraw $300:\n- Press 3, 0, 0, ENTER.\n\nTo deposit $100:\n- Press the up arrow to select \"Deposit.\"\n- Press ENTER.\n- Press 1, 0, 0, ENTER."}
+{"from": "SOLVER", "value": "press_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please confirm if the balance is now displayed. If it shows at least $500, proceed to withdraw $300 by pressing 3, 0, 0, ENTER. If the balance is less than $500, press the up arrow to select \"Deposit,\" press ENTER, then press 1, 0, 0, ENTER."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

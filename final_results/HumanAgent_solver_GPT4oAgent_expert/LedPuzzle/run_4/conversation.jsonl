@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "I see 4 letters: P (top left), I (top right), P (bottom left), X (bottom right). The current stage is 1 and there are 2 rectangles colored blue"}
+{"from": "EXPERT", "value": "The current stage's multiplier is 4 (blue LED). \n\n- Top left (P = 15)\n- Top right (I = 8)\n- Bottom left (P = 15)\n- Bottom right (X = 23)\n\nCheck each button:\n- P: (15 * 4) % 26 = 8 (I)\n- I: (8 * 4) % 26 = 6 (G)\n- P: (15 * 4) % 26 = 8 (I)\n- X: (23 * 4) % 26 = 14 (O)\n\nPress either P (top left) or P (bottom left)."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great! Please provide the letters for the next stage."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please provide the letters for the next stage."}
+{"from": "SOLVER", "value": "The stage is now 2. The letters are O (top left), K (top right), Q (bottom left), E (bottom right)"}
+{"from": "EXPERT", "value": "The current stage's multiplier is 4 (blue LED).\n\n- Top left (O = 14)\n- Top right (K = 10)\n- Bottom left (Q = 16)\n- Bottom right (E = 4)\n\nCheck each button:\n- O: (14 * 4) % 26 = 6 (G)\n- K: (10 * 4) % 26 = 14 (O)\n- Q: (16 * 4) % 26 = 12 (M)\n- E: (4 * 4) % 26 = 16 (Q)\n\nPress K (top right) or E (bottom right)."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great! Please provide the letters for the next stage."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.5"}

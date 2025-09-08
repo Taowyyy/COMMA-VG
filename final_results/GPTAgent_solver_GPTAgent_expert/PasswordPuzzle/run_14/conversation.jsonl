@@ -1,0 +1,11 @@
+{"from": "SOLVER", "value": "I see a module with five letter displays currently set to B\u00a0C\u00a0N\u00a0T\u00a0T. Each display has an up\u2011arrow above and a down\u2011arrow below, and there\u2019s a SUBMIT button beneath them. The bomb\u2019s serial number is 123456. Expert, what module is this and what steps should I take?"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "This is the Passwords module. Only \u201cABOUT\u201d fits.  \n\u2022 Position\u00a01: cycle to A  \n\u2022 Position\u00a02: cycle to B  \n\u2022 Position\u00a03: cycle to O  \n\u2022 Position\u00a04: cycle to U  \n\u2022 Position\u00a05: cycle to T  \nThen press SUBMIT."}
+{"from": "SOLVER", "value": "down_button_1\ndown_button_2\nup_button_3\nup_button_4\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

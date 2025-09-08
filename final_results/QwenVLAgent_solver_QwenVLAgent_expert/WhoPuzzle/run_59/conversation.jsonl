@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a black screen displaying the word \"FIRST\" in green text. Below the screen, there are six buttons arranged in two rows of three. The buttons are labeled \"RIGHT,\" \"UH UH,\" \"YES,\" \"LIKE,\" and \"U.\" At the bottom of the interface, there is a timer showing \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\" The background is a dark gray color."}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label of the \"FIRST\" button. Then, using the label \"FIRST,\" push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"LEFT\" as it is the first button in the list corresponding to the label \"FIRST.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"OKAY\" as it is the first button in the list corresponding to the label \"FIRST.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

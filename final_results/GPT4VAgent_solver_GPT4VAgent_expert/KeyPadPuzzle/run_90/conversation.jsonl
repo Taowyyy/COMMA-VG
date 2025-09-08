@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each featuring a different symbol. The top left button has a symbol that looks like a person sitting in a wheelchair. The top right button has a symbol resembling a flag or a golf flagstick. The bottom left button has a symbol that looks like the number 6. The bottom right button has a symbol that appears to be a combination of the letters 'H' and 'X' intertwined.\n\nThere is also a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" displayed at the bottom of the panel. Above the panel, there is a small circle which might indicate a light or a sensor.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the buttons in this order: the symbol that looks like the number 6, the 'H' and 'X' intertwined, the person sitting in a wheelchair, and then the flag or golf flagstick."}
+{"from": "SOLVER", "value": "press_bottom_left_button\n\\npress_bottom_right_button\n\\npress_top_left_button\n\\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

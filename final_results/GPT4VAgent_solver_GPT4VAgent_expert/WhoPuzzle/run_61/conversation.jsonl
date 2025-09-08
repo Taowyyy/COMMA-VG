@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a module with a display and six buttons arranged in two columns and three rows. The display reads \"NOTHING.\" Below the display, the six buttons are labeled with the following words from top to bottom, left to right: \"WHAT,\" \"UHHH,\" \"LEFT,\" \"READY,\" \"YOU ARE,\" \"UR.\" There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. \n\nEXPERT, based on the display reading \"NOTHING,\" which button should I press first?"}
+{"from": "EXPERT", "value": "Press the button labeled \"UHHH.\""}
+{"from": "SOLVER", "value": "action_press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Incorrect. Press the button labeled \"LEFT.\""}
+{"from": "SOLVER", "value": "action_press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

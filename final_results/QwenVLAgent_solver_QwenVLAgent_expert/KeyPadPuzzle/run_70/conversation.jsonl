@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a unique symbol. The symbols are arranged in a 2x2 grid. The top left button has a symbol that resembles a stylized letter 'K'. The top right button has a vertical line. The bottom left button has a symbol that looks like a small circle with a dot above it. The bottom right button has a symbol that appears to be a stylized letter 'K' with a horizontal line through it. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "The correct column is the one with the symbols resembling a stylized letter 'K' (top left), a vertical line (top right), a small circle with a dot above it (bottom left), and a stylized letter 'K' with a horizontal line through it (bottom right). Press the buttons in the order of their symbols from top to bottom: top left, top right, bottom left, bottom right."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"YOU\" in green. Below that are six white buttons arranged in two columns and three rows. The buttons from top to bottom and left to right read: \"YOUR\", \"NOTHING\", \"OKAY\", \"WHAT?\", \"UH UH\", and \"RIGHT\". At the bottom of the screen, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a circle in the top right corner. I'm not sure what to do.\n"}
+{"from": "EXPERT", "value": "Read the label of the button in the middle right. Then, using that label, push the first button in its corresponding list.\n"}
+{"from": "SOLVER", "value": "The middle right button says \"UH UH\". The first button in the list of \"UH UH\" is the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay.\n"}
+{"from": "SOLVER", "value": "Okay, I see. The middle right button says \"UH UH\". I should have pressed the button corresponding to the first word in the list of \"UH UH\". I'm not sure what to do now.\n"}
+{"from": "EXPERT", "value": "Okay, read the display again. Then, using step 1, tell me which button label to read.\n"}
+{"from": "SOLVER", "value": "The display says \"YOU\". Step 1 says to read the label of the button in the middle right.\n"}
+{"from": "EXPERT", "value": "Okay, read the label of the button in the middle right. Then, using that label, push the first button in its corresponding list.\n"}
+{"from": "SOLVER", "value": "The middle right button says \"UH UH\". The first button in the list of \"UH UH\" is the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay.\n"}
+{"from": "SOLVER", "value": "Okay, I see. The middle right button says \"UH UH\". I should have pressed the button corresponding to the first word in the list of \"UH UH\". I'm not sure what to do now.\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

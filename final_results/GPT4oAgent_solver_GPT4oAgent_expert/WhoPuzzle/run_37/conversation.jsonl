@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the word \"NOTHING\" and six buttons labeled \"YOU ARE,\" \"U,\" \"HOLD,\" \"RIGHT,\" \"UHHH,\" and \"YOU'RE.\" Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the middle left button."}
+{"from": "SOLVER", "value": "The middle left button is labeled \"HOLD.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: \"YOU ARE,\" \"U,\" \"DONE,\" \"UH UH,\" \"YOU,\" \"UR,\" \"SURE,\" \"WHAT?,\" \"YOU'RE,\" \"NEXT,\" \"HOLD,\" \"UH HUH,\" \"YOUR,\" \"LIKE.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

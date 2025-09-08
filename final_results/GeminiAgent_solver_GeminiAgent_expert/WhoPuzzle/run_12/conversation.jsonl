@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a screen with the word \"YOUR\" in green at the top. Below that are six buttons arranged in two columns and three rows. The buttons are labeled \"NO\", \"WHAT?\", \"NOTHING\", \"U\", \"UH UH\", and \"FIRST\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a circle in the top right corner. I need to press the button that corresponds to the word \"your\". I believe the correct button is the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"YOUR\" in step 1. Then, using that label, follow step 2 to determine which button to press.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The word \"YOUR\" is displayed at the top, but it's not a button itself. I need to look at the buttons below and find the one that corresponds to the word \"YOUR\". There isn't a button that says \"YOUR\". I need to ask the expert for clarification.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"YOUR\" in step 1. Then, using that label, follow step 2 to determine which button to press. What is the label of the button indicated by \"YOUR\" in step 1?\n"}
+{"from": "SOLVER", "value": "The label of the button indicated by \"YOUR\" in step 1 is not present. The word \"YOUR\" is displayed at the top of the screen, but it is not a button. There are six buttons below it, labeled \"NO\", \"WHAT?\", \"NOTHING\", \"U\", \"UH UH\", and \"FIRST\". I need to ask the expert for clarification on what to do with the word \"YOUR\".\n"}
+{"from": "EXPERT", "value": "Based on the display \"YOUR\", read the label of the button indicated in step 1. The label is \"Middle Right\". What is the label of the button in the middle right position?\n"}
+{"from": "SOLVER", "value": "The label of the button in the middle right position is \"U\".\npress_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using the label \"U\", follow step 2. Press the button labeled \"UH HUH\".\n"}
+{"from": "SOLVER", "value": "Okay, I understand. I need to press the button labeled \"UH UH\".\npress_bottom_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

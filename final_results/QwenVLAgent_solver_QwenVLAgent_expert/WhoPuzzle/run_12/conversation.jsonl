@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "I see a screen with a black area at the top, a circle on the right, and six buttons below. The buttons are labeled \"NO,\" \"WHAT?,\" \"NOTHING,\" \"U,\" \"UH UH,\" and \"FIRST.\" There's also a timer showing \"Time Left: 50:00\" and a serial number \"123456.\" I'm not sure what to do next."}
+{"from": "EXPERT", "value": "Based on the display, it seems you should read the label of the \"NO\" button. According to step 1, you should push the first button that appears in its corresponding list. In this case, that would be \"LEFT.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct, press the button labeled \"LEFT\" as per step 2."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct, press the button labeled \"LEFT\" as per step 2."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

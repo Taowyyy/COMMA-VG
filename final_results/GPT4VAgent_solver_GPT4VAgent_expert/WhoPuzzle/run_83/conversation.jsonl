@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"YOU'RE\" in green text. Below the display are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"WHAT\", \"UH UH\", \"UHHH\", \"YOUR\", \"WHAT?\", \"NO\". There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Tell me the label of the button in the middle right position."}
+{"from": "SOLVER", "value": "YOUR"}
+{"from": "EXPERT", "value": "Press the button labeled \"UH UH\"."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

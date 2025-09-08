@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a 5x5 grid with walls and open spaces. There are four colored balls: green, blue, red, and yellow. The green ball is in the top left corner, the blue ball is in the center, the red ball is in the bottom left corner, and the yellow ball is in the bottom right corner. The goal is to move the blue ball to the top right corner. The expert should guide me on the next move."}
+{"from": "EXPERT", "value": "Start at the blue ball's position. Move the mouse one step to the right."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Now, move the mouse one step down."}
+{"from": "SOLVER", "value": "move_down"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You are now at the accepting position. Press the circular button with the labyrinth."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The button is not the correct color for the accepting position. Please move the mouse one step to the left and then one step up."}
+{"from": "SOLVER", "value": "move_left\\nmove_up"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You are now at the accepting position. Press the circular button with the labyrinth."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

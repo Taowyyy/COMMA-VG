@@ -1,0 +1,33 @@
+{"from": "SOLVER", "value": "The image shows a screen from a COMMA Bank ATM interface. The screen displays a welcome message and prompts the user to select a transaction type, with options for \"Deposit\" and \"Withdrawal.\" The keypad below has numbers 1 through 9, a 0, and a DEL button. The screen also shows a time left of 50:00 and a serial number of 123456.\n\nTo proceed, I will press the \"Enter\" button to confirm the selection of the \"Deposit\" option."}
+{"from": "EXPERT", "value": "You have selected the \"Deposit\" option. Please enter the amount you wish to deposit."}
+{"from": "SOLVER", "value": "press_1\npress_5\npress_8\npress_7"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have entered the amount 1587. Please confirm the deposit."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have confirmed the deposit of 1587 dollars."}
+{"from": "SOLVER", "value": "press_0\npress_8\npress_5\npress_7"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have entered the amount 0857. Please confirm the deposit."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have confirmed the deposit of 0857 dollars."}
+{"from": "SOLVER", "value": "press_delete\npress_8\npress_5\npress_7"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have entered the amount 0857. Please confirm the deposit."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have confirmed the deposit of 0857 dollars."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

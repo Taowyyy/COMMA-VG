@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a different symbol. The symbols are: a Cyrillic letter \"\u042d\" (E), a Greek letter \"\u03a9\" (Omega), a Greek letter \"\u03a8\" (Psi), and a Greek letter \"\u0419\" (Iota). There is also a timer indicating \"Time Left: 50:00\" and a serial number \"123456\" at the bottom. The expert should be able to identify the symbols and their corresponding buttons."}
+{"from": "EXPERT", "value": "Identify the column with all four symbols: \"\u042d\", \"\u03a9\", \"\u03a8\", and \"\u0419\". Press the buttons in the order of their symbols from top to bottom within that column. The correct sequence is: \"\u042d\", \"\u03a9\", \"\u03a8\", \"\u0419\"."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

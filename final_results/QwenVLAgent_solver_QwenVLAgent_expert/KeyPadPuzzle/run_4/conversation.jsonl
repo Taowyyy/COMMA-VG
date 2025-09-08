@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four squares containing different symbols. The symbols are a star, a letter, a symbol resembling a letter, and another symbol resembling a letter. The time left is 50 minutes and 0 seconds, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Look at the symbols in each column. Identify the column that contains all four symbols from the keypad. Once you find the correct column, press the buttons in the order of the symbols from top to bottom."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the top left button, then the top right button, followed by the bottom left button, and finally the bottom right button."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

@@ -1,0 +1,31 @@
+{"from": "SOLVER", "value": "The image shows a panel with five slots, each containing a letter. The letters displayed from left to right are H, Q, F, A, T. Above each slot, there is an up arrow button, and below each slot, there is a down arrow button, presumably to change the letters. At the top of the panel, there are seven triangles pointing downwards, and at the bottom, there are seven triangles pointing upwards. There is also a circle at the top right corner. Below the slots, there is a \"SUBMIT\" button. On the bottom left, there is a timer that reads \"Time Left: 50:00,\" and below that, a \"Serial Number: 135790.\"\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Start by cycling the first slot to determine the available letters. Report back the three letters you can cycle through in the first slot. Then, do the same for the second slot. We need to find a combination that matches one of the passwords. Once we have the possible letters for the first two slots, we can narrow down the options significantly."}
+{"from": "SOLVER", "value": "up_button_1\nup_button_1\nup_button_1\ndown_button_1\ndown_button_1\ndown_button_1\nup_button_2\nup_button_2\nup_button_2\ndown_button_2\ndown_button_2\ndown_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You've cycled through without telling me the letters. Please cycle the first slot once and tell me the letter it shows. Then, do the same for the second slot."}
+{"from": "SOLVER", "value": "up_button_1\nup_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What are the new letters in the first and second slots now?"}
+{"from": "SOLVER", "value": "The first slot now shows the letter \"I\" and the second slot shows the letter \"R\"."}
+{"from": "EXPERT", "value": "Cycle the first slot to either 'H', 'W', or 'T' to match the starting letters of the possible words. For the second slot, find 'O', 'A', or 'H' to narrow it down further. Report back the letters."}
+{"from": "SOLVER", "value": "down_button_1\ndown_button_1\nup_button_2\nup_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What are the letters in the first and second slots now?"}
+{"from": "SOLVER", "value": "The first slot now shows the letter \"G\" and the second slot shows the letter \"Q\"."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- A screen displaying \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to \"Deposit\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an ENTER button, and a DELETE button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to select the transaction type and enter the PIN number 9399.\n\npress_down_arrow\npress_enter\npress_9\npress_3\npress_9\npress_9\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up arrow to select \"Withdrawal\" and press ENTER. Check the balance displayed. If the balance is $500 or more, press 3, 0, 0, and ENTER to withdraw $300. If the balance is less than $500, press the down arrow to select \"Deposit\" and press ENTER. Then press 1, 0, 0, and ENTER to deposit $100."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Check the balance displayed. If the balance is $500 or more, press 3, 0, 0, and ENTER to withdraw $300. If the balance is less than $500, press the down arrow to select \"Deposit\" and press ENTER. Then press 1, 0, 0, and ENTER to deposit $100."}
+{"from": "SOLVER", "value": "The balance displayed is $989. I will proceed to withdraw $300.\n\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each button has a different symbol on it. The top left button has a squiggly line that resembles a cursive \"R.\" The top right button has a symbol that looks like a mirrored \"K\" or a stylized Arabic letter. The bottom left button has a symbol that looks like a copyright \"C\" within a circle. The bottom right button has a symbol that resembles an \"at\" sign (@) but with additional loops. There is a timer at the bottom of the panel that reads \"Time Left: 50:00\" and a serial number \"Serial Number: 135790.\" There is also a small circle with a hole in it at the top right corner outside of the panel. \n\nEXPERT:"}
+{"from": "EXPERT", "value": "EXPERT: Based on your description, press the buttons in the following order: the \"copyright C\" symbol, the \"at\" sign with additional loops, the \"mirrored K\" or stylized Arabic letter, and finally the squiggly line that resembles a cursive \"R.\""}
+{"from": "SOLVER", "value": "action_press_bottom_left_button\n\\naction_press_bottom_right_button\n\\naction_press_top_right_button\n\\naction_press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

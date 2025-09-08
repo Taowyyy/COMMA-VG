@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a gray background with six wires running diagonally from the top left to the bottom right. The wires are, from top to bottom, black, black, red, white, blue, and yellow. Each wire has a \"CUT\" label next to it. There are two vertical gray bars on the left and right sides of the wires. There is a circle in the top right corner. At the bottom of the image, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to cut the wires in a specific order, but I don't know the order.\n\nI need the expert to tell me the order to cut the wires.\n"}
+{"from": "EXPERT", "value": "Okay, you have 6 wires. The wires are black, black, red, white, blue, and yellow, in that order. The serial number is 123456, so the last digit is even. Since there are no yellow wires, and the last digit of the serial number is not odd, we move to the next rule. There is one yellow wire, but there is not more than one white wire. There is a red wire, so we move to the last rule. Cut the fourth wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_4\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

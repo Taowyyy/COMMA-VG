@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"REED\" in green. Below that are six white buttons arranged in two columns and three rows. The buttons are labeled \"NEXT\", \"LIKE\", \"PRESS\", \"NOTHING\", \"WHAT\", and \"YOU\". In the top right corner of the screen is a small circle. At the bottom of the screen, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the button in the bottom left.\n"}
+{"from": "SOLVER", "value": "The button in the bottom left is labeled \"WHAT\".\n"}
+{"from": "EXPERT", "value": "Push the button labeled \"UHHH\".\n"}
+{"from": "SOLVER", "value": "There is no button labeled \"UHHH\". The buttons are labeled \"NEXT\", \"LIKE\", \"PRESS\", \"NOTHING\", \"WHAT\", and \"YOU\". I will ask the expert again.\n"}
+{"from": "EXPERT", "value": "My apologies. Based on \"WHAT\", push the button labeled \"UHHH\". Since that is not an option, push the button labeled \"WHAT\".\n"}
+{"from": "SOLVER", "value": "press_bottom_left_button\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

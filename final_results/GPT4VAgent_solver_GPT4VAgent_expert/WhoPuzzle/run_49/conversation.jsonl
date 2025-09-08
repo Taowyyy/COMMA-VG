@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image displays a module with a display and six buttons arranged in two columns and three rows. The display shows the word \"SEE\" in green text. Below the display, the six buttons each have a word on them. From top to bottom, left to right, the words are: \"UR,\" \"NO,\" \"PRESS,\" \"LIKE,\" \"OKAY,\" \"YES.\" To the right of the module, there is a circular indicator that is not illuminated, and at the bottom, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790.\"\n\nEXPERT: Based on the word \"SEE\" in the display, please tell me which button to press according to the manual."}
+{"from": "EXPERT", "value": "Press the button labeled \"OKAY.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,22 @@
+{"from": "SOLVER", "value": "The screen displays a welcome message from COMMA Bank and prompts to select a transaction type with options \"Deposit\" and \"Withdrawal\". The current selection is \"Deposit\". There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The time left is 50:00 and the serial number is 135790.\n\nEXPERT: The screen is asking to select a transaction type between \"Deposit\" and \"Withdrawal\". The current selection is \"Deposit\". Should I proceed with \"Deposit\" or change to \"Withdrawal\"?"}
+{"from": "EXPERT", "value": "Change the selection to \"Withdrawal\" by pressing the down arrow once, then press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it's $500 or more, proceed to withdraw $300. If it's less than $500, switch to \"Deposit\" by pressing the up arrow once, then press ENTER."}
+{"from": "SOLVER", "value": "The screen now displays \"Making a Withdrawal... Enter your PIN: Go Back\". There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The time left is 50:00 and the serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Enter your PIN using the keypad, then press ENTER."}
+{"from": "SOLVER", "value": "press_6\npress_3\npress_5\npress_4\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Select the amount to withdraw. Use the keypad to enter \"300\", then press ENTER. If prompted to confirm, press ENTER again."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

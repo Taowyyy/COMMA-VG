@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "I see a 4\u00d74 grid of colored squares on a gray field with an empty circle in the top right corner. From top to bottom, left to right the grid is:\n\nRow\u00a00: Red, Blue, Green, Yellow  \nRow\u00a01: Magenta, Magenta, Magenta, Magenta  \nRow\u00a02: Yellow, Blue, Green, Yellow  \nRow\u00a03: Yellow, Red, Red, Magenta  \n\nSerial number is 123456.  \n\nCan you tell me what rule or objective applies to these colors and the empty circle so I know which square(s) to click?"}
+{"from": "EXPERT", "value": "This is the Color\u2010Cycle module. Your goal is to turn every square white by pressing entire groups\u2014either all squares of a given color or all non\u2011white squares in the topmost non\u2011white row or leftmost non\u2011white column.  \n\n1. Stage\u00a01: Press the color with the fewest tiles (break ties using Red, Blue, Green, Yellow, Magenta).  \n2. Thereafter, let N = current white\u2011square count and P = your last pressed group (Red/Blue/Green/Yellow/Magenta/Row/Column).  \n3. In the table\u2019s row N, under column P you\u2019ll find the next group to press.  \n4. Repeat until all squares are white. The empty circle indicates your current stage."}
+{"from": "SOLVER", "value": "click_row_0_col_1\nclick_row_2_col_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Stage\u00a02: You now have 2 white squares and your last press was Blue. The table directs you to Green. Press all Green tiles\u2014at (row\u00a00,col\u00a02) and (row\u00a02,col\u00a02)."}
+{"from": "SOLVER", "value": "click_row_0_col_2\nclick_row_2_col_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Stage\u00a03: You now have 4 white squares and your last press was Green. The table directs you to Yellow. Press all Yellow tiles at (row\u00a00,col\u00a03), (row\u00a02,col\u00a00), (row\u00a02,col\u00a03), and (row\u00a03,col\u00a00)."}
+{"from": "SOLVER", "value": "click_row_0_col_3\nclick_row_2_col_0\nclick_row_2_col_3\nclick_row_3_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.125"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The puzzle shows a 2x2 grid of symbols. The symbols are as follows:\n- Top left: A smiley face with a dot below it.\n- Top right: A three with antennas.\n- Bottom left: A mirrored paragraph symbol.\n- Bottom right: A trident.\n\nEXPERT: What is the correct order to press these symbols?"}
+{"from": "EXPERT", "value": "The symbols on the keypad are: \n1. A with a T inside (\u0466)\n2. O with a line on top (\u00d8)\n3. Backwards C with a dot (\u00a9)\n4. Backwards E with two dots (\u00cb)\n\nThese symbols match the second column from the left. Press the buttons in this order:\n1. Backwards E with two dots (\u00cb)\n2. O with a line on top (\u00d8)\n3. Backwards C with a dot (\u00a9)\n4. A with a T inside (\u0466)"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_left_button\npress_top_right_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

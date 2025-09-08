@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "I see a puzzle with a black screen displaying the word \"THEIR\" in green letters. There are six buttons below the screen, labeled \"YOU ARE,\" \"WAIT,\" \"RIGHT,\" \"UR,\" \"YOU'RE,\" and \"DONE.\" The time left is 50:00, and the serial number is 123456. What should I do next?"}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"YOU ARE\" button. Then, using the label from step 1, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"YOU ARE\" from step 1, push the \"SURE\" button from step 2."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"SURE\" from step 1, push the \"SURE\" button from step 2."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

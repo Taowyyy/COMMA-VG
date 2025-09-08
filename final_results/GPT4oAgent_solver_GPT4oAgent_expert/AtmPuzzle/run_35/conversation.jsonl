@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "I see an ATM interface with options to select a transaction type (Deposit or Withdrawal) using up and down arrows, and an enter button to confirm the selection. There is also a numeric keypad and a delete button. The screen currently shows \"Please Select Transaction Type\" with an arrow pointing to \"Deposit.\" The serial number is 135790.\n\nEXPERT: I need to select the transaction type and enter a PIN. Should I choose Deposit or Withdrawal?"}
+{"from": "EXPERT", "value": "Please check your balance first. If you have at least $500, select \"Withdrawal\" and enter $300. If you have less than $500, select \"Deposit\" and enter $100. Use the up and down arrows to navigate and press ENTER to confirm your selections."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_3\npress_5\npress_5\npress_3\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please confirm your balance. If it's at least $500, select \"Withdrawal\" and enter $300. If it's less than $500, select \"Deposit\" and enter $100. Use the up and down arrows to navigate and press ENTER to confirm your selections."}
+{"from": "SOLVER", "value": "I see an ATM interface with the message \"Making a Withdrawal... Your Current Balance is $631.\" It prompts to \"Enter Amount\" or \"Go Back.\" The available actions are pressing numbers, up and down arrows, enter, and delete. The time left is 50:00, and the serial number is 135790. Since the balance is more than $500, I will proceed to withdraw $300.\n\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

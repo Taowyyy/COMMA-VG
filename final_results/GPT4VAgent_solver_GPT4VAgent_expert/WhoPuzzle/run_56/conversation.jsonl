@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image displays a module with a screen at the top showing the word \"THERE\" in green letters. Below the screen, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"YOU'RE,\" \"YOUR,\" \"UH HUH,\" \"NEXT,\" \"YOU,\" \"BLANK.\" There is a timer on the bottom left showing \"Time Left: 50:00\" and a serial number \"Serial Number: 135790\" on the bottom right. \n\nBased on the word displayed and the button labels, I need to provide instructions on which button to press according to the rules of the game. However, since I don't have the manual, I will describe the module to the expert for further guidance. \n\nEXPERT: Given the display word \"THERE,\" which button should I press first?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU'RE\" in the top left position."}
+{"from": "SOLVER", "value": "action_name: press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, what does the display show?"}
+{"from": "SOLVER", "value": "The display still shows the word \"THERE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU'RE\" in the top left position again."}
+{"from": "SOLVER", "value": "action_name: press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What does the display show now?"}
+{"from": "SOLVER", "value": "The display still shows the word \"THERE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU'RE\" in the top left position again."}
+{"from": "SOLVER", "value": "action_name: press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

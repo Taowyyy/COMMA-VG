@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "I see a display with the word \"BLANK\" and six buttons labeled \"MIDDLE,\" \"YES,\" \"LEFT,\" \"NO,\" \"PRESS,\" and \"DONE.\" The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the middle right button."}
+{"from": "SOLVER", "value": "The label of the middle right button is \"NO.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: \"BLANK,\" \"UHHH,\" \"WAIT,\" \"FIRST,\" \"WHAT,\" \"READY,\" \"RIGHT,\" \"YES,\" \"NOTHING,\" \"LEFT,\" \"PRESS,\" \"OKAY,\" \"NO,\" \"MIDDLE.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "I need the label of the top left button to proceed."}
+{"from": "SOLVER", "value": "The label of the top left button is \"MIDDLE.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: \"BLANK,\" \"READY,\" \"OKAY,\" \"WHAT,\" \"NOTHING,\" \"PRESS,\" \"NO,\" \"WAIT,\" \"LEFT,\" \"MIDDLE,\" \"RIGHT,\" \"FIRST,\" \"UHHH,\" \"YES.\""}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "I need the label of the middle left button to proceed."}
+{"from": "SOLVER", "value": "The label of the middle left button is \"PRESS.\" What should I do next?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

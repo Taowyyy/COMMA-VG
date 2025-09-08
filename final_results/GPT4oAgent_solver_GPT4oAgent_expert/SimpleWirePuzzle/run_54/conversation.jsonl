@@ -1,0 +1,5 @@
+{"from": "SOLVER", "value": "I see a panel with four wires. The first three wires are black, and the fourth wire is yellow. Each wire has a label \"CUT\" next to it. The serial number of the device is 135790. \n\nEXPERT: Which wires should I cut?"}
+{"from": "EXPERT", "value": "Since there is exactly one yellow wire and no red wires, cut the first wire."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

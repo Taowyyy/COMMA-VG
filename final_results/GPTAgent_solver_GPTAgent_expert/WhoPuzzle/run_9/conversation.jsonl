@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I\u2019m looking at a Who\u2019s on First module. The display reads \u201cREED\u201d in green. There are six buttons:\n\n- Top left: NEXT  \n- Top right: LIKE  \n- Middle left: PRESS  \n- Middle right: NOTHING  \n- Bottom left: WHAT  \n- Bottom right: YOU  \n\nSerial number ends in 6. Which button should I press?"}
+{"from": "EXPERT", "value": "Step\u00a01: Read the bottom\u2011left button label \u2013 it\u2019s \u201cWHAT.\u201d  \nStep\u00a02: Press the button labeled \u201cWHAT\u201d (bottom\u2011left)."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

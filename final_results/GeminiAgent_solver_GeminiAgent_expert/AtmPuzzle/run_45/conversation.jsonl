@@ -1,0 +1,40 @@
+{"from": "SOLVER", "value": "The image shows an ATM screen. The screen displays \"Welcome to COMMA Bank\" and \"Please Select Transaction Type:\". There are two options: \"Deposit\" and \"Withdrawal\", with a yellow arrow pointing to \"Deposit\". Below the screen is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to select a transaction type. I will ask the expert if I should select deposit or withdrawal.\n"}
+{"from": "EXPERT", "value": "Okay, I understand. Do you know if your balance is at least $500? If it is, select \"Withdrawal\". Otherwise, select \"Deposit\".\n"}
+{"from": "SOLVER", "value": "I do not know my balance. I will ask the expert if I should select deposit or withdrawal.\n"}
+{"from": "EXPERT", "value": "Since you don't know your balance, select \"Deposit\".\n"}
+{"from": "SOLVER", "value": "press_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the screen should now display \"Please Enter Deposit Amount:\". Use the keypad to enter \"100\" and then press \"ENTER\".\n"}
+{"from": "SOLVER", "value": "The screen now says \"Making a Deposit...\" and \"Enter your PIN:\". There is a yellow arrow pointing to \"Enter your PIN:\". Below that is \"Go Back\". There is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter my PIN, which is 4794.\npress_4\npress_7\npress_9\npress_4\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the screen should now display \"Transaction Successful\". You have completed the module.\n"}
+{"from": "SOLVER", "value": "The screen now says \"Making a Deposit...\" and \"Your Current Balance is $882\". There is a yellow arrow pointing to \"Enter Amount:\". Below that is \"Go Back\". There is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter the deposit amount. I will ask the expert what amount to enter.\n"}
+{"from": "EXPERT", "value": "You already deposited $100. Since your balance is now $882, which is over $500, you should have selected \"Withdrawal\" initially. Go back and select \"Withdrawal\". Then enter \"300\" when prompted for the withdrawal amount.\n"}
+{"from": "SOLVER", "value": "I need to go back. I will ask the expert how to go back.\n"}
+{"from": "EXPERT", "value": "Use the down arrow to select \"Go Back\" and then press \"ENTER\".\n"}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, you should now be back at the \"Please Select Transaction Type:\" screen. Use the down arrow to select \"Withdrawal\" and then press \"ENTER\".\n"}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the screen should now display \"Please Enter Withdrawal Amount:\". Use the keypad to enter \"300\" and then press \"ENTER\".\n"}
+{"from": "SOLVER", "value": "The screen now says \"Making a Withdrawal...\" and \"Enter your PIN:\". There is a yellow arrow pointing to \"Enter your PIN:\". Below that is \"Go Back\". There is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter my PIN, which is 4794.\npress_4\npress_7\npress_9\npress_4\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the screen should now display \"Transaction Successful\". You have completed the module.\n"}
+{"from": "SOLVER", "value": "The screen now says \"Making a Withdrawal...\" and \"Your Current Balance is $882\". There is a yellow arrow pointing to \"Enter Amount:\". Below that is \"Go Back\". There is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter the withdrawal amount, which is 300.\npress_3\npress_0\npress_0\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

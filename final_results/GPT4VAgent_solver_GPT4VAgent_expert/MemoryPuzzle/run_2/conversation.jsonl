@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows a device with a screen that has a large number \"2\" in green. Below the screen, there are four buttons labeled 3, 1, 2, and 4 from left to right. To the right of the screen, there is a vertical bar with five horizontal lines, possibly indicating levels or steps. Above the screen, there is a circular object, which might be a button or a light indicator. At the bottom of the device, there is a timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\". \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button in the second position. Remember the position and the label of the button you press for the next stages."}
+{"from": "SOLVER", "value": "action_press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "There was a problem getting a response ..."}
+{"from": "SOLVER", "value": "The image shows a device with a screen that has a large number \"3\" in green. Below the screen, there are four buttons labeled 3, 1, 2, and 4 from left to right. To the right of the screen, there is a vertical bar with five horizontal lines, possibly indicating levels or steps. Above the screen, there is a circular object, which might be a button or a light indicator. At the bottom of the device, there is a timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\"."}
+{"from": "EXPERT", "value": "Press the button in the first position. Note the label for future reference."}
+{"from": "SOLVER", "value": "action_press_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the same label you pressed in stage 2."}
+{"from": "SOLVER", "value": "The image shows a device with a screen that has a large number \"3\" in green. Below the screen, there are four buttons labeled 3, 1, 2, and 4 from left to right. To the right of the screen, there is a vertical bar with five horizontal lines, possibly indicating levels or steps. Above the screen, there is a circular object, which might be a button or a light indicator. At the bottom of the device, there is a timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\"."}
+{"from": "EXPERT", "value": "Press the button in the same position as you pressed in stage 2."}
+{"from": "SOLVER", "value": "action_press_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a module with 4 wires (top to bottom):\n 1. Blue, slanted down to the right  \n 2. Black, slanted down to the right  \n 3. Yellow, slanted down to the right  \n 4. Blue, straight horizontal  \n\nThe serial number is 123456. Which wire(s) should I cut?"}
+{"from": "EXPERT", "value": "Cut the second (black) wire."}
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

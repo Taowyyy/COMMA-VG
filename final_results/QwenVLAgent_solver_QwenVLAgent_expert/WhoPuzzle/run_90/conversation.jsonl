@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "I see a puzzle with six buttons and a timer. The buttons are labeled \"YOUR,\" \"LIKE,\" \"NEXT,\" \"YOU'RE,\" \"NOTHING,\" and \"BLANK.\" The timer shows 50:00 left, and there's a serial number at the bottom. I need to press the buttons in the correct order to solve the puzzle."}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"YOUR\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"YOUR\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"NEXT\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

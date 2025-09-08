@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a large screen in the center displaying the number '1' in green. Below the screen, there are four buttons labeled '3', '1', '2', and '4'. To the right of the screen, there is a vertical bar with five gray squares, and above the screen, there is a circular icon. At the bottom of the image, there is text indicating 'Time Left: 50:00' and 'Serial Number: 123456'. Based on the current state of the puzzle, it appears that the number '1' is already displayed on the screen, so the next step is to press the button labeled '1' to select it."}
+{"from": "EXPERT", "value": "Correct, press the button labeled '1' to select it. This will move you to Stage 2."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Good job! You've moved to Stage 2. Now, look at the display and press the button according to the instructions."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You're on the right track. Press the button labeled \"4\" as instructed for Stage 2."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Excellent! You've completed Stage 2. Now, move to Stage 3 by pressing the button with the same label you pressed in Stage 2."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.2"}

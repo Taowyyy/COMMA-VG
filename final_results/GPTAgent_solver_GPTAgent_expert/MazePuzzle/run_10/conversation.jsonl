@@ -1,0 +1,35 @@
+{"from": "SOLVER", "value": "I see a square grid maze (white paths on a black background) bounded by a white border. Inside the maze are five colored tokens:\n\u2022 A small green circle near the top\u2011left corner  \n\u2022 A small blue circle near the top\u2011right corner  \n\u2022 A small red circle near the bottom\u2011left corner  \n\u2022 A small yellow circle near the bottom\u2011right corner  \n\u2022 A large red circle in the exact center of the maze  \n\nOutside the maze, in the grey area at the top\u2011right, there is an empty grey circle. The display shows \u201cTime Left: 100:00\u201d and \u201cSerial Number: 123456.\u201d\n\nWhat is the objective of this puzzle, and how should I proceed?"}
+{"from": "EXPERT", "value": "Your goal is to move the grey mouse onto the small green circle at the top\u2011left and then press the labyrinth button\u2014because the central torus is red, which maps to the green sphere. From the start circle, enter the maze through the nearest opening. Stay on white squares, avoid walls, and navigate a path to that green position. Only press the button once the mouse is on the green circle. Let me know your mouse\u2019s starting orientation and entry point if you need specific step\u2011by\u2011step moves."}
+{"from": "SOLVER", "value": "I\u2019m positioned on the grey circle just outside the top border of the maze, directly above the corridor immediately to the right of the small blue circle, facing down into that entrance. Could you please give me the step\u2011by\u2011step moves to reach the small green circle?"}
+{"from": "EXPERT", "value": "Move forward twice, turn right, move forward twice, turn left, move forward once, turn left, move forward twice onto the small green circle, then press the labyrinth button."}
+{"from": "SOLVER", "value": "move_down\nmove_down\nmove_left\nmove_left\nmove_down\nmove_right\nmove_right\ncheck_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You\u2019re not on the green sphere (pressing here would strike). Describe what you see at your current square\u2014any nearby walls, corridors or colored tokens\u2014so I can pinpoint your location and give the correct next moves."}
+{"from": "SOLVER", "value": "I\u2019m standing on a white path tile.  \n\u2022 North (behind me): wall  \n\u2022 East (right): wall  \n\u2022 South (ahead): open corridor  \n\u2022 West (left): open corridor  \n\nNo colored circle is on my current square or on any immediately adjacent square."}
+{"from": "EXPERT", "value": "Please help me pinpoint your location.  \n1. Looking south: how many white tiles until you hit a wall or turn? Any intersections or colored spheres visible down that corridor?  \n2. Looking west: same questions\u2014tile count to obstruction, junctions, or tokens.  \nWith those details I can give the exact moves."}
+{"from": "SOLVER", "value": "1. Looking south: I count three white tiles straight ahead before hitting a wall (no turns or intersections, and no colored spheres visible down that corridor).  \n2. Looking west: I see two white tiles before the corridor dead\u2011ends at a wall (no junctions and no spheres visible)."}
+{"from": "EXPERT", "value": "Please pivot on the spot and scan in all four directions. For each direction (north, east, south, west), tell me:\n\n1. Do you see the large central red circle or any small colored circle?  \n2. If so, how many white tiles away is it?  \n\nWith that info I can pinpoint your exact location and give the next moves."}
+{"from": "SOLVER", "value": "North: wall immediately, no circles visible  \nEast: wall immediately, no circles visible  \nSouth: three white tiles then a wall, no circles visible  \nWest: two white tiles then a wall, no circles visible"}
+{"from": "EXPERT", "value": "You\u2019re in that short dead\u2011end. Let\u2019s go back to the junction.  \n1. Turn 180\u00b0 (face the only open direction).  \n2. Move forward two tiles until you can\u2019t go farther.  \n3. Stop and tell me, for each direction (ahead, left, right):  \n   \u2022 How many white tiles until a wall or turn?  \n   \u2022 Do you see any colored circle down that way?  \nWith that I can pinpoint your position and give the next moves."}
+{"from": "SOLVER", "value": "move_right\nmove_right\n\nNow I\u2019m facing east.  \nAhead (east): 4 white tiles to a wall; I can just make out the large central red circle on the 4th tile.  \nLeft (north): 3 white tiles to a T\u2011junction, and beyond that I see the small green circle one turn to the west.  \nRight (south): 2 white tiles to a dead end; no colored circles visible down that way."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Turn left, move forward 3, turn left, move forward 1 onto the small green circle, then press the labyrinth button."}
+{"from": "SOLVER", "value": "move_up\nmove_up\nmove_up\nmove_left\ncheck_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You\u2019re now on the small green circle. Press the circular labyrinth button to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}

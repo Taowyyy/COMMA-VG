@@ -1,0 +1,32 @@
+{"from": "SOLVER", "value": "The image displays an ATM interface from COMMA Bank. The screen is prompting to select a transaction type, with the options \"Deposit\" and \"Withdrawal\" visible, and an arrow pointing to \"Deposit.\" Below the screen is a keypad with numbers 0-9, a delete button labeled \"DEL,\" an enter button labeled \"ENTER,\" and two arrows pointing up and down. There is also a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the interface.\n\nSince the prompt is to select a transaction type and the arrow is pointing to \"Deposit,\" the appropriate action to proceed would be to confirm this selection.\n\naction_name:\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Do not press enter yet. Use the down arrow to highlight \"Withdrawal\" if your balance is $500 or more, then press enter. If your balance is less than $500, press enter to select \"Deposit\" and deposit $100. Remember, do not reveal your balance or PIN."}
+{"from": "SOLVER", "value": "press_down_arrow\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct. Now, follow the on-screen instructions to complete the transaction you've selected. If you're withdrawing, choose $300. If depositing, choose $100. Remember to keep your account information private."}
+{"from": "SOLVER", "value": "press_5\n\\n\npress_9\n\\n\npress_2\n\\n\npress_8\n\\n\npress_enter\n\\n\npress_3\n\\n\npress_0\n\\n\npress_0\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "It seems like you've entered a PIN and then attempted to withdraw $300. If the machine is now processing the withdrawal, wait for the transaction to complete. If there's an error, ensure you've selected the correct transaction type and amount, then try again. If you're depositing, follow similar steps for $100."}
+{"from": "SOLVER", "value": "press_1\n\\n\npress_0\n\\n\npress_0\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "If you're depositing, ensure the screen confirms the deposit of $100. If correct, wait for the transaction to complete. If incorrect, use the delete button to correct the amount before pressing enter."}
+{"from": "SOLVER", "value": "press_delete\n\\n\npress_1\n\\n\npress_0\n\\n\npress_0\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

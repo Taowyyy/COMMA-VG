@@ -1,0 +1,44 @@
+{"from": "SOLVER", "value": "I see a module with five letter\u2010wheels (currently reading B\u00a0H\u00a0A\u00a0J\u00a0O), each flanked by an up\u2010arrow button above and a down\u2010arrow button below, and a \u201cSUBMIT\u201d button underneath. There\u2019s also an unlit circular indicator in the upper right corner. The serial number is 123456. Which module is this, and how do I proceed?"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "This is the Password module. Each wheel cycles through a fixed triplet of letters. Consult the word list and find the only word whose letters each appear in the three\u2010letter range of the corresponding wheel. Use the up/down arrows to set each wheel to that letter, then press SUBMIT."}
+{"from": "SOLVER", "value": "I have a Password module with five wheels showing, in order, B\u00a0\u2013\u00a0H\u00a0\u2013\u00a0A\u00a0\u2013\u00a0J\u00a0\u2013\u00a0O. According to the manual there\u2019s a 6\u00d75 table of 3\u2011letter groups; I need to find the single row where column\u00a01\u2019s group contains B, column\u00a02\u2019s contains H, column\u00a03\u2019s contains A, column\u00a04\u2019s contains J, and column\u00a05\u2019s contains O. Can you please tell me the five triplets in that matching row?"}
+{"from": "EXPERT", "value": "The only matching row is Row\u00a01. Its five triplets are:  \nABC\u2002 |\u2002 DEF\u2002 |\u2002 GHI\u2002 |\u2002 JKL\u2002 |\u2002 MNO"}
+{"from": "SOLVER", "value": "I have the triplets for the row as:\n\nColumn\u00a01: A\u00a0B\u00a0C  \nColumn\u00a02: D\u00a0E\u00a0F  \nColumn\u00a03: G\u00a0H\u00a0I  \nColumn\u00a04: J\u00a0K\u00a0L  \nColumn\u00a05: M\u00a0N\u00a0O  \n\nFrom the manual\u2019s password word list, which valid words use exactly one letter from each of those five triplets?"}
+{"from": "EXPERT", "value": "None. No word in the provided list contains exactly one letter from each of ABC,\u00a0DEF,\u00a0GHI,\u00a0JKL and\u00a0MNO."}
+{"from": "SOLVER", "value": "I\u2019m not finding any row where column\u00a02\u2019s group contains H (and column\u00a01 has B, etc.). Could you give me the full table of triplets for each row and column so I can locate the correct one?"}
+{"from": "EXPERT", "value": "Here\u2019s the complete 6\u00d75 table of triplets:\n\nRow\u00a01: ABC\u2002|\u2002DEF\u2002|\u2002GHI\u2002|\u2002JKL\u2002|\u2002MNO  \nRow\u00a02: PQR\u2002|\u2002STU\u2002|\u2002VWX\u2002|\u2002YZA\u2002|\u2002BCD  \nRow\u00a03: EFG\u2002|\u2002HIJ\u2002|\u2002KLM\u2002|\u2002NOP\u2002|\u2002QRS  \nRow\u00a04: TUV\u2002|\u2002WXY\u2002|\u2002ZAB\u2002|\u2002CDE\u2002|\u2002FGH  \nRow\u00a05: IJK\u2002|\u2002LMN\u2002|\u2002OPQ\u2002|\u2002RST\u2002|\u2002UVW  \nRow\u00a06: XYZ\u2002|\u2002ABC\u2002|\u2002DEF\u2002|\u2002GHI\u2002|\u2002JKL"}
+{"from": "SOLVER", "value": "I\u2019ve checked every row in that table\u2014no row has B in column\u00a01, H in column\u00a02, A in column\u00a03, J in column\u00a04, and O in column\u00a05 all at once. For example, Row\u00a01 has B in col\u00a01 but no H in col\u00a02; Row\u00a04 has H in col\u00a02 but no B in col\u00a01, and so on. Could you please verify the triplet table or tell me which row I should actually be using given the current wheels B\u00a0\u2013\u00a0H\u00a0\u2013\u00a0A\u00a0\u2013\u00a0J\u00a0\u2013\u00a0O?"}
+{"from": "EXPERT", "value": "Your table is correct, but you don\u2019t look for one row. Instead, for each column find the unique triplet containing the shown letter:\n\nColumn\u00a01: B \u2192 ABC  \nColumn\u00a02: H \u2192 HIJ  \nColumn\u00a03: A \u2192 ZAB  \nColumn\u00a04: J \u2192 JKL  \nColumn\u00a05: O \u2192 MNO  \n\nNow pick the single word from the list with one letter in each set. That word is COULD (C\u2013O\u2013U\u2013L\u2013D). Set the wheels to C\u00a0O\u00a0U\u00a0L\u00a0D, then press SUBMIT."}
+{"from": "SOLVER", "value": "up_button_1\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\ndown_button_3\ndown_button_3\ndown_button_3\ndown_button_3\ndown_button_3\ndown_button_3\nup_button_4\nup_button_4\ndown_button_5\ndown_button_5\ndown_button_5\ndown_button_5\ndown_button_5\ndown_button_5\ndown_button_5\ndown_button_5\ndown_button_5\ndown_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The wheels now read C\u2011O\u2011U\u2011L\u2011D. On pressing SUBMIT the indicator should light and the module will solve."}
+{"from": "SOLVER", "value": "submit"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

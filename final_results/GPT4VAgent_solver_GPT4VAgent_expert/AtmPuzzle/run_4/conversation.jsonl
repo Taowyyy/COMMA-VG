@@ -1,0 +1,52 @@
+{"from": "SOLVER", "value": "press_5\n\\n\npress_7\n\\n\npress_6\n\\n\npress_3\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the down button until you reach the option to view your balance. Press ENTER to select it. Check if your balance is at least $500. If it is, press the down button to navigate to the withdraw option, select it, and then enter $300. If your balance is less than $500, navigate to the deposit option, select it, and enter $100. Remember not to share your balance or PIN."}
+{"from": "SOLVER", "value": "press_down_arrow\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Now, without revealing the numbers, tell me if your balance is at least $500. If yes, press the down button to find the withdraw option, press ENTER, then enter $300. If no, find the deposit option, press ENTER, and enter $100."}
+{"from": "SOLVER", "value": "press_down_arrow\n\\n\npress_enter\n\\n\npress_3\n\\n\npress_0\n\\n\npress_0\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Your transaction should be processed now. If you see a confirmation message, you've successfully completed the task. If not, let me know what's on the screen, and we'll proceed from there."}
+{"from": "SOLVER", "value": "The transaction was not successful. Please advise on the next steps."}
+{"from": "EXPERT", "value": "Please press the up button to return to the main menu. Then, press the down button to navigate to the transaction history or error message option. Press ENTER to select it. Review the message for any specific error details and relay the type of error without sharing sensitive information. Based on that, I will provide the next steps."}
+{"from": "SOLVER", "value": "press_up_arrow\n\\n\npress_down_arrow\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Tell me the type of error mentioned, like 'insufficient funds' or 'incorrect amount'. Do not share any numbers or sensitive details. Based on the error, we will decide what to do next."}
+{"from": "SOLVER", "value": "The screen does not display an error message; it seems that the previous action was not recognized as a valid transaction. There might be a different procedure or step that needs to be followed to complete the withdrawal. Please provide guidance on what to do next."}
+{"from": "EXPERT", "value": "Press the up button to return to the main menu again. Once there, press the down button to navigate to the withdraw option. Press ENTER. Make sure to enter the amount carefully. If $300 was the correct amount and you have sufficient funds, it should work. If it doesn't, there might be a daily limit or a specific withdrawal increment that we need to follow. Look for any on-screen instructions regarding withdrawal limits or increments and follow those. If there are none, try withdrawing a different amount within your limit."}
+{"from": "SOLVER", "value": "press_up_arrow\n\\n\npress_down_arrow\n\\n\npress_down_arrow\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Enter the amount carefully, ensuring it's $300. If there's an issue, check for on-screen instructions about withdrawal limits or increments. Follow those instructions or try a different amount within your limit."}
+{"from": "SOLVER", "value": "press_3\n\\n\npress_0\n\\n\npress_0\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Check for a confirmation message indicating a successful withdrawal. If there's no confirmation, look for any on-screen prompts or messages that might suggest why the transaction failed and inform me of the general issue."}
+{"from": "SOLVER", "value": "There was a problem getting a response ..."}
+{"from": "EXPERT", "value": "Press the up button to return to the main menu. Then, press the down button to navigate to the help or support option. Press ENTER to select it. Look for any troubleshooting steps or contact information for assistance. If there's a system issue, it may need to be resolved by the bank's technical support."}
+{"from": "SOLVER", "value": "press_up_arrow\n\\n\npress_down_arrow\n\\n\npress_down_arrow\n\\n\npress_down_arrow\n\\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Follow the on-screen instructions for troubleshooting or note down the contact information for technical support. If there's a specific procedure listed, attempt that. If not, use the contact information to get assistance from the bank's support team."}
+{"from": "SOLVER", "value": "The screen is currently displaying options for help or support. I will follow the on-screen instructions for troubleshooting. If the issue persists, I will use the contact information provided to seek further assistance from the bank's support team."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a puzzle interface with a screen displaying \"SAYS\" and several buttons below it. The buttons are labeled \"YOUR,\" \"READY,\" \"LIKE,\" \"UH HUH,\" \"MIDDLE,\" and \"WHAT?\" There is also a timer showing \"Time Left: 50:00\" and a serial number \"123456.\" What should I do next?"}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"YOUR\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

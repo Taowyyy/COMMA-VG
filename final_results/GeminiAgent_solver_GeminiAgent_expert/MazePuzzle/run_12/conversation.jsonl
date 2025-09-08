@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "The image shows a maze with a yellow circle in the center. There are four other colored circles: green in the top left, blue in the top right, red in the bottom left, and yellow in the bottom right. There is also a gray circle near the top center of the maze and a gray circle in the top right corner outside of the maze. The maze is black and white, and the background is gray. There is text at the bottom that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to move the yellow circle to the other colored circles in a specific order. I need to know the order.\ncheck_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The torus is yellow, so the target sphere is yellow. Navigate the gray mouse to the yellow sphere in the bottom right of the maze and press the button.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. I need to move the yellow circle to the yellow circle in the bottom right of the maze.\nmove_down\nmove_right\nmove_right\nmove_down\nmove_down\nmove_left\nmove_down\nmove_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, now press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You are at the correct position. Press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

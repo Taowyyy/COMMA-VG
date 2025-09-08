@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a gray interface with a black rectangle at the top displaying the word \"BLANK\" in green. Below this are six white buttons arranged in two columns of three. The buttons from top to bottom and left to right read \"UHHH\", \"SURE\", \"UH UH\", \"UH HUH\", \"NEXT\", and \"FIRST\". In the top right corner of the interface is a small circle. At the bottom of the interface, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Okay, read the label of the button indicated by \"BLANK\" in Step 1. Then, using that label, push the button indicated by Step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the label in the black rectangle is \"BLANK\". I'm not sure what the expert means by \"Step 1\" and \"Step 2\". I'll ask the expert for clarification.\n"}
+{"from": "EXPERT", "value": "Okay, using the \"BLANK\" label, refer to Step 1 in the manual. It says to read the \"Middle Right\" button. What is the label on that button?\n"}
+{"from": "SOLVER", "value": "The middle right button says \"NEXT\".\n"}
+{"from": "EXPERT", "value": "Okay, using \"NEXT\" from Step 1, refer to Step 2. Push the button indicated by the first word in the list.\n"}
+{"from": "SOLVER", "value": "Okay, the first word in the list is \"UHHH\", so I should press the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct.\n"}
+{"from": "SOLVER", "value": "Okay, I made a mistake. I'll ask the expert for clarification.\n"}
+{"from": "EXPERT", "value": "What is the display now?\n"}
+{"from": "SOLVER", "value": "The display is the same as before. The black rectangle at the top displays the word \"BLANK\" in green. Below this are six white buttons arranged in two columns of three. The buttons from top to bottom and left to right read \"UHHH\", \"SURE\", \"UH UH\", \"UH HUH\", \"NEXT\", and \"FIRST\". In the top right corner of the interface is a small circle. At the bottom of the interface, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\".\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The image shows a 2x2 grid with four symbols. The top left symbol is a circle with a line through it, the top right symbol is a circle, the bottom left symbol is a circle with a line through it and a small circle inside, and the bottom right symbol is a circle with a line through it. The bottom of the image shows \"Time Left: 50:00\" and \"Serial Number: 123456\".\n\nI will attempt to solve the puzzle by pressing the top right button.\n\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You pressed the top right button. Now, please press the bottom left button."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You pressed the bottom left button. Now, please press the bottom right button."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You pressed the bottom right button. Now, please press the top left button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

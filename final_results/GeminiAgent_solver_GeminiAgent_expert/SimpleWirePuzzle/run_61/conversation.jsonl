@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a bomb defusal puzzle with six wires running diagonally from left to right. The wires are, from top to bottom: black, black, white, blue, yellow, and blue. Each wire has a \"CUT\" label next to it. There are two vertical bars on the left and right sides of the wires. There is a circle in the top right corner. The time left is 100:00 and the serial number is 123456. I need to know which wire to cut.\n"}
+{"from": "EXPERT", "value": "The last digit of the serial number is even. There are no red wires. Cut the last wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_6\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

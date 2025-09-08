@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "I\u2019m looking at the Simon Says module. The four round buttons are labeled with letters: top\u2011left=O, top\u2011right=R, bottom\u2011left=H, bottom\u2011right=T. It\u2019s stage\u00a01 with no strikes, and it flashed in this order: Yellow, Blue, Blue, Green, Blue. What sequence of button presses should I perform?"}
+{"from": "EXPERT", "value": "I need one more piece of info: is the last digit of your bomb\u2019s serial number odd or even? That determines which lookup table we use for your no\u2011strikes Simon sequence."}
+{"from": "SOLVER", "value": "The last digit is even. The buttons are labeled as follows on my module:\n\n\u2022 Top\u2011left: O  \n\u2022 Top\u2011right: R  \n\u2022 Bottom\u2011left: H  \n\u2022 Bottom\u2011right: T  \n\nCan you tell me which color corresponds to each of those positions?"}
+{"from": "EXPERT", "value": "Top\u2011left (O) is Green  \nTop\u2011right (R) is Red  \nBottom\u2011left (H) is Yellow  \nBottom\u2011right (T) is Blue"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_left_button\npress_bottom_left_button\npress_top_right_button\npress_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

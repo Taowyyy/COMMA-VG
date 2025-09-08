@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. The buttons are labeled T, G, O, and J. There is a time left of 50:00 and a serial number of 123456."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. The correct button is the one whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button. For example, if the button is labeled T, its letter value is 19. The correct button would be the one whose letter value, multiplied by 2 and modulo 26, equals 19."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 1, the correct button is the one whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button. For example, if the button is labeled T, its letter value is 19. The correct button would be the one whose letter value, multiplied by 2 and modulo 26, equals 19."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 1, the correct button is the one whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button. For example, if the button is labeled T, its letter value is 19. The correct button would be the one whose letter value, multiplied by 2 and modulo 26, equals 19."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

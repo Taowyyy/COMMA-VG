@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the letter \"C\" and six buttons labeled: WAIT (top left), LEFT (top right), BLANK (middle left), UHHH (middle right), NO (bottom left), and FIRST (bottom right). The serial number is 135790. What should I do?"}
+{"from": "EXPERT", "value": "Read the label of the top right button (\"LEFT\") and tell me."}
+{"from": "SOLVER", "value": "The label of the top right button is \"LEFT\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: RIGHT, LEFT, FIRST, NO, MIDDLE, YES, BLANK, WHAT, UHHH, WAIT, PRESS, READY, OKAY, NOTHING."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

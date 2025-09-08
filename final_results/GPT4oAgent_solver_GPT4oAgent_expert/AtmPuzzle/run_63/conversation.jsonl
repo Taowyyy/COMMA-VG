@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "I see an ATM interface with options to select a transaction type (Deposit or Withdrawal) and a keypad to enter numbers. The screen currently shows \"Please Select Transaction Type\" with an arrow pointing to \"Deposit.\" There are also up and down arrow buttons, an ENTER button, and a DELETE button.\n\nEXPERT: The screen is asking to select a transaction type, and the arrow is currently pointing to \"Deposit.\" Should I select \"Deposit\" or move the arrow to \"Withdrawal\"?"}
+{"from": "EXPERT", "value": "Move the arrow to \"Withdrawal\" and press ENTER. Check your balance. If it is $500 or more, proceed to withdraw $300. If it is less than $500, move the arrow back to \"Deposit\" and press ENTER, then deposit $100."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it is $500 or more, select \"Withdrawal\" and enter $300, then press ENTER. If it is less than $500, select \"Deposit\" and enter $100, then press ENTER."}
+{"from": "SOLVER", "value": "The screen is now asking to enter the PIN for making a withdrawal. I will enter the PIN 4265.\n\npress_4\npress_2\npress_6\npress_5\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it is $500 or more, select \"Withdrawal,\" enter $300, and press ENTER. If it is less than $500, move the arrow to \"Deposit,\" press ENTER, enter $100, and press ENTER."}
+{"from": "SOLVER", "value": "The screen shows \"Making a Withdrawal... Your Current Balance is $839. Enter Amount: Go Back.\" I will enter $300 and press ENTER.\n\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

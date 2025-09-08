@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a blank screen, a circular button, and six buttons labeled \"LIKE,\" \"PRESS,\" \"RIGHT,\" \"WAIT,\" \"WHAT?,\" and \"UR.\" There is also a timer displaying \"Time Left: 50:00\" and a serial number \"123456.\" The expert should be able to solve this puzzle by pressing the \"LIKE\" button."}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label of the \"LIKE\" button. Then, using the label \"LIKE,\" push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "The puzzle consists of five white boxes arranged in a row. Each box contains a letter: F, S, D, Z, and S. There are arrows pointing up and down on the sides of the boxes. The time left is 50:00, and the serial number is 123456. The \"SUBMIT\" button is located at the bottom center."}
+{"from": "EXPERT", "value": "Please describe the arrows pointing up and down on the sides of the boxes."}
+{"from": "SOLVER", "value": "The arrows on the left side of the boxes point up, while the arrows on the right side of the boxes point down."}
+{"from": "EXPERT", "value": "Understood. The arrows indicate the direction of the letter cycles. For example, if the arrow on the left points up, the letter in that box will cycle through the possibilities in ascending order. If the arrow on the right points down, the letter will cycle through the possibilities in descending order. Please start by selecting the correct letter for the first box."}
+{"from": "SOLVER", "value": "up_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Great, now select the correct letter for the second box."}
+{"from": "SOLVER", "value": "up_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Excellent. Continue selecting the correct letters for the remaining boxes. Remember to press the \"SUBMIT\" button once you have set the correct word."}
+{"from": "SOLVER", "value": "up_button_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct! You have set the word \"FSDSZ\". Please press the \"SUBMIT\" button to complete the puzzle."}
+{"from": "SOLVER", "value": "submit"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "I see a display with the word \"RED\" and six buttons labeled \"LEFT,\" \"WHAT,\" \"UR,\" \"HOLD,\" \"OKAY,\" and \"YOU'RE.\" The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the button in the middle right position."}
+{"from": "SOLVER", "value": "The label of the button in the middle right position is \"HOLD.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button that appears in the list for \"HOLD\": \"YOU ARE,\" \"U,\" \"DONE,\" \"UH UH,\" \"YOU,\" \"UR,\" \"SURE,\" \"WHAT?,\" \"YOU'RE,\" \"NEXT,\" \"HOLD,\" \"UH HUH,\" \"YOUR,\" \"LIKE.\""}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The bottom right button is labeled \"YOU'RE.\" Press it."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The bottom right button is labeled \"YOU'RE.\" Press it."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

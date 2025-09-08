@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "I see a 4x4 grid of colored squares: red, blue, green, yellow | magenta, red, green, green | magenta, red, green, red | magenta, red, blue, magenta"}
+{"from": "EXPERT", "value": "Press the blue square in the first row."}
+{"from": "SOLVER", "value": "click_row_0_col_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "How many squares are white now?"}
+{"from": "SOLVER", "value": "That didn't work"}
+{"from": "EXPERT", "value": "Let's try again. Press the magenta square in the first row."}
+{"from": "SOLVER", "value": "There is no magenta square in the first row"}
+{"from": "EXPERT", "value": "Press the magenta square in the second row."}
+{"from": "SOLVER", "value": "click_row_1_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "How many squares are white now?"}
+{"from": "SOLVER", "value": "It was also a mistake"}
+{"from": "EXPERT", "value": "Let's start over. Press the magenta square in the third row (row 2, column 0)."}
+{"from": "SOLVER", "value": "click_row_2_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}

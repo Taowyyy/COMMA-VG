@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a black screen displaying the letters \"UR\" in green. Below the screen, there are six buttons arranged in two rows of three. The buttons are labeled \"UR,\" \"OKAY,\" \"YOU ARE,\" \"SURE,\" \"FIRST,\" and \"MIDDLE.\" At the bottom of the interface, there is a timer showing \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\""}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label of the \"UR\" button. Then, using the label \"UR,\" push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The display shows the word \"LEED\" in green text. The six buttons below it are labeled as follows:\n- Top left: NO\n- Top right: LEFT\n- Middle left: UH HUH\n- Middle right: LIKE\n- Bottom left: YOU'RE\n- Bottom right: DONE\n\nEXPERT: What should I do next?"}
+{"from": "EXPERT", "value": "Read the label on the bottom left button (\"YOU'RE\") and follow these instructions:\n\nPush the first button that appears in this list:\n- YOU\n- YOU'RE\n- UR\n- NEXT\n- UH UH\n- YOU ARE\n- U\n- YOUR\n- WHAT?\n- UH HUH\n- SURE\n- DONE\n- LIKE\n- HOLD"}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

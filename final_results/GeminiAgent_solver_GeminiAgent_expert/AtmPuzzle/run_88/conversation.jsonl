@@ -1,0 +1,45 @@
+{"from": "SOLVER", "value": "The image shows an ATM screen. The screen displays \"Welcome to COMMA Bank\" and \"Please Select Transaction Type:\". There are two options: \"Deposit\" and \"Withdrawal\", with a yellow arrow pointing to \"Deposit\". Below the screen is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter my PIN, which is 4261, but I don't see a place to enter it yet. I need to select a transaction type first. I will ask the expert if I should select deposit or withdrawal first.\n"}
+{"from": "EXPERT", "value": "Given the goal, you need to determine if you should deposit or withdraw. Since you don't know your balance, you should select \"Deposit\" first. Press ENTER to select \"Deposit\".\n"}
+{"from": "SOLVER", "value": "press_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay. The screen should now display \"Please Enter Deposit Amount:\". Use the keypad to enter \"100\" and then press ENTER.\n"}
+{"from": "SOLVER", "value": "The screen now says \"Making a Deposit...\" and \"Enter your PIN:\". I need to enter my PIN, which is 4261.\npress_4\npress_2\npress_6\npress_1\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, press ENTER to submit your PIN.\n"}
+{"from": "SOLVER", "value": "press_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The screen should now display \"Deposit Successful\". If you have at least $500, you will need to withdraw $300. If you do not have at least $500, you are done. What does the screen say?\n"}
+{"from": "SOLVER", "value": "The screen says \"Making a Deposit...\" \"Your Current Balance is $955\" \"Enter Amount:\" and \"Go Back\". There is a yellow arrow pointing to \"Enter Amount:\". Below the screen is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter the deposit amount. I will ask the expert what amount to enter.\n"}
+{"from": "EXPERT", "value": "You have already made the deposit. Press the down arrow to select \"Go Back\" and then press ENTER.\n"}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The screen should now display \"Please Select Transaction Type:\". Use the down arrow to select \"Withdrawal\" and then press ENTER.\n"}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The screen should now display \"Please Enter Withdrawal Amount:\". Use the keypad to enter \"300\" and then press ENTER.\n"}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The screen should now display \"Enter your PIN:\". Enter your PIN, which is 4261, and then press ENTER.\n"}
+{"from": "SOLVER", "value": "press_4\npress_2\npress_6\npress_1\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The screen should now display \"Withdrawal Successful\". You have completed the module.\n"}
+{"from": "SOLVER", "value": "press_4\npress_2\npress_6\npress_1\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

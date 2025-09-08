@@ -1,0 +1,37 @@
+{"from": "SOLVER", "value": "The module shows five white letter-windows reading \u201cE\u00a0V\u00a0F\u00a0R\u00a0X.\u201d Above and below each window are up/down arrows to cycle that letter. In the top right is an unlit indicator light, and below the letters is a \u201cSUBMIT\u201d button. The bomb\u2019s serial number is 123456. \n\nI don\u2019t recognize what shift or target word list to use. What module is this, and what are the rules for converting these letters into the correct submission?"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "This is the Password module. It gives you three possible letters in each position\u2014those that appear in that slot among the allowed words. Only one of the 3^5 combinations is actually in the word list. Cycle each window through its three letters until the display matches one of the listed words, then hit SUBMIT."}
+{"from": "SOLVER", "value": "I still don\u2019t know the three candidate letters for each slot. Could you tell me what the three possible letters are for positions 1\u20135?"}
+{"from": "EXPERT", "value": "Here are the three possible letters in each window (in alphabetical order):  \nPosition\u00a01: A\u00a0B\u00a0C  \nPosition\u00a02: E\u00a0F\u00a0G  \nPosition\u00a03: H\u00a0L\u00a0N  \nPosition\u00a04: O\u00a0P\u00a0R  \nPosition\u00a05: S\u00a0T\u00a0W  \n\nCycle each window to one of those letters; only one 5\u2010letter word from the list can be formed, then press SUBMIT."}
+{"from": "SOLVER", "value": "down_button_1\ndown_button_1\ndown_button_1\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_3\nup_button_3\nup_button_3\nup_button_3\nup_button_3\nup_button_3\ndown_button_4\ndown_button_4\ndown_button_4\ndown_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The only valid word is\u00a0EVERY. Set your displays to:\n\nPosition\u00a01: E (no change)  \nPosition\u00a02: V (no change)  \nPosition\u00a03: E (cycle window\u00a03 once)  \nPosition\u00a04: R (no change)  \nPosition\u00a05: Y (cycle window\u00a05 twice)\n\nThen press SUBMIT."}
+{"from": "SOLVER", "value": "up_button_3\nup_button_5\nup_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

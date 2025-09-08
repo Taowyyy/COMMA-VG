@@ -1,0 +1,11 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"THEY'RE\" in green text. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"FIRST\", \"UH UH\", \"OKAY\", \"DONE\", \"RIGHT\", \"NEXT\". To the right of the display, there is a round indicator that is unlit. At the bottom of the module, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\". \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Read the label of the bottom left button and tell me what it says."}
+{"from": "SOLVER", "value": "action_name: press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Incorrect action. Please read the label of the bottom left button and tell me what it says."}
+{"from": "SOLVER", "value": "RIGHT"}
+{"from": "EXPERT", "value": "Press the button labeled \"YES\" if it's there; if not, press \"NOTHING\", then \"READY\", \"PRESS\", \"NO\", \"WAIT\", \"WHAT\", \"RIGHT\" in that order until you find one."}
+{"from": "SOLVER", "value": "action_name: press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

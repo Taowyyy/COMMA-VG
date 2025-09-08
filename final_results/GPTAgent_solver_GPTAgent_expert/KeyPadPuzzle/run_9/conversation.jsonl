@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a 2\u00d72 keypad of four symbols:\n\n\u2022 Top\u2010left: two mirrored curly \u201comega\u201d\u2010type shapes facing each other.  \n\u2022 Top\u2010right: a backwards C with a small filled square dot just inside its opening.  \n\u2022 Bottom\u2010left: a circle with a short vertical stem below (like a simplified \u03c6).  \n\u2022 Bottom\u2010right: a reversed \u201cE\u201d\u2010shape with two dots above and a little tail on its lower right.\n\nGiven these descriptions, what are the official names of each symbol in the manual, and in what order should I press them?"}
+{"from": "EXPERT", "value": "Looking at the six vertical stacks below the instructions, you will find that only the third column (the one whose top\u2010four entries are \u00a9, the curly \u201cmoustache,\u201d Q, \u2026) contains all four of the little keypad\u2010icons shown in the 2\u00d72.  In fact, reading them off from top down that column you get:\n\n  1) \u00a9  \n  2) the curly\u2010moustache\u2010shaped symbol  \n  3) Q  \n  4) the little \u201cn\u201d\u2010shaped symbol  \n\nSo you simply press, in that order, the four buttons in column\u00a03."}
+{"from": "SOLVER", "value": "press_top_right_button\npress_top_left_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

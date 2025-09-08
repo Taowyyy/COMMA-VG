@@ -1,0 +1,37 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Welcome to COMMA Bank\" and prompts to \"Please Select Transaction Type: Deposit or Withdrawal.\"\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- The current selection is indicated by an arrow pointing to \"Deposit.\"\n- There is a timer showing \"Time Left: 50:00\" and a serial number \"135790.\"\n\nI need to select the transaction type and then enter the PIN number. \n\nTo select \"Withdrawal,\" I need to press the down arrow once and then press enter. After that, I will enter the PIN number 7441 and press enter.\n\nActions:\npress_down_arrow\npress_enter\npress_7\npress_4\npress_4\npress_1\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You need to check your balance first. Select \"Check Balance\" by pressing the down arrow until it is highlighted, then press enter. If your balance is at least $500, proceed with the withdrawal. If not, proceed with the deposit.\n\nActions:\n1. Press down arrow until \"Check Balance\" is selected.\n2. Press enter.\n3. If balance \u2265 $500, select \"Withdrawal\" and withdraw $300.\n4. If balance < $500, select \"Deposit\" and deposit $100."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Making a Withdrawal...\" and shows \"Your Current Balance is $438.\"\n- It prompts to \"Enter Amount\" or \"Go Back.\"\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- There is a timer showing \"Time Left: 50:00\" and a serial number \"135790.\"\n\nI need to deposit $100 since the balance is less than $500. \n\nTo do this, I will press the down arrow to select \"Go Back,\" then press enter. After that, I will select \"Deposit\" by pressing the up arrow and then press enter. Finally, I will enter the amount 100 and press enter.\n\nActions:\npress_down_arrow\npress_enter\npress_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Follow these steps:\n\n1. Press the down arrow to select \"Go Back.\"\n2. Press enter.\n3. Press the up arrow to select \"Deposit.\"\n4. Press enter.\n5. Enter the amount 100 by pressing 1, 0, 0.\n6. Press enter.\n\nThis will deposit $100 into your account."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great job! You've successfully deposited $100 into your account. If you need to perform any other transactions, follow the prompts on the screen. If you're done, make sure to log out securely."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Making a Deposit...\" and prompts to \"Enter your PIN: ***\" with an option to \"Go Back.\"\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- There is a timer showing \"Time Left: 50:00\" and a serial number \"135790.\"\n\nI need to enter the PIN number 7441 and press enter.\n\nActions:\npress_7\npress_4\npress_4\npress_1\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

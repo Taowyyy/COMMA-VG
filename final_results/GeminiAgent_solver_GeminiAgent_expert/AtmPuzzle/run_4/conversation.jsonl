@@ -1,0 +1,25 @@
+{"from": "SOLVER", "value": "The image shows an ATM screen. The screen displays \"Welcome to COMMA Bank\" and \"Please Select Transaction Type:\". There are two options: \"Deposit\" and \"Withdrawal\", with a yellow arrow pointing to \"Deposit\". Below the screen is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter my PIN, which is 5763.\npress_5\npress_7\npress_6\npress_3\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the PIN is entered. Now, press the down arrow once to select \"Withdrawal\". Then, press ENTER. You will be prompted to enter the amount. Enter 300, then press ENTER. If you cannot withdraw, press the up arrow once to select \"Deposit\", then press ENTER. Enter 100, then press ENTER.\n"}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, you've selected \"Withdrawal\". Now, enter 300, then press ENTER. If you cannot withdraw, press the up arrow once to select \"Deposit\", then press ENTER. Enter 100, then press ENTER.\n"}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, you've entered 300 and pressed enter. If the transaction was successful, you are done. If not, press the up arrow once to select \"Deposit\", then press ENTER. Enter 100, then press ENTER.\n"}
+{"from": "SOLVER", "value": "I'm not sure if the transaction was successful. I will ask the expert. The screen shows the ATM interface. It says \"Making a Withdrawal...\" and \"Enter your PIN: ***\". There is a \"Go Back\" option. Below that is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I'm not sure if the withdrawal was successful.\n"}
+{"from": "EXPERT", "value": "Okay, it seems the withdrawal failed. Press the up arrow once to select \"Go Back\", then press ENTER. Then, press the up arrow once to select \"Deposit\", then press ENTER. Enter 100, then press ENTER.\n"}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter\npress_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a symbol. The symbols are a Cyrillic letter, a Cyrillic letter with a dot, a star, and a letter. The time left is 50 minutes and 0 seconds, and the serial number is 123456. The expert cannot see the image."}
+{"from": "EXPERT", "value": "Look for the column that contains all four symbols: a Cyrillic letter, a Cyrillic letter with a dot, a star, and a letter. Press the buttons in the order they appear from top to bottom within that column."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

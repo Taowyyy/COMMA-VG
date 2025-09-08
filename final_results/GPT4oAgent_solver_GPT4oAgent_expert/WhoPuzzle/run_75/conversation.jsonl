@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The puzzle is a display with the word \"SAYS\" at the top and six buttons below it labeled: LIKE, PRESS, WAIT, OKAY, YES, and FIRST. The serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the button in the Bottom Right position."}
+{"from": "SOLVER", "value": "The label of the button in the Bottom Right position is \"FIRST\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the button labeled \"LEFT\"."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please clarify the label of the top left button."}
+{"from": "SOLVER", "value": "The label of the top left button is \"LIKE\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the button labeled \"LEFT\"."}
+{"from": "SOLVER", "value": "There is no button labeled \"LEFT\". The labels are LIKE, PRESS, WAIT, OKAY, YES, and FIRST. What should I do next?"}
+{"from": "EXPERT", "value": "EXPERT: My apologies. Push the button labeled \"OKAY\"."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

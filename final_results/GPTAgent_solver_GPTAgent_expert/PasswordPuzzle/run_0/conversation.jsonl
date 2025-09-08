@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "I\u2019m looking at a Password module with five letter slots. From left to right they currently read: A\u00a0F\u00a0B\u00a0J\u00a0M. Each slot has an up arrow above it and a down arrow below it to cycle the letter. The bomb\u2019s serial is 123456. What valid five\u2011letter word should I set?"}
+{"from": "EXPERT", "value": "Cycle slot\u00a02 from F to G (up once), slot\u00a03 from B to A (down once), slot\u00a04 from J to I (down once), and slot\u00a05 from M to N (up once). That spells AGAIN. Press Submit."}
+{"from": "SOLVER", "value": "up_button_2\ndown_button_3\ndown_button_4\nup_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a gray square with four white squares inside. Each white square contains a different symbol. The top left square has an inverted question mark. The top right square has a Cyrillic letter that looks like a backwards 6. The bottom left square has a Cyrillic letter that looks like a stylized X. The bottom right square has a Cyrillic letter that looks like a T with a B below it. There is a circle in the top right corner of the gray square. Below the four squares, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, look at the grid of symbols below the instructions. Find the column that contains all four symbols from the keypad: the inverted question mark, the backwards 6, the stylized X, and the T with a B below it. Press the buttons in that column in the order they appear from top to bottom.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. I need to press the buttons corresponding to the symbols in the order they appear in the image, from top to bottom.\npress_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

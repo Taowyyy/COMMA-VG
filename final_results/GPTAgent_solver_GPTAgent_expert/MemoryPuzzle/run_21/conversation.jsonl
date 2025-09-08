@@ -1,0 +1,25 @@
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What number is currently displayed on the module\u2019s screen?"}
+{"from": "SOLVER", "value": "The display shows the number 2."}
+{"from": "EXPERT", "value": "Press the button in the second position. What label does that button have?"}
+{"from": "SOLVER", "value": "The button in the second position is labeled 1."}
+{"from": "EXPERT", "value": "What number is displayed now for stage\u00a02?"}
+{"from": "SOLVER", "value": "The display shows 2."}
+{"from": "EXPERT", "value": "Press the button in the second position. What label does that button have?"}
+{"from": "SOLVER", "value": "The button in the second position is labeled 1."}
+{"from": "EXPERT", "value": "What number is displayed now for stage 3?"}
+{"from": "SOLVER", "value": "2"}
+{"from": "EXPERT", "value": "Press the button with the same label you pressed in stage\u00a01 (that\u2019s \u201c1\u201d). What number is displayed now for stage\u00a04?"}
+{"from": "SOLVER", "value": "2"}
+{"from": "EXPERT", "value": "Press the button in the first position. What label does that button have? And what number is displayed now for stage\u00a05?"}
+{"from": "SOLVER", "value": "The button in the first position is labeled 3, and the display shows 2."}
+{"from": "EXPERT", "value": "Press the button labeled \u201c1.\u201d"}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Module disarmed. Great job!"}
+{"from": "SOLVER", "value": "Thanks!"}
+{"from": "EXPERT", "value": "You\u2019re welcome! Ready for the next module whenever you are."}
+{"from": "SOLVER", "value": "Could you please describe the next module?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.2"}

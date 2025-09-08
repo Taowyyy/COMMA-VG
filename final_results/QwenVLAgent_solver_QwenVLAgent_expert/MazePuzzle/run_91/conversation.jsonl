@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with walls and open spaces. There are four colored balls: green, blue, red, and yellow. The green ball is in the center of the grid, the blue ball is on the right side, the red ball is on the left side, and the yellow ball is on the bottom. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The green ball is in the center, so the accepting position is marked with a green sphere. Start at the green ball and navigate the mouse to the accepting position. Remember, the mouse can only move into white squares and cannot move into dark squares."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Good move! Now, move_left to reach the accepting position. Press the circular button with the green sphere to disarm the module."}
+{"from": "SOLVER", "value": "move_left"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Perfect! Press the green sphere button now."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The green sphere is in the accepting position. Press the green sphere button to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The green sphere is in the accepting position. Press the green sphere button to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

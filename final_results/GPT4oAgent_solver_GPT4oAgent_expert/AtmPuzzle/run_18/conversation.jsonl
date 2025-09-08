@@ -1,0 +1,32 @@
+{"from": "SOLVER", "value": "I see an ATM interface with options to select a transaction type: Deposit or Withdrawal. The current selection is Deposit. There are buttons for numbers 0-9, up and down arrows, enter, and delete. The screen also shows a timer with 50 minutes left and a serial number 135790.\n\nEXPERT: I need to select the transaction type and enter a PIN. The current selection is Deposit. Should I proceed with Deposit or switch to Withdrawal?"}
+{"from": "EXPERT", "value": "Switch to Withdrawal using the down arrow. Press ENTER to select Withdrawal. Then, check your balance. If it's $500 or more, proceed to withdraw $300. If it's less than $500, switch back to Deposit using the up arrow and deposit $100."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it's $500 or more, use the number buttons to enter 300, then press ENTER to withdraw. If it's less than $500, press the up arrow to switch to Deposit, press ENTER, use the number buttons to enter 100, and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_7\npress_2\npress_0\npress_1\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "If your balance is $7201, proceed to withdraw $300 by pressing 3, 0, 0, then ENTER. If $7201 is not your balance, switch to Deposit using the up arrow, press ENTER, enter 100 using the number buttons, and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great! You've successfully withdrawn $300. If you need to perform any other transactions, follow the same procedure. If not, you can safely exit the ATM interface."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You've already withdrawn $300. If you need to perform another transaction, follow the same steps. If not, you can exit the ATM interface."}
+{"from": "SOLVER", "value": "I see an ATM interface with a current balance of $478. The screen prompts to enter an amount of 30030. There are buttons for numbers 0-9, up and down arrows, enter, and delete. The screen also shows a timer with 50 minutes left and a serial number 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Switch to Deposit using the up arrow, press ENTER, enter 100 using the number buttons, and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. There are four buttons labeled A, S, C, and K. The expert should be able to solve this puzzle."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. Press the button whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have completed stage 1. The expert should now proceed to stage 2 and follow the same instructions."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.4"}

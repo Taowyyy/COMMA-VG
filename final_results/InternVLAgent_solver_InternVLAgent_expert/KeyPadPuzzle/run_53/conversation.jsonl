@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The image shows a 2x2 grid with four symbols: a Greek letter lambda (\u03bb), a copyright symbol (\u00a9), a smiley face, and a star. Below the grid, there is a timer indicating 50:00 seconds left and a serial number 123456.\n\nTo proceed, I will press the top-left button."}
+{"from": "EXPERT", "value": "Great, please continue pressing the buttons in the order their symbols appear from top to bottom within the column that has all four symbols."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Excellent. Now, please press the top-right button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Great job! You have successfully pressed the buttons in the correct order. The puzzle is now solved. Congratulations!"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_left_button\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

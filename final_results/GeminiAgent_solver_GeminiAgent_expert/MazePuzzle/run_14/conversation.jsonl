@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The image shows a maze with a black background and white paths. There are five colored circles: green in the top left, blue in the top right, gray in the bottom left, red below the gray, and yellow in the bottom right. There is also a large yellow circle in the center of the maze. In the top right corner, there is a gray circle. Below the maze, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to move the yellow circle in the center to the gray circle in the top right. I will need to ask the expert for the path.\n"}
+{"from": "EXPERT", "value": "The central torus is yellow. According to the table, the accepting position is the yellow sphere. You need to move the gray sphere, not the yellow one. The gray sphere is the mouse. The yellow sphere is the accepting position. Navigate the mouse to the yellow sphere and press the button.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. I need to move the gray circle to the yellow circle in the center of the maze. I will need to ask the expert for the path.\n"}
+{"from": "EXPERT", "value": "You are correct. Please describe the current position of the gray mouse within the maze, relative to the yellow accepting position.\n"}
+{"from": "SOLVER", "value": "The gray circle is two squares to the left and one square down from the yellow circle.\n"}
+{"from": "EXPERT", "value": "Move the mouse right two squares, then up one square. Press the button.\n"}
+{"from": "SOLVER", "value": "move_right\nmove_right\nmove_up\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Module disarmed.\n"}
+{"from": "SOLVER", "value": "move_right\nmove_right\nmove_up\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

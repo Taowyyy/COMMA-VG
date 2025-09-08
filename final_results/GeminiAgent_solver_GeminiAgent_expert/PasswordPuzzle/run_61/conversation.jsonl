@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with five letter slots. The current letters are H, P, U, R, and E. There are up and down arrow buttons above and below each letter slot. There is a submit button below the letter slots. The time left is 100:00 and the serial number is 123456. I need to spell the word \"HAPPY\". I need to change the U to an A, the R to a P, and the E to a Y. I will ask the expert for the correct sequence of actions.\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, cycle the third letter down once to change U to A. Then, cycle the fourth letter down once to change R to P. Finally, cycle the fifth letter down once to change E to Y. Then press submit.\n"}
+{"from": "SOLVER", "value": "down_button_3\ndown_button_4\ndown_button_5\nsubmit\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct.\n"}
+{"from": "SOLVER", "value": "The image shows a puzzle with five letter slots. The current letters are H, P, T, T, and D. There are up and down arrow buttons above and below each letter slot. There is a submit button below the letter slots. The time left is 100:00 and the serial number is 123456. I need to spell the word \"HAPPY\". I need to change the first T to an A, the second T to a P, and the D to a Y. I will ask the expert for the correct sequence of actions.\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

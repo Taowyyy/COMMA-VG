@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a black rectangle at the top containing the green text \"LED\". Below this are six white buttons arranged in two columns of three. The left column buttons read \"LEFT\", \"LIKE\", and \"WHAT\" from top to bottom. The right column buttons read \"UH UH\", \"FIRST\", and \"YES\" from top to bottom. In the top right corner of the panel is a small circle. At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Read the label of the button in the middle left position. Then, push the first button in the list corresponding to that label.\n"}
+{"from": "SOLVER", "value": "press_middle_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the middle left button is \"LIKE\". Push the \"YOU'RE\" button.\n"}
+{"from": "SOLVER", "value": "I don't see a \"YOU'RE\" button. I need to ask the expert again. The image shows a gray panel with a black rectangle at the top containing the green text \"LED\". Below this are six white buttons arranged in two columns of three. The left column buttons read \"LEFT\", \"LIKE\", and \"WHAT\" from top to bottom. The right column buttons read \"UH UH\", \"FIRST\", and \"YES\" from top to bottom. In the top right corner of the panel is a small circle. At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Read the label of the button in the middle left position. Then, push the first button in the list corresponding to that label.\n"}
+{"from": "SOLVER", "value": "press_middle_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the middle left button is \"LIKE\". Push the \"YOU'RE\" button.\n"}
+{"from": "SOLVER", "value": "I don't see a \"YOU'RE\" button. I need to ask the expert again. The image shows a gray panel with a black rectangle at the top containing the green text \"LED\". Below this are six white buttons arranged in two columns of three. The left column buttons read \"LEFT\", \"LIKE\", and \"WHAT\" from top to bottom. The right column buttons read \"UH UH\", \"FIRST\", and \"YES\" from top to bottom. In the top right corner of the panel is a small circle. At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Read the display. Then, read the label of the button indicated by the display. Then, push the first button in the list corresponding to that label.\n"}
+{"from": "SOLVER", "value": "The display reads \"LED\". The button corresponding to \"LED\" is the top left button, which reads \"LEFT\".\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

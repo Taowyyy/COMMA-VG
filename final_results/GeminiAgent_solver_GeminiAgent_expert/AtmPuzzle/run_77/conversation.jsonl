@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "The image shows an ATM screen. The screen displays \"Welcome to COMMA Bank\" and \"Please Select Transaction Type:\". There are two options: \"Deposit\" and \"Withdrawal\", with a yellow arrow pointing to \"Deposit\". Below the screen is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to select \"Withdrawal\". I should press the down arrow to select \"Withdrawal\" and then press enter.\npress_down_arrow\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, you've selected \"Withdrawal\". The screen now says \"Please Enter Amount:\". There is a form with a blinking cursor. You need to enter 300. Use the keypad to enter 300, then press enter.\n"}
+{"from": "SOLVER", "value": "Okay, the screen now says \"Making a Withdrawal...\" and \"Enter your PIN:\". I need to enter my PIN, which is 9399.\npress_9\npress_3\npress_9\npress_9\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, you've entered your PIN. The screen now says \"Please Confirm Withdrawal of $300\". There are two options: \"Confirm\" and \"Cancel\", with the arrow pointing to \"Confirm\". Press enter to confirm.\npress_enter\n"}
+{"from": "SOLVER", "value": "press_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the screen now says \"Transaction Successful. Please take your cash.\" The module is solved.\n"}
+{"from": "SOLVER", "value": "Okay, the screen now says \"Making a Withdrawal...\" and \"Your Current Balance is $989\". It also says \"Enter Amount:\" with a yellow arrow pointing to it. Below that is \"Go Back\". There is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter the amount to withdraw, which is 300.\npress_3\npress_0\npress_0\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

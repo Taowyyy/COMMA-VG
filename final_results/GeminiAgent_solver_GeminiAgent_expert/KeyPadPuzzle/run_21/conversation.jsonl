@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a gray square with four white squares inside, arranged in a 2x2 grid. Each white square contains a different symbol. The top left square has a circled C, the top right has a symbol that looks like a backwards 3 with a squiggle, the bottom left has a symbol that looks like a stylized omega, and the bottom right has a symbol that looks like a stylized w with a small hook on top. There is a small circle in the top right corner of the gray square. Below the grid, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "The column with all four symbols from the keypad is the third column. Press the buttons in the following order: the circled C, the backwards 3 with a squiggle, the stylized omega, and the stylized w with a small hook on top.\n"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

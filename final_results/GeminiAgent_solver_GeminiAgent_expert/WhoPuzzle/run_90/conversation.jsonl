@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"YOUR\" in green. Below that are six white buttons arranged in two columns of three. The buttons from top to bottom and left to right read: \"LIKE\", \"NEXT\", \"YOU'RE\", \"NOTHING\", \"BLANK\", and \"UR\". In the top right corner is a small circle. At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to select the button that matches the word at the top. I should press the button that says \"YOU'RE\".\npress_middle_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Read the label of the button in the middle left position.\n"}
+{"from": "SOLVER", "value": "The button in the middle left position says \"YOU'RE\". I made a mistake, I should have pressed the button that says \"UR\".\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using \"YOU'RE\", push the first button in its list.\n"}
+{"from": "SOLVER", "value": "The first button in the list of \"YOU'RE\" is \"LIKE\".\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

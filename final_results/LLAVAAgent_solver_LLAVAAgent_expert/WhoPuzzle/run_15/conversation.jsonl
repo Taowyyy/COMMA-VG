@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows a digital display with the word \"SEE\" at the top. Below the word \"SEE,\" there are four buttons, each labeled with a different action: \"LEFT,\" \"RIGHT,\" \"HOLD,\" and \"BLANK.\" The buttons are arranged in a 2x2 grid. The time left for solving the puzzle is 50:00, and the serial number is 123456. "}
+{"from": "EXPERT", "value": "Based on the display, the label for the button in the top left corner is \"LEFT.\" To proceed to step 2, please push the first button that appears in its corresponding list:\n\n\"LEFT\": RIGHT, LEFT, FIRST, NO, MIDDLE, YES, BLANK, WHAT, UHHH, WAIT, PRESS, READY, OKAY, NOTHING\n\nPlease push the \"LEFT\" button. "}
+{"from": "SOLVER", "value": "press_top_left_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great! Now that you have pushed the \"LEFT\" button, please proceed to step 3 to determine which button to push next.\n\nStep 3:\nBased on the display, ask the SOLVER to read the label of the next button and proceed to step 4:\n\n\"READY\": LEFT, OKAY, WHAT, MIDDLE, LEFT, PRESS, RIGHT, BLANK, READY, NO, FIRST, UHHH, NOTHING, WAIT\n\nPlease read the label of the next button. "}
+{"from": "SOLVER", "value": "The label of the next button is \"RIGHT.\" "}
+{"from": "EXPERT", "value": "Great! Based on the label \"RIGHT,\" please push the button in the top right corner. "}
+{"from": "SOLVER", "value": "press_top_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great! Now that you have pushed the \"RIGHT\" button, please proceed to step 4 to determine which button to push next.\n\nStep 4:\nBased on the display, ask the SOLVER to read the label of the next button and proceed to step 5:\n\n\"FIRST\": LEFT, OKAY, YES, MIDDLE, NO, RIGHT, NOTHING, UHHH, WAIT, PRESS, READY, OKAY, NOTHING\n\nPlease read the label of the next button. "}
+{"from": "SOLVER", "value": "The label of the next button is \"FIRST.\" "}
+{"from": "EXPERT", "value": "Great! Based on the label \"FIRST,\" please push the button in the top right corner. "}
+{"from": "SOLVER", "value": "press_top_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

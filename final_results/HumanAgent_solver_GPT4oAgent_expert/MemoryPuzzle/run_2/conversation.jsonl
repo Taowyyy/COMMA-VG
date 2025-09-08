@@ -1,0 +1,26 @@
+{"from": "SOLVER", "value": "I see a display which says 2. There are 4 buttons labeled 3,1,2,4"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display for Stage 2?"}
+{"from": "SOLVER", "value": "4"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display for Stage 3?"}
+{"from": "SOLVER", "value": "2"}
+{"from": "EXPERT", "value": "Press the button labeled \"1\"."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display for Stage 4?"}
+{"from": "SOLVER", "value": "3"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display for Stage 5?"}
+{"from": "SOLVER", "value": "3"}
+{"from": "EXPERT", "value": "Press the button labeled \"1\"."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

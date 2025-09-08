@@ -1,0 +1,24 @@
+{"from": "SOLVER", "value": "I see a display with the word HOLD ON. There are 6 buttons labele YOUR, UH HUH, BLANK, UH UH, YOU, READY"}
+{"from": "EXPERT", "value": "Read the label of the button in the Bottom Right position."}
+{"from": "SOLVER", "value": "IT says READY"}
+{"from": "EXPERT", "value": "Press the button labeled \"YES.\""}
+{"from": "SOLVER", "value": "THere is no button labeled YES."}
+{"from": "EXPERT", "value": "Press the button labeled \"OKAY.\""}
+{"from": "SOLVER", "value": "THere is no button with that label. THe buttons are as I mentioned before"}
+{"from": "EXPERT", "value": "Press the button labeled \"WHAT.\""}
+{"from": "SOLVER", "value": "THere is no button labeled WHAT. The buttons are labeled YOUR, UH HUH, BLANK, UH UH, YOU, READY"}
+{"from": "EXPERT", "value": "Press the button labeled \"MIDDLE.\""}
+{"from": "SOLVER", "value": "THere is no button labeled MIDDLE"}
+{"from": "EXPERT", "value": "Press the button labeled \"LEFT.\""}
+{"from": "SOLVER", "value": "There is no button labeled LEFT"}
+{"from": "EXPERT", "value": "Press the button labeled \"PRESS.\""}
+{"from": "SOLVER", "value": "There is no button with that label"}
+{"from": "EXPERT", "value": "Press the button labeled \"READY.\""}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"NOTHING.\""}
+{"from": "SOLVER", "value": "There is no button labeled NOTHING"}
+{"from": "EXPERT", "value": "Press the button labeled \"UHHH.\""}
+{"from": "SOLVER", "value": "There is no button with that label"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,24 @@
+{"from": "SOLVER", "value": "The image shows an ATM screen. The screen displays \"Welcome to COMMA Bank\" and \"Please Select Transaction Type:\". There are two options: \"Deposit\" and \"Withdrawal\", with a yellow arrow pointing to \"Deposit\". Below the screen is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to select the transaction type. I will ask the expert if I should select deposit or withdrawal.\n"}
+{"from": "EXPERT", "value": "Okay, I understand. Do you know if your balance is at least $500? If it is, select \"Withdrawal\". Otherwise, select \"Deposit\".\n"}
+{"from": "SOLVER", "value": "I do not know my balance. I will select \"Deposit\".\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, the screen should now display \"Please Enter Deposit Amount:\". Use the keypad to enter \"100\" and then press \"ENTER\".\n"}
+{"from": "SOLVER", "value": "The screen now displays \"Making a Deposit...\" and \"Enter your PIN:\". There is a yellow arrow pointing to \"Enter your PIN:\". Below that is \"Go Back\". There is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter my PIN, which is 5703.\npress_5\npress_7\npress_0\npress_3\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, now press \"ENTER\".\n"}
+{"from": "SOLVER", "value": "press_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The screen should now display \"Deposit Successful\". The module is solved.\n"}
+{"from": "SOLVER", "value": "press_enter\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the module is solved. You can move on to the next puzzle.\n"}
+{"from": "SOLVER", "value": "press_enter\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the module is solved. You can move on to the next puzzle.\n"}
+{"from": "SOLVER", "value": "press_enter\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

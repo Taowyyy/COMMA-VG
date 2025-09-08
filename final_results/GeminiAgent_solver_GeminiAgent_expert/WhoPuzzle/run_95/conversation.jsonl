@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a black rectangle at the top that says \"SAYS\" in green text. Below that are six white buttons arranged in two columns of three. The buttons from top to bottom, left to right, say \"YOUR\", \"LEFT\", \"UH HUH\", \"SURE\", \"UH UH\", and \"BLANK\". There is a circle in the top right corner of the panel. At the bottom of the panel, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, the display says \"SAYS\". According to step 1, read the label of the Bottom Right button. Then, using that label, follow step 2 to determine which button to press.\n"}
+{"from": "SOLVER", "value": "The bottom right button says \"BLANK\". Step 2 says if the display says \"SAYS\" and the bottom right button says \"BLANK\", press the bottom left button.\npress_bottom_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "That is incorrect. Step 1 says if the display says \"SAYS\", read the label of the Bottom Right button. The Bottom Right button says \"BLANK\". Now, using \"BLANK\" in step 2, press the button that appears first in the list.\n"}
+{"from": "SOLVER", "value": "Okay, the bottom right button says \"BLANK\". Step 2 says if the bottom right button says \"BLANK\", press the middle right button.\npress_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct.\n"}
+{"from": "SOLVER", "value": "Okay, I made a mistake. Let's try again. The display says \"SAYS\". The bottom right button says \"BLANK\". Step 2 says if the bottom right button says \"BLANK\", press the middle right button.\npress_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

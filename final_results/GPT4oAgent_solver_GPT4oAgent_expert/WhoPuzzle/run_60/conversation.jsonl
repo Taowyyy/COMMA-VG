@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the word \"SEE\" and six buttons labeled: \n- Top left: U\n- Top right: WAIT\n- Middle left: NO\n- Middle right: SURE\n- Bottom left: NEXT\n- Bottom right: BLANK\n\nWhat should I do?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"BLANK\") and tell me what it says."}
+{"from": "SOLVER", "value": "The label of the bottom right button says \"BLANK\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: WAIT, RIGHT, OKAY, MIDDLE, BLANK, PRESS, READY, NOTHING, NO, WHAT, LEFT, UHHH, YES, FIRST."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

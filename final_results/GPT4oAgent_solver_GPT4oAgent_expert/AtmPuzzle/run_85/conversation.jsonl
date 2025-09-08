@@ -1,0 +1,36 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Welcome to COMMA Bank\" and prompts to \"Please Select Transaction Type: Deposit Withdrawal\".\n- There is a yellow arrow pointing to \"Deposit\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to select the \"Withdrawal\" option and then enter the PIN number 2522.\n\npress_down_arrow\npress_enter\npress_2\npress_5\npress_2\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the down arrow to select \"Withdrawal\" and press enter. Check your balance. If the balance is at least $500, proceed to withdraw $300. If the balance is less than $500, select \"Deposit\" and deposit $100."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Making a Withdrawal...\" and shows \"Your Current Balance is $112\".\n- It prompts to \"Enter Amount\" with an option to \"Go Back\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nThe current balance is $112, which is less than $500. What should I do next?"}
+{"from": "EXPERT", "value": "Press the down arrow to select \"Go Back\" and press enter. Then, select \"Deposit\" and press enter. Enter the amount $100 using the keypad and press enter to complete the deposit."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Wait for the confirmation message that the deposit was successful. If prompted, select \"Go Back\" and press enter. Then, check your balance to ensure the deposit was processed. If the balance is now at least $500, proceed to withdraw $300. If not, you may need to deposit additional funds."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Making a Deposit...\" and prompts to \"Enter your PIN: ***\".\n- There is a yellow arrow pointing to \"Enter your PIN\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to enter the PIN number 2522 to proceed with the deposit. What should I do next?"}
+{"from": "EXPERT", "value": "Enter the PIN number 2522 using the keypad and press enter."}
+{"from": "SOLVER", "value": "press_2\npress_5\npress_2\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Wait for the confirmation message that the deposit was successful. If prompted, select \"Go Back\" and press enter. Then, check your balance to ensure the deposit was processed. If the balance is now at least $500, proceed to withdraw $300. If not, you may need to deposit additional funds."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Making a Deposit...\" and prompts to \"Enter your PIN: ****\".\n- There is a yellow arrow pointing to \"Enter your PIN\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI have entered the PIN number 2522. What should I do next?"}
+{"from": "EXPERT", "value": "Wait for the confirmation message that the deposit was successful. If prompted, select \"Go Back\" and press enter. Then, check your balance to ensure the deposit was processed. If the balance is now at least $500, proceed to withdraw $300. If not, you may need to deposit additional funds."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

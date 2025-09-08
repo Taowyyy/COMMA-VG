@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Welcome to COMMA Bank\" and prompts to \"Please Select Transaction Type: Deposit Withdrawal\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- The current selection is indicated by an arrow pointing to \"Deposit\".\n- There is a timer showing \"Time Left: 50:00\" and a serial number \"135790\".\n\nI need to select the transaction type and then enter the PIN number 4261.\n\nTo select \"Withdrawal\", I will press the down arrow once and then press enter. After that, I will enter the PIN number.\n\nActions:\npress_down_arrow\npress_enter\npress_4\npress_2\npress_6\npress_1\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "After entering the PIN, check the balance. If the balance is at least $500, select \"Withdraw\" and enter $300. If the balance is less than $500, select \"Deposit\" and enter $100. Use the up and down arrows to navigate and the enter button to confirm selections."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Making a Withdrawal...\" and shows the current balance as $955.\n- It prompts to \"Enter Amount\" or \"Go Back\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- There is a timer showing \"Time Left: 50:00\" and a serial number \"135790\".\n\nSince the balance is $955, I will proceed to withdraw $300.\n\nActions:\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

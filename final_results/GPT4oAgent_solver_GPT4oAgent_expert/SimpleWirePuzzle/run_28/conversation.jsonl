@@ -1,0 +1,5 @@
+{"from": "SOLVER", "value": "I see an image of a bomb defusal puzzle with six wires. The wires are colored as follows from top to bottom: yellow, red, black, black, black, black. The serial number of the bomb is 135790. I need to know which wires to cut."}
+{"from": "EXPERT", "value": "Since there is exactly one yellow wire and the serial number ends in an even digit, follow these steps:\n\n1. Check if there is exactly one yellow wire and more than one white wire. There are no white wires, so this condition does not apply.\n2. Check if there are no red wires. There is one red wire, so this condition does not apply.\n3. Otherwise, cut the fourth wire.\n\nSo, cut the fourth wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface from COMMA Bank. The screen displays a welcome message and prompts the user to select a transaction type, with options for \"Deposit\" and \"Withdrawal.\" The current selection is \"Deposit,\" indicated by an arrow pointing to it. There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The time left is 50:00, and the serial number is 135790.\n\nI need to select \"Withdrawal\" and then enter the PIN number 5763.\n\npress_down_arrow\npress_enter\npress_5\npress_7\npress_6\npress_3\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it's $500 or more, select \"Withdrawal,\" enter $300, and press ENTER. If less than $500, select \"Deposit,\" enter $100, and press ENTER."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with a message indicating \"Making a Withdrawal...\" and a current balance of $582. It prompts to enter an amount or go back. The keypad includes numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The time left is 50:00, and the serial number is 135790.\n\nSince the balance is $582, I will proceed to withdraw $300.\n\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

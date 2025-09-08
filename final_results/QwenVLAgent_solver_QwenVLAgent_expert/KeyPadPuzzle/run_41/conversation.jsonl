@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four squares containing different symbols. The top left square has a star, the top right square has a stylized letter, the bottom left square has a stylized letter, and the bottom right square has another stylized letter. There is also a timer indicating 50:00 and a serial number 123456."}
+{"from": "EXPERT", "value": "The puzzle involves matching symbols from a keypad to the ones in the image. Focus on the column with all four symbols. The order of the symbols in that column is crucial. Press the buttons in the order they appear from top to bottom."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct! You've matched the symbols in the correct order. The solution is to press the buttons in the order of the symbols from top to bottom in the column with all four symbols."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

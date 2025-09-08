@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"LEED\" in green letters. Below the display, there are six buttons arranged in two columns and three rows. The buttons from top to bottom on the left column are labeled \"NO,\" \"UH HUH,\" and \"YOU'RE.\" The buttons from top to bottom on the right column are labeled \"LEFT,\" \"LIKE,\" and \"DONE.\" There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. There is also an unlit indicator with a circular shape on the top right corner of the module.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button labeled \"BOTTOM LEFT\" and tell me the word."}
+{"from": "SOLVER", "value": "action_press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

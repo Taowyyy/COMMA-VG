@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a display area at the top center that reads \"SAYS.\" Below the display area, there are six buttons arranged in two rows of three. The buttons from left to right are labeled \"READY,\" \"OKAY,\" \"NO,\" \"UR,\" \"LIKE,\" and \"UHHH.\" At the bottom of the interface, there is a timer displaying \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\""}
+{"from": "EXPERT", "value": "Based on the display \"SAYS,\" read the label of the \"OKAY\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"OKAY\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"OKAY\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

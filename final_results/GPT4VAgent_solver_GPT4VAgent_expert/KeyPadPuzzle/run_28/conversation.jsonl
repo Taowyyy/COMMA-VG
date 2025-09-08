@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each button has a different symbol on it. The top left button has a symbol that looks like a squiggly 'N'. The top right button has a symbol resembling a fancy 'H' or a 'K' with an extra line. The bottom left button has an uppercase 'A', and the bottom right button has a symbol that looks like a stick figure without a head, or a lambda (\u03bb) with an extra line.\n\nThere is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" displayed at the bottom of the panel. Above the panel, there is a small circle which might indicate a light or a sensor of some sort.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the buttons in this order: squiggly 'N', the 'A', lambda with an extra line, and then the fancy 'H' or 'K'."}
+{"from": "SOLVER", "value": "action_press_top_left_button\n\\naction_press_bottom_left_button\n\\naction_press_bottom_right_button\n\\naction_press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct, that's the right sequence. Keep going."}
+{"from": "SOLVER", "value": "action_press_top_left_button\n\\naction_press_bottom_left_button\n\\naction_press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.5"}

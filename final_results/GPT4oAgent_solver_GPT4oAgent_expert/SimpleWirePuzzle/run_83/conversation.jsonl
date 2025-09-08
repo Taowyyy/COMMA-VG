@@ -1,0 +1,5 @@
+{"from": "SOLVER", "value": "I see a panel with six wires that need to be cut. The wires are colored as follows from top to bottom:\n1. Red\n2. White\n3. Red\n4. White\n5. Yellow\n6. Yellow\n\nThe serial number of the bomb is 135790. \n\nEXPERT: Based on the wire colors and the serial number, which wires should I cut?"}
+{"from": "EXPERT", "value": "Since there is exactly one yellow wire and there is more than one white wire, cut the fourth wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

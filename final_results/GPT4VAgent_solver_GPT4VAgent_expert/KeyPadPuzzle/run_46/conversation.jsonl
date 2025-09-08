@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each button has a different symbol on it. The top left button has a symbol that looks like a stylized 'K' with an 'X' shape. The top right button has a symbol resembling a copyright 'C' within a circle. The bottom left button has a symbol that looks like a cursive 'lambda' or an upside-down 'y'. The bottom right button has a symbol that looks like an 'at' sign '@' with a tail. There is a timer at the top right corner indicating 'Time Left: 50:00', and a 'Serial Number: 135790' at the bottom. \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the buttons in this order: the 'copyright C' symbol, the 'at' sign with a tail, the stylized 'K' with an 'X' shape, and then the cursive 'lambda'."}
+{"from": "SOLVER", "value": "press_top_right_button\npress_bottom_right_button\npress_top_left_button\npress_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

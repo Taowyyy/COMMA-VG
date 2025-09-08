@@ -1,0 +1,24 @@
+{"from": "SOLVER", "value": "I see an ATM screen that says \u201cPlease Select Transaction Type:\u201d with two options, Deposit (currently highlighted by an arrow) and Withdrawal. There are up/down arrows and an ENTER key below. Which transaction type should I select?"}
+{"from": "EXPERT", "value": "Do you know whether your balance is at least \\$500?  \n- If yes: press the down\u2011arrow to highlight\u00a0Withdrawal and hit ENTER.  \n- If no (or unsure): leave Deposit highlighted and hit ENTER to deposit \\$100."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The screen should now prompt you for an amount.  \n\u2022 Type 100 on the keypad.  \n\u2022 Press ENTER to submit.  \n\u2022 If it asks for confirmation, select \u201cYes\u201d (or press ENTER again)."}
+{"from": "SOLVER", "value": "press_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You should now see a \u201cConfirm deposit $100?\u201d prompt.  \n\u2022 Leave \u201cYes\u201d highlighted and press\u00a0ENTER.  \n\u2022 Wait for the \u201cTransaction Complete\u201d message.  \n\u2022 When asked \u201cPrint receipt?\u201d, choose your preference and press\u00a0ENTER.  \n\u2022 Finally, take your card when it\u2019s ejected."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You\u2019ll see \u201cTransaction Complete.\u201d Next you\u2019ll be asked \u201cPrint receipt?\u201d  \n\u2022 Use Up/Down to choose Yes or No, then press\u00a0ENTER.  \n\u2022 Wait for your card to eject and remove it.  \n\u2022 You\u2019re done."}
+{"from": "SOLVER", "value": "I see a \u201cPrint receipt?\u201d prompt with two options, \u201cYes\u201d and \u201cNo.\u201d Which option should I choose?"}
+{"from": "EXPERT", "value": "That choice is up to you.  \n- To get a printed record, leave \u201cYes\u201d highlighted and press\u00a0ENTER.  \n- To skip printing, use the down\u2011arrow to highlight \u201cNo\u201d and press\u00a0ENTER.  \nThen wait for the card to eject, remove it, and you\u2019re finished."}
+{"from": "SOLVER", "value": "press_6\npress_9\npress_2\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

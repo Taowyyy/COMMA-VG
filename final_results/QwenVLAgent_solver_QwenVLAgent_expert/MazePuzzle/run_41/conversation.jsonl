@@ -1,0 +1,19 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with various colored tokens and a central blue token. There are four tokens in total: green, blue, red, and yellow. The goal is to move the blue token to the exit. The grid is surrounded by a black border, and there is a circular exit at the top right. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The blue token is the target. Start at the blue token and move it to the exit, avoiding the black border. Use the grid's layout and the tokens' colors to guide your path. Remember, the accepting position is marked by a colored sphere that matches the torus color. Press the circular button with the matching sphere color to disarm the module."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Great move! Now, move the blue token to the right, then move it down. You're getting close to the exit. Keep moving the blue token to the right and down, avoiding the black border. You're almost there!"}
+{"from": "SOLVER", "value": "move_right\nmove_down"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Excellent! You're almost at the exit. Just one more move to the right, and you'll be there. Press the circular button with the matching sphere color to disarm the module and complete the puzzle."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Perfect! You've reached the exit. Press the circular button with the matching sphere color to disarm the module and complete the puzzle. Congratulations!"}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The accepting position is marked by a colored sphere that matches the torus color. Press the circular button with the matching sphere color to disarm the module and complete the puzzle."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

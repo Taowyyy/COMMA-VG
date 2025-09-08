@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying \"CEE\" in green text. Below this are six white buttons arranged in two columns and three rows. The buttons from top to bottom and left to right read \"U\", \"WHAT\", \"PRESS\", \"YOU'RE\", \"SURE\", and \"WHAT?\". At the bottom of the screen, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner of the screen. I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"CEE\" in step 1. Then, using that label, push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the label is \"CEE\". I need to press the button that corresponds to \"CEE\". I'm not sure which button that is, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "\"CEE\" corresponds to \"Bottom Right\" in step 1. Read the label of the bottom right button. Then, using that label, push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the bottom right button says \"WHAT?\". I need to press the button that corresponds to \"WHAT?\". I'm not sure which button that is, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Using \"WHAT?\" in step 2, push the first button in its list.\n"}
+{"from": "SOLVER", "value": "Okay, the first button in the list of \"WHAT?\" is the top right button.\npress_top_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay.\n"}
+{"from": "SOLVER", "value": "Okay, I made a mistake. I need to start over. The image shows a screen with a black rectangle at the top displaying \"CEE\" in green text. Below this are six white buttons arranged in two columns and three rows. The buttons from top to bottom and left to right read \"U\", \"WHAT\", \"PRESS\", \"YOU'RE\", \"SURE\", and \"WHAT?\". At the bottom of the screen, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner of the screen. I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"CEE\" in step 1. Then, using that label, push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the label is \"CEE\". I need to press the button that corresponds to \"CEE\". I'm not sure which button that is, so I'll ask the expert.\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

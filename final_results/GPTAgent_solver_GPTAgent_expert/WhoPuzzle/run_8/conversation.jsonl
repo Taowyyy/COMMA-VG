@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What word is shown on the display?"}
+{"from": "SOLVER", "value": "The display reads \u201cUR\u201d. The six buttons, arranged in two columns, are:\n\nTop\u2011left: YOU\u2003\u2003Top\u2011right: YOU\u2019RE  \nMiddle\u2011left: YOUR\u2003Middle\u2011right: LIKE  \nBottom\u2011left: UHHH\u2003Bottom\u2011right: LEFT  \n\nWhich one should I press?"}
+{"from": "EXPERT", "value": "Read the top\u2011left label: \u201cYOU.\u201d In the YOU list (SURE, YOU\u00a0ARE, YOUR \u2026), YOUR is the first matching button. Press the middle\u2011left button labeled \u201cYOUR.\u201d"}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

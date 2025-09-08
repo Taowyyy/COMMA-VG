@@ -1,0 +1,5 @@
+{"from": "SOLVER", "value": "I see an image of a bomb defusal puzzle with six wires. The wires are colored in the following order from top to bottom: red, red, white, white, black, yellow. The serial number of the bomb is 135790. I need to know which wires to cut."}
+{"from": "EXPERT", "value": "Since there is exactly one yellow wire and there is more than one white wire, cut the fourth wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

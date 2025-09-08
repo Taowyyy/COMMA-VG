@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a digital display with the words \"HOLD ON\" at the top. Below this, there are four buttons, each with a label: \"LIKE,\" \"HOLD,\" \"YOU'RE,\" and \"SURE.\" The buttons are arranged in a 2x2 grid. The \"LIKE\" button is on the top left, the \"HOLD\" button is on the top right, the \"YOU'RE\" button is on the bottom left, and the \"SURE\" button is on the bottom right. The display also shows the time left, which is 50 seconds, and a serial number, which is 123456. "}
+{"from": "EXPERT", "value": "Based on the display, the label for the top left button is \"LIKE.\" Using step 2, the first button that appears in its corresponding list is \"HOLD ON.\" Therefore, the solver should push the \"HOLD ON\" button. "}
+{"from": "SOLVER", "value": "press_top_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The solver should push the \"HOLD ON\" button, which is located on the top right of the grid. "}
+{"from": "SOLVER", "value": "press_top_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The solver should push the \"HOLD ON\" button, which is located on the top right of the grid. "}
+{"from": "SOLVER", "value": "press_top_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"THEY'RE\" in green. Below this are six white buttons arranged in two columns of three. The buttons from top to bottom and left to right read: \"YOU ARE\", \"RIGHT\", \"WHAT?\", \"YES\", \"LEFT\", and \"LIKE\". At the bottom of the screen, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner of the screen. I believe the goal is to select the button that matches the word displayed at the top. In this case, the word is \"THEY'RE\", which is not one of the buttons. I need to ask the expert for guidance.\n"}
+{"from": "EXPERT", "value": "Okay, read the label of the button indicated by \"THEY'RE\" in Step 1. Then, using that label, push the button indicated by Step 2.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The word at the top is \"THEY'RE\". I need to find the button that corresponds to that word. Since there is no button with the word \"THEY'RE\", I need to ask the expert for guidance.\n"}
+{"from": "EXPERT", "value": "The button label for \"THEY'RE\" is Bottom Left. Read the label of the button in the bottom left position.\n"}
+{"from": "SOLVER", "value": "The button in the bottom left position is labeled \"LEFT\".\n"}
+{"from": "EXPERT", "value": "Okay, now push the button indicated by \"LEFT\" in Step 2.\n"}
+{"from": "SOLVER", "value": "press_bottom_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the button to press is \"RIGHT\".\n"}
+{"from": "SOLVER", "value": "press_top_right_button\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

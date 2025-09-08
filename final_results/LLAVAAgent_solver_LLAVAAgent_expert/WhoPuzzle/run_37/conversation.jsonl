@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "You are the solver in a cooperative game involving solving puzzles. As the solver, you are presented with an image of the puzzle, along with possible actions you may take. You should only attempt some actions if you are certain of the solution. Otherwise, you should describe the image and ask the expert. When asking the expert, keep in mind the expert cannot see the image. Your description should be concise but also detailed enough to convey the details to the expert through text only. Once you are certain of the solution, respond with just the name of the action you chose. If in a puzzle you can take multiple steps to solve it, you could output a list of action names, separated by the line break \\n and in the sequential order to be executed.\n\nSOLVER: \n\nThe image shows a digital display with the word \"NOTHING\" on it. There are four buttons below the display, each labeled with a different action: \"You are,\" \"Hold,\" \"Right,\" and \"You're re.\" The time left for the puzzle is 50:00, and the serial number is 123456.\n\nSOLVER: \n\npress_top_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the display, the label of the button to push is \"FIRST.\" Using the label from step 1, the first button that appears in its corresponding list is \"FIRST.\" Therefore, the action to take is \"FIRST.\" "}
+{"from": "SOLVER", "value": "press_top_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the display, the label of the button to push is \"FIRST.\" Using the label from step 1, the first button that appears in its corresponding list is \"FIRST.\" Therefore, the action to take is \"FIRST.\" "}
+{"from": "SOLVER", "value": "press_top_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

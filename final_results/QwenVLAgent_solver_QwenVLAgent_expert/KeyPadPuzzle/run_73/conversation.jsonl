@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a different symbol. The symbols are: a diacritic mark, a vowel, a Greek letter, and a Cyrillic letter. The time left is 50 minutes and 0 seconds, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Look at the symbols in each column. Identify the column that contains all four symbols from the keypad. Once you find the correct column, press the buttons in the order of their symbols from top to bottom."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the buttons in the order of their symbols from top to bottom within the correct column."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You've pressed the top left button. Now, press the buttons in the order of their symbols from top to bottom within the correct column."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

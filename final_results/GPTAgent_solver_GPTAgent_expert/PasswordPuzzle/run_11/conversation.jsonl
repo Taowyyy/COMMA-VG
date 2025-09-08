@@ -1,0 +1,39 @@
+{"from": "SOLVER", "value": "I see a Password module with five letter slots reading \u201cC\u00a0F\u00a0L\u00a0N\u00a0W\u201d (left to right). Each slot has an up arrow above it and a down arrow below it, and there\u2019s a Submit button beneath. The serial number is 123456. I need the list of valid five\u2011letter passwords from the manual so I can determine which word to set. Can you provide that list?"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The valid passwords are:\nabout, after, again, below, could, every, first, found, great, house, large, learn, never, other, place, plant, point, right, small, sound, spell, still, study, their, there, these, thing, think, three, water, where, which, world, would, write."}
+{"from": "SOLVER", "value": "up_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_2\nup_button_3\nup_button_3\nup_button_3\nup_button_3\nup_button_3\nup_button_3\nup_button_3\nup_button_3\nup_button_3\ndown_button_4\ndown_button_4\nup_button_5\nup_button_5\nup_button_5\nup_button_5\nup_button_5\nup_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "That spells C\u00a0F\u00a0L\u00a0O\u00a0W, which isn\u2019t in the password list. Before you hit Submit, what letters are actually showing in each of the five slots?"}
+{"from": "SOLVER", "value": "The slots currently read: C\u00a0O\u00a0U\u00a0L\u00a0C."}
+{"from": "EXPERT", "value": "Press the up\u2010arrow on slot\u00a05 once to change C\u2192D, giving C\u00a0O\u00a0U\u00a0L\u00a0D. Then hit Submit. \u201ccould\u201d is in the password list."}
+{"from": "SOLVER", "value": "up_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

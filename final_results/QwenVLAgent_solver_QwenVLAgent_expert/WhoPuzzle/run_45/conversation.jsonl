@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a screen displaying the word \"REED\" in green text. Below the screen, there are six buttons labeled \"YES,\" \"HOLD,\" \"READY,\" \"U,\" \"LEFT,\" and \"NOTHING.\" At the bottom of the interface, there is a timer showing \"Time Left: 50:00\" and a serial number \"123456.\" The expert should be able to see this image and provide guidance on how to solve the puzzle."}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"YES\" button. This will guide you to push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"YES\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the first button that appears in the \"YES\" list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

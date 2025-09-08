@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a gray rectangle with a black rectangle at the top containing the word \"SAYS\" in green. Below that are six white buttons arranged in two columns of three. The left column has \"NEXT\", \"FIRST\", and \"WAIT\" from top to bottom. The right column has \"LIKE\", \"YOU'RE\", and \"RIGHT\" from top to bottom. There is a circle in the top right corner of the gray rectangle. At the bottom of the gray rectangle, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button.\n"}
+{"from": "SOLVER", "value": "The bottom right button says \"RIGHT\".\n"}
+{"from": "EXPERT", "value": "Press the \"YES\" button.\n"}
+{"from": "SOLVER", "value": "press_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Read the label of the bottom right button.\n"}
+{"from": "SOLVER", "value": "The bottom right button says \"RIGHT\".\n"}
+{"from": "EXPERT", "value": "Press the \"RIGHT\" button.\n"}
+{"from": "SOLVER", "value": "press_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Read the label of the bottom right button.\n"}
+{"from": "SOLVER", "value": "The bottom right button says \"RIGHT\".\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

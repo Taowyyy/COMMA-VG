@@ -1,0 +1,29 @@
+{"from": "SOLVER", "value": "I see an ATM interface with options to select a transaction type (Deposit or Withdrawal) using up and down arrows, and an enter button to confirm the selection. There is also a numeric keypad and a delete button. The screen shows \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\". The time left is 50:00 and the serial number is 135790.\n\nEXPERT: What should I do next?"}
+{"from": "EXPERT", "value": "First, check your balance. If it's $500 or more, select \"Withdrawal\" using the up or down arrows and press ENTER. Then, enter $300 using the numeric keypad and press ENTER to confirm. If your balance is less than $500, select \"Deposit\" using the up or down arrows and press ENTER. Then, enter $100 using the numeric keypad and press ENTER to confirm."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please confirm if the transaction was successful or if there are any error messages. If successful, you should see a confirmation screen. If there is an error, please describe it."}
+{"from": "SOLVER", "value": "I see a screen that says \"Making a Withdrawal... Enter your PIN: *** Go Back\". The time left is 50:00 and the serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "EXPERT: Enter your PIN using the numeric keypad and press ENTER. If you need to go back, use the up or down arrows to select \"Go Back\" and press ENTER."}
+{"from": "SOLVER", "value": "press_6\npress_6\npress_0\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please confirm if the withdrawal was successful or if there are any error messages. If successful, you should see a confirmation screen. If there is an error, please describe it."}
+{"from": "SOLVER", "value": "I see a screen that says \"Making a Withdrawal... Enter your PIN: **** Go Back\". The time left is 50:00 and the serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "EXPERT: It seems the PIN entry was not accepted. Please re-enter your PIN carefully using the numeric keypad and press ENTER. If the issue persists, select \"Go Back\" using the up or down arrows and press ENTER to return to the previous menu."}
+{"from": "SOLVER", "value": "press_6\npress_6\npress_0\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

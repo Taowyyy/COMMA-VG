@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a black rectangle at the top displaying the text \"YOU'RE\" in green. Below this are six white buttons arranged in two columns of three. The left column buttons read \"RIGHT\", \"PRESS\", and \"NEXT\" from top to bottom. The right column buttons read \"READY\", \"NOTHING\", and \"NO\" from top to bottom. In the top right corner of the panel is a small, empty circle. At the bottom of the panel, the text \"Time Left: 100:00\" and \"Serial Number: 123456\" are displayed. I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"YOU'RE\" in step 1. Then, using that label, follow step 2 to determine which button to press.\n"}
+{"from": "SOLVER", "value": "The label indicated by \"YOU'RE\" is \"RIGHT\". I need to know what to do with that label.\n"}
+{"from": "EXPERT", "value": "Using the label \"RIGHT\", push the first button that appears in its corresponding list in step 2.\n"}
+{"from": "SOLVER", "value": "press_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

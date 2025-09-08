@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a different symbol. The symbols are: a curved shape resembling a wave, a stylized letter 'x', a stylized letter 'r', and a stylized letter 'k'. The time left is 50:00 seconds, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Identify the column that contains all four of these symbols. The order of the symbols in that column should be from top to bottom. Press the buttons in that order to solve the puzzle."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

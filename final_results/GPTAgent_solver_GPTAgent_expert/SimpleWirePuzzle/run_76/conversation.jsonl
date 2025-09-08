@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a module with five horizontal wires:\n  1. Blue\n  2. Black\n  3. Blue\n  4. White\n  5. Blue\nThe bomb\u2019s serial number ends in 6 (even). Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the first wire."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

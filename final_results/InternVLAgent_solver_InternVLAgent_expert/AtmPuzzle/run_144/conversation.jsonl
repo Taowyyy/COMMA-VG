@@ -1,0 +1,21 @@
+{"from": "SOLVER", "value": "The image shows a screen from a COMMA Bank ATM interface. The screen displays a welcome message and prompts the user to select a transaction type, with options for \"Deposit\" and \"Withdrawal.\" The keypad below has numbers 1 through 9, a 0, and a DEL button. There is also an ENTER button and arrow keys for navigation. The time left for the transaction is 50:00, and the serial number is 123456.\n\nTo proceed, I will press the ENTER button to confirm the selection of the \"Deposit\" option."}
+{"from": "EXPERT", "value": "You have selected the \"Deposit\" option. Please enter the amount you wish to deposit."}
+{"from": "SOLVER", "value": "press_6\npress_6\npress_4\npress_8"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have entered the amount 648. Please confirm the deposit."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have successfully deposited $648."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have completed the transaction."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have successfully completed the transaction."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

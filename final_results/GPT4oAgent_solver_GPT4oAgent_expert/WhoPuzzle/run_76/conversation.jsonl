@@ -1,0 +1,11 @@
+{"from": "SOLVER", "value": "The display shows the word \"REED\" in green text. There are six buttons labeled \"UHHH\" (top left), \"SURE\" (top right), \"RIGHT\" (middle left), \"MIDDLE\" (middle right), \"FIRST\" (bottom left), and \"UR\" (bottom right). The serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the button at the bottom left."}
+{"from": "SOLVER", "value": "The label of the button at the bottom left is \"FIRST\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: LEFT, OKAY, YES, MIDDLE, NO, RIGHT, NOTHING, UHHH, WAIT, READY, BLANK, WHAT, PRESS, FIRST."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "EXPERT: The first button in the list that appears among your options is \"MIDDLE\". Push the button labeled \"MIDDLE\"."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

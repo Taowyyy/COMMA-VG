@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a gray background with two vertical bars on the left and right. Six wires of different colors (red, white, yellow) are stretched diagonally between the bars. Each wire has a \"CUT\" label next to it. The wires are arranged in the following order from top to bottom: red, white, red, white, yellow, yellow. There is a circle in the top right corner. At the bottom, there is text \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to cut the wires in a specific order. I will ask the expert for the correct order.\n"}
+{"from": "EXPERT", "value": "Okay, you have 6 wires. Since the serial number ends in an even number, and there are two yellow wires, cut the fourth wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_4\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

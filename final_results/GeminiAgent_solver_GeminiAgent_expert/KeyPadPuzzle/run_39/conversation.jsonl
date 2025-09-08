@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a gray square with four white squares inside, arranged in a 2x2 grid. The top left square contains a star, the top right square contains a C-shape with a dot inside, the bottom left square contains a Q-shape with a tail, and the bottom right square contains a Q-shape with a loop. There is a circle in the top right corner of the gray square. Below the grid, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, the symbols you described are the ones on the keypad. Look at the columns below the keypad. Find the column that contains all four of those symbols. Then, press the buttons in that column in the order they appear from top to bottom. The symbols are: the C-shape with a dot inside, the Q-shape with a tail, the Q-shape with a loop, and the star.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The correct order is top right, bottom left, bottom right, top left.\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

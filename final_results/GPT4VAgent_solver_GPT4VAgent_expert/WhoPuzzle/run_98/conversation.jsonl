@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a module with a display and six buttons arranged in two columns and three rows. The display is at the top and it shows the word \"RED\" in green letters. To the right of the display, there is a small circular indicator that is unlit. Below the display, the six buttons are labeled with the following words from top to bottom, left to right: \"NOTHING,\" \"OKAY,\" \"NEXT,\" \"DONE,\" \"FIRST,\" \"WHAT?\" At the bottom of the module, there is additional information: \"Time Left: 50:00\" and \"Serial Number: 135790.\"\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Read the label of the middle right button and tell me what it says."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"DONE.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "No, that's incorrect. Read the label again and tell me exactly what it says."}
+{"from": "SOLVER", "value": "The label of the middle right button says \"DONE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"DONE.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

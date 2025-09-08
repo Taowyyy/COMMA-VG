@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The display shows the word \"REED\" in green text. There are six buttons below the display with the following labels:\n- Top left: \"UHHH\"\n- Top right: \"YOU'RE\"\n- Middle left: \"SURE\"\n- Middle right: \"LEFT\"\n- Bottom left: \"WHAT\"\n- Bottom right: \"PRESS\"\n\nWhat should I do next?"}
+{"from": "EXPERT", "value": "EXPERT: Read the label of the bottom left button (\"WHAT\")."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The label \"WHAT\" corresponds to the following list: UHHH, WHAT, LEFT, NOTHING, READY, BLANK, MIDDLE, NO, OKAY, FIRST, WAIT, YES, PRESS, RIGHT. \n\nPress the first button that appears in this list. \n\nSince \"UHHH\" is the first in the list and it matches one of your button labels, press the \"UHHH\" button (Top Left)."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

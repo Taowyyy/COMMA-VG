@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a large black rectangle in the center, which has a green number \"1\" in the middle. Above the rectangle, there is a small circle. To the right of the rectangle, there is a vertical bar with five horizontal lines, resembling a signal strength indicator or a battery icon. Below the rectangle, there are four white buttons labeled \"3\", \"1\", \"2\", and \"4\" from left to right. At the bottom of the panel, there is text that reads \"Time Left: 50:00\" and \"Serial Number: 135790\".\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "action_press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button labeled \"4\"."}
+{"from": "SOLVER", "value": "action_press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the same label you pressed in stage 2."}
+{"from": "SOLVER", "value": "action_press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button in the same position as you pressed in stage 2."}
+{"from": "SOLVER", "value": "action_press_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.2"}

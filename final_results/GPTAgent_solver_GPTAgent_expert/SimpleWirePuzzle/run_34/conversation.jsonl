@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a module with three wires in a rectangular frame:\n\n- Wire\u00a01 (top): black, runs diagonally down from left to right  \n- Wire\u00a02 (middle): yellow, also sloping down left-to-right  \n- Wire\u00a03 (bottom): blue, perfectly horizontal  \n\nThere is a single unlit circular indicator in the top-right corner. Serial number is 123456. Which wire should I cut?"}
+{"from": "EXPERT", "value": "There are no red wires, so you should cut the second wire (the yellow one)."}
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

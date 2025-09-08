@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "I see a display with the word \"SAYS\" and six buttons labeled: READY (top left), UH UH (top right), NOTHING (middle left), HOLD (middle right), PRESS (bottom left), and WAIT (bottom right). The serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"WAIT\")."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The label \"WAIT\" corresponds to the following list: UHHH, NO, BLANK, OKAY, YES, LEFT, FIRST, PRESS, WHAT, WAIT, NOTHING, READY, RIGHT, MIDDLE.\n\nPress the first button that appears in this list from your available options. The first available option is \"UH UH\" (top right). Press the \"UH UH\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What does the display show now?"}
+{"from": "SOLVER", "value": "The display still shows the word \"SAYS\". The buttons are labeled: READY (top left), UH UH (top right), NOTHING (middle left), HOLD (middle right), PRESS (bottom left), and WAIT (bottom right). What should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"WAIT\")."}
+{"from": "SOLVER", "value": "The label \"WAIT\" corresponds to the following list: UHHH, NO, BLANK, OKAY, YES, LEFT, FIRST, PRESS, WHAT, WAIT, NOTHING, READY, RIGHT, MIDDLE.\n\nPress the first button that appears in this list from your available options. The first available option is \"PRESS\" (bottom left). Press the \"PRESS\" button."}
+{"from": "EXPERT", "value": "What does the display show now?"}
+{"from": "SOLVER", "value": "The display still shows the word \"SAYS\". The buttons are labeled: READY (top left), UH UH (top right), NOTHING (middle left), HOLD (middle right), PRESS (bottom left), and WAIT (bottom right). What should I do next?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

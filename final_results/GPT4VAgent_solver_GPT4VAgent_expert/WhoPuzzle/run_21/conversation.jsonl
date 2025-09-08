@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image displays a module with a screen on the top left that is currently blank, and a smaller screen with a flashing indicator on the top right. Below these screens, there are six buttons arranged in two columns of three. The buttons from top to bottom on the left column are labeled \"LIKE,\" \"RIGHT,\" and \"WHAT?\". The buttons on the right column from top to bottom are labeled \"PRESS,\" \"WAIT,\" and \"UR.\" At the bottom of the module, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790.\" \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Read the label of the bottom left button and tell me what it says."}
+{"from": "SOLVER", "value": "action_press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Incorrect action. Do not press any buttons yet. Please read the label of the bottom left button and tell me what it says."}
+{"from": "SOLVER", "value": "WHAT?"}
+{"from": "EXPERT", "value": "Press the first button that appears in its corresponding list from step 2 for \"WHAT?\": UHHH, WHAT, LEFT, NOTHING, READY, BLANK, MIDDLE, NO, OKAY, FIRST, WAIT, YES, PRESS, RIGHT."}
+{"from": "SOLVER", "value": "action_press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct action. Now, tell me the new display and we'll proceed with the next instruction."}
+{"from": "SOLVER", "value": "The display is still blank, and the indicator is still flashing. The labels on the buttons are the same: \"LIKE,\" \"RIGHT,\" and \"WHAT?\" on the left column, and \"PRESS,\" \"WAIT,\" and \"UR\" on the right column. The timer continues to count down."}
+{"from": "EXPERT", "value": "Read the label of the middle right button and tell me what it says."}
+{"from": "SOLVER", "value": "WAIT"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

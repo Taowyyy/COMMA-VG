@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with five letter slots. The current letters are O, L, B, N, and U from left to right. There are up and down arrow buttons above and below each slot. There is a submit button below the slots. The time left is 100:00 and the serial number is 123456. I need to spell the word \"ALBUM\". I need to change the first letter to A, the second to L, the third to B, the fourth to U, and the fifth to M. I need to ask the expert how to change the letters.\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the first letter 'O' needs to become 'A'. Cycle it down twice. The second letter 'L' is correct. The third letter 'B' is correct. The fourth letter 'N' needs to become 'U'. Cycle it up once. The fifth letter 'U' needs to become 'M'. Cycle it down once. Then press submit.\n"}
+{"from": "SOLVER", "value": "down_button_1\ndown_button_1\nup_button_4\ndown_button_5\nsubmit\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Module solved.\n"}
+{"from": "SOLVER", "value": "down_button_1\ndown_button_1\nup_button_4\ndown_button_5\nsubmit\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

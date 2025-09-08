@@ -1,0 +1,29 @@
+{"from": "SOLVER", "value": "I see the Memory Module. The central display reads \u201c2\u201d in green. Below it are four buttons (left to right) labelled 3, 1, 2, and 4. To the right are five empty stage\u2010indicator bars. I need to know what happened in Stage\u00a01\u2014specifically, which button (label and position) was pressed then. What did you press in the first stage?"}
+{"from": "EXPERT", "value": "Stage\u00a01: the display was \u201c2,\u201d so I pressed the button in the 2nd position (label\u00a01)."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button in the 2nd position (label\u00a01)."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The module has reset to Stage\u00a01. What number is showing on the display now?"}
+{"from": "SOLVER", "value": "What number is showing on the display now?"}
+{"from": "EXPERT", "value": "Please tell me the current number showing on the display."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "I need the current display number. What digit is showing on the module now?"}
+{"from": "SOLVER", "value": "The display is showing 1."}
+{"from": "EXPERT", "value": "Press the button in the 2nd position (label\u00a01)."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Stage\u00a02: What number is showing on the display now?"}
+{"from": "SOLVER", "value": "The display is showing 4."}
+{"from": "EXPERT", "value": "Press the button in the 2nd position (label\u00a01)."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What number is showing on the display now?"}
+{"from": "SOLVER", "value": "The display is showing 4."}
+{"from": "EXPERT", "value": "Press the button labeled \u201c4.\u201d"}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.2"}

@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "I\u2019m looking at a Symbol Keypad with four symbols in a 2\u00d72 grid:\n\n\u2022 Top\u2010left: a stylized lowercase lambda (the left leg hooks back)  \n\u2022 Top\u2010right: a lowercase phi (a circle with a vertical stroke through its bottom)  \n\u2022 Bottom\u2010left: a blocky capital A with its crossbar near the top  \n\u2022 Bottom\u2010right: a squiggly \u201czeta\u201d or tilted \u201cn\u201d\u2013shaped symbol  \n\nWhat is the correct order to press these symbols?"}
+{"from": "EXPERT", "value": "If you compare the little four\u2013symbol keypad up in the corner with the six full columns, you will see that the only column which actually contains all four of those symbols is the third one from the left (the one whose very top symbol is \u00a9).  If you read that column from the top down and pick out just the four matching \u201ckeypad\u201d shapes, they occur in rows\u00a01,\u00a02,\u00a04 and\u00a07 of that column.  So you wire the buttons in this order:  \n\n 1) \u00a9  \n 2) the \u201cmoustache\u2011shaped\u201d glyph  \n 3) the circle\u2011with\u2011tail (the Q\u2011like) glyph  \n 4) the hollow star  \n\nThose are the four keypad symbols in strict top\u2011to\u2011bottom order in the third column."}
+{"from": "SOLVER", "value": "press_bottom_right_button  \npress_top_left_button  \npress_top_right_button  \npress_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "First, identify which vertical strip in the big table contains all four of the little symbols you see on the keypad.  In your case the only column that has every one of those four glyphs is the fifth column from the left.  Reading that column from top to bottom gives you exactly four button\u2010faces, namely\n\n  Row\u00a01: \u03a8  \n  Row\u00a02: the \u201cface\u201d (two dots with the curved underline)  \n  Row\u00a03: \u0402  \n  Row\u00a04: \u0421  \n\nSo you simply press those four keys in that order:  \n\n  1) \u03a8  \n  2) \u201cface\u201d  \n  3) \u0402  \n  4) \u0421"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.75"}

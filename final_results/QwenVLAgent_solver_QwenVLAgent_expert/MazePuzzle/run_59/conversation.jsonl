@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with black and white tiles. There are four colored tokens: green, blue, red, and yellow. The green token is in the center of the grid, the blue token is on the right side, the red token is on the bottom left, and the yellow token is on the bottom right. The black tiles form a maze-like path. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The green token is in the center. Start at the green token and navigate the mouse to the blue token. Move to the red token, then to the yellow token. The accepting position is marked with the yellow token. Move the mouse to the yellow token and press the circular button."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the mouse to the blue token, then to the red token, and finally to the yellow token. Press the circular button with the yellow token."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the mouse to the blue token, then to the red token, and finally to the yellow token. Press the circular button with the yellow token."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the mouse to the blue token, then to the red token, and finally to the yellow token. Press the circular button with the yellow token."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the mouse to the blue token, then to the red token, and finally to the yellow token. Press the circular button with the yellow token."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

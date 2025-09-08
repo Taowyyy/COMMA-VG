@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each button has a different symbol on it. The top left button has a symbol that looks like a smiley face with a tongue sticking out. The top right button has a symbol that resembles a hashtag or a pound sign. The bottom left button has a symbol that looks like the Greek letter Psi. The bottom right button has a symbol that looks like a lowercase 'a' and 'e' joined together, known as an ash.\n\nThere is a timer at the bottom of the panel that reads \"Time Left: 50:00\" and a serial number \"Serial Number: 135790\". Above the panel, there is a small circle which might indicate a light or a sensor of some sort.\n\nBased on this description, could you provide the necessary steps to solve the puzzle?"}
+{"from": "EXPERT", "value": "Press the buttons in this order: the smiley face with the tongue sticking out, the Psi symbol, the ash symbol, and then the hashtag."}
+{"from": "SOLVER", "value": "action_press_top_left_button\n\\naction_press_bottom_left_button\n\\naction_press_bottom_right_button\n\\naction_press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

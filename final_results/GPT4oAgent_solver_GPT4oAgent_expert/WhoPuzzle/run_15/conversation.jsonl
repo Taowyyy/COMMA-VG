@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a display with the word \"SEE\" and six buttons labeled \"LEFT,\" \"YOU ARE,\" \"RIGHT,\" \"UR,\" \"HOLD,\" and \"BLANK.\" The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button, which is \"BLANK.\" \n\nNow, press the first button that appears in this list: WAIT, RIGHT, OKAY, MIDDLE, BLANK, PRESS, READY, NOTHING, NO, WHAT, LEFT, UHHH, YES, FIRST."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons. The top left button has a copyright symbol, the top right button has a star, the bottom left button has a letter 'R', and the bottom right button has a letter '\u0416'. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "The correct column is the one with the copyright symbol, star, letter 'R', and letter '\u0416'. Press the buttons in the order copyright, star, R, \u0416."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

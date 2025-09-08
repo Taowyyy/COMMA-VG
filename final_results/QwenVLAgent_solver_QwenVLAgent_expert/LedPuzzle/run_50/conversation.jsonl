@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. The available buttons are labeled Q, S, F, and Y. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. The correct button is the one where the letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button. Try pressing the button labeled Q."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct! Press the button labeled Q."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have completed stage 1. The next stage is indicated by the number in the top left of the module. Please proceed to stage 2 and follow the same instructions."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

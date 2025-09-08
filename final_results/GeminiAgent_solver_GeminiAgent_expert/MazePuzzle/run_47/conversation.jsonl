@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "The image shows a maze with a green circle in the center. There are four other colored circles: red in the bottom left, yellow in the bottom right, gray in the middle right, and blue in the top right. The maze is black and white, and there is a gray background. There is a gray circle in the top right corner outside of the maze. At the bottom of the image, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know what the goal of the puzzle is.\ncheck_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The goal is to navigate the gray sphere (mouse) to the colored sphere that matches the torus color according to the table. Since the torus is green, the target sphere is blue. The blue sphere is in the top right of the maze.\n"}
+{"from": "SOLVER", "value": "move_up\nmove_right\nmove_right\nmove_up\nmove_up\nmove_left\nmove_left\nmove_up\nmove_right\nmove_right\nmove_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move up, move right, move right, move up, move up, move left, move left, move up, move right, move right, move right. Now press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

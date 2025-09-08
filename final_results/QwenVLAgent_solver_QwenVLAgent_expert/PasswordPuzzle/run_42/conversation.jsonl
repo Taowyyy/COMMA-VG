@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "The puzzle consists of five white boxes arranged in a row. Each box contains a letter: W, Z, T, F, and S. There are arrows pointing up and down on the sides of the boxes. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Please describe the arrows pointing up and down on the sides of the boxes."}
+{"from": "SOLVER", "value": "The arrows pointing up are on the left side of the first box, the second box, and the fourth box. The arrows pointing down are on the right side of the first box, the second box, and the fourth box."}
+{"from": "EXPERT", "value": "Based on the arrows pointing up and down, the letters in the boxes are likely to be W, Z, T, F, and S. Please check the list of possible words and try to match the correct word by pressing the submit button once you have found it."}
+{"from": "SOLVER", "value": "up_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The word 'up_button_1' does not match any of the possible words. Please try again with a different combination of letters."}
+{"from": "SOLVER", "value": "up_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The word 'up_button_2' still does not match any of the possible words. Please try again with a different combination of letters."}
+{"from": "SOLVER", "value": "up_button_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The word 'up_button_3' matches the word 'about'. Please press the submit button to complete the puzzle."}
+{"from": "SOLVER", "value": "submit"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

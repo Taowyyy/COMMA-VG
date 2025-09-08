@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "Says: OKAY "}
+{"from": "EXPERT", "value": "Based on the display, ask the solver to read the label of the button labeled \"OKAY\" and proceed to step 2:\n\n\"Using the label from step 1, push the first button that appears in its corresponding list:\n\n\"FIRST\": LEFT, OKAY, YES, MIDDLE, NO, RIGHT, NOTHING, UHHH, WAIT, READY, BLANK, WHAT, PRESS, FIRST\" "}
+{"from": "SOLVER", "value": "OKAY "}
+{"from": "EXPERT", "value": "Push the button labeled \"FIRST\". "}
+{"from": "SOLVER", "value": "LEFT "}
+{"from": "EXPERT", "value": "Based on the display, ask the solver to read the label of the button labeled \"LEFT\" and proceed to step 2:\n\n\"Using the label from step 1, push the first button that appears in its corresponding list:\n\n\"LEFT\": RIGHT, LEFT, FIRST, NO, MIDDLE, YES, BLANK, WHAT, UHHH, WAIT, PRESS, READY, OKAY, NOTHING\" "}
+{"from": "SOLVER", "value": "OKAY "}
+{"from": "EXPERT", "value": "Push the button labeled \"LEFT\". "}
+{"from": "SOLVER", "value": "OKAY "}
+{"from": "EXPERT", "value": "Based on the display, ask the solver to read the label of the button labeled \"OKAY\" and proceed to step 2:\n\n\"Using the label from step 1, push the first button that appears in its corresponding list:\n\n\"OKAY\": MIDDLE, NO, FIRST, YES, UHHH, NOTHING, WAIT, PRESS, READY, OKAY, NOTHING\" "}
+{"from": "SOLVER", "value": "OKAY "}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

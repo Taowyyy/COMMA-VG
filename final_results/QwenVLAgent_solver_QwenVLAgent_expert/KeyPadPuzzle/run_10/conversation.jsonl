@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a different symbol. The symbols are: a Greek letter psi (\u03c8), a letter from the Arabic alphabet (\u061f), a letter from the Cyrillic alphabet (\u0413), and a letter from the Latin alphabet (p). There is also a timer indicating 50:00 seconds left and a serial number (123456). The expert should be able to identify the symbols and their corresponding letters."}
+{"from": "EXPERT", "value": "Identify the symbols and their corresponding letters. The Greek letter psi (\u03c8) is in the top row, the Arabic letter (\u061f) is in the second row, the Cyrillic letter (\u0413) is in the third row, and the Latin letter (p) is in the fourth row. Press the buttons in the order of their symbols from top to bottom within the column that contains all four symbols."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

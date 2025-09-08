@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Welcome to COMMA Bank\" and prompts to \"Please Select Transaction Type: Deposit Withdrawal\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- The current selection is indicated by an arrow pointing to \"Deposit\".\n- There is a timer showing \"Time Left: 50:00\" and a serial number \"135790\".\n\nI need to select the \"Withdrawal\" option and then enter the PIN number 8547.\n\nTo the expert:\nThe ATM screen is prompting to select a transaction type with \"Deposit\" and \"Withdrawal\" options. The current selection is \"Deposit\". I need to select \"Withdrawal\" and then enter the PIN number 8547. How should I proceed?\n\nOnce I have the expert's guidance, I will perform the necessary actions."}
+{"from": "EXPERT", "value": "Press the down arrow once to move the selection to \"Withdrawal\". Press ENTER to select \"Withdrawal\". Enter the PIN number 8547 using the keypad and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_8\npress_5\npress_4\npress_7\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it's $500 or more, select \"Withdraw\" and enter $300. If less, select \"Deposit\" and enter $100. Use the up/down arrows to navigate and ENTER to confirm."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Making a Withdrawal...\" and shows \"Your Current Balance is $791\".\n- It prompts to \"Enter Amount\" or \"Go Back\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- There is a timer showing \"Time Left: 50:00\" and a serial number \"135790\".\n\nI need to enter the amount to withdraw.\n\nTo the expert:\nThe ATM screen is prompting to enter the amount to withdraw. The current balance displayed is $791. How should I proceed to withdraw $300?\n\nOnce I have the expert's guidance, I will perform the necessary actions."}
+{"from": "EXPERT", "value": "Use the keypad to enter \"300\" and press ENTER to confirm the withdrawal."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

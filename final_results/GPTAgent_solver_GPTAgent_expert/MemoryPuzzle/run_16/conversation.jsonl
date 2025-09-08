@@ -1,0 +1,19 @@
+{"from": "SOLVER", "value": "press_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "I need the display number for this stage. What digit did the module show when you pressed the third button?"}
+{"from": "SOLVER", "value": "The display showed the number 1."}
+{"from": "EXPERT", "value": "For display\u00a01, press the button in the 2nd position.  \nTell me its label and what the module\u2019s display shows now."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What label was on the button you pressed in position\u00a02, and what number does the display show now?"}
+{"from": "SOLVER", "value": "The label was 1, and the display now shows 4."}
+{"from": "EXPERT", "value": "For display\u00a04, press the button labeled \u201c4.\u201d Then tell me which position you pressed and what number the display shows now."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What label was on the button you just pressed, and what number does the display show now?"}
+{"from": "SOLVER", "value": "The label was 4, and the display now shows 2."}
+{"from": "EXPERT", "value": "For display\u00a02 in stage\u00a01, press the button in the 2nd position. Tell me its label and what number the display shows now."}
+{"from": "SOLVER", "value": "press_2\n\nI pressed the button in position 2 (label\u00a01). What number does the display show now?"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.2"}

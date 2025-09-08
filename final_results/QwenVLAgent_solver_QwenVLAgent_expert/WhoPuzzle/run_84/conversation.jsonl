@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a control panel with a digital display at the top that reads \"SAYS.\" Below the display, there are six buttons arranged in two rows of three. The buttons are labeled \"READY,\" \"UH UH,\" \"NOTHING,\" \"HOLD,\" \"PRESS,\" and \"WAIT.\" At the bottom of the image, there is a timer displaying \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\""}
+{"from": "EXPERT", "value": "Based on the display \"SAYS,\" push the \"READY\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"READY,\" push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"READY,\" push the \"OKAY\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

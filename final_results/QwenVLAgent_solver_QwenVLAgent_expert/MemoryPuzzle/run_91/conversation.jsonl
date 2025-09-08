@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a screen displaying the number '3', a button labeled '3', and three other buttons labeled '1', '2', and '4'. There is also a timer showing 'Time Left: 50:00' and a serial number '123456'. The expert should be able to solve this puzzle by pressing the button labeled '3' to match the number displayed on the screen."}
+{"from": "EXPERT", "value": "Press the button labeled '3' to proceed to the next stage."}
+{"from": "SOLVER", "value": "press_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button in the third position to move to the next stage."}
+{"from": "SOLVER", "value": "press_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled '3' to advance to the next stage."}
+{"from": "SOLVER", "value": "press_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

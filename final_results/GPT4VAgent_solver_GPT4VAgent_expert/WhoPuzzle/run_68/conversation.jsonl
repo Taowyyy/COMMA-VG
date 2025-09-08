@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image displays a module with a screen at the top that reads \"HOLD ON\" in green letters. To the right of the screen, there is a circular indicator that is unlit. Below the screen, there are six buttons arranged in two columns and three rows. The buttons from top to bottom on the left column read \"NEXT,\" \"UH UH,\" and \"WAIT.\" The buttons on the right column from top to bottom read \"YOUR,\" \"U,\" and \"UR.\" At the bottom of the module, there is additional information: \"Time Left: 50:00\" and \"Serial Number: 135790.\"\n\nBased on this description, please provide the necessary instructions to solve the puzzle."}
+{"from": "EXPERT", "value": "Press the button labeled \"YOUR\" in the bottom right position."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, what does the display read?"}
+{"from": "SOLVER", "value": "The display now reads \"______\" (please provide the current word on the display)."}
+{"from": "EXPERT", "value": "Please read me the new word on the display."}
+{"from": "SOLVER", "value": "The display now reads \"______\" (please provide the current word on the display)."}
+{"from": "EXPERT", "value": "Please read me the new word on the display."}
+{"from": "SOLVER", "value": "The display now reads \"YOU'RE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU\" in the top left position."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

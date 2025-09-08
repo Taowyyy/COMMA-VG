@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a digital display with the word \"NOTHING\" in green letters. Below the word, there are four buttons, each labeled with a different action: \"WHAT,\" \"UHN,\" \"LEFT,\" \"READY,\" \"YOU ARE,\" and \"UR.\" The buttons are arranged in a 2x2 grid. The display also shows the time left for the puzzle, which is 50 seconds, and a serial number, which is 123456. "}
+{"from": "EXPERT", "value": "Based on the display, the label for the button to push is \"READY.\" Using the label from step 1, push the first button that appears in its corresponding list:\n\n\"READY\": YES, OKAY, WHAT, MIDDLE, LEFT, PRESS, RIGHT, BLANK, READY, NO, FIRST, UHHH, NOTHING, WAIT\n\nSince \"READY\" is the first button in the list, the solver should push the \"READY\" button. "}
+{"from": "SOLVER", "value": "press_middle_right_button "}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great! Now that you have pushed the \"READY\" button, please proceed to the next step in the solution. "}
+{"from": "SOLVER", "value": "press_middle_left_button "}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

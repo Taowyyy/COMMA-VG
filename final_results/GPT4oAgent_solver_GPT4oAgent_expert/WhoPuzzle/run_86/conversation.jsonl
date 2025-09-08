@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the word \"FIRST\" and six buttons labeled as follows:\n- Top left: UR\n- Top right: UH HUH\n- Middle left: YOU\n- Middle right: U\n- Bottom left: SURE\n- Bottom right: WHAT\n\nExpert, which button should I press based on the word \"FIRST\" on the display?"}
+{"from": "EXPERT", "value": "Read the label of the top right button (\"UH HUH\") and tell me what it says."}
+{"from": "SOLVER", "value": "The top right button says \"UH HUH\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: UH HUH, YOUR, YOU ARE, YOU, DONE, HOLD, UH UH, NEXT, SURE, LIKE, YOU'RE, UR, U, WHAT?"}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

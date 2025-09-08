@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each featuring a different symbol. The symbols resemble hieroglyphs or icons rather than letters or numbers. The top left button has a symbol that looks like a three-pronged fork with a small circle above it. The top right button has a smiley face with a tongue sticking out. The bottom left button has a symbol that looks like a cursive \"3\" with a tail. The bottom right button has a vertical line with a small triangle at the top and a semicircle at the bottom.\n\nThere is a timer at the bottom of the panel indicating \"Time Left: 50:00,\" and a \"Serial Number: 135790\" is also displayed. At the top right corner outside of the panel, there is a small circle, possibly indicating a light or indicator of some sort.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the buttons in this order: the cursive \"3\" with a tail, the three-pronged fork with a circle above it, the smiley face with the tongue sticking out, and then the vertical line with the triangle and semicircle."}
+{"from": "SOLVER", "value": "press_bottom_left_button\npress_top_left_button\npress_top_right_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a 4x4 grid of squares with various colors. The colors are red, blue, green, yellow, and magenta. The grid is surrounded by a gray background. There is a timer displaying \"Time Left: 50:00\" and a serial number \"Serial Number: 123456\" at the bottom of the image. The expert cannot see the image, so I will describe it in detail.\n\nThe grid is as follows:\n- Top row: red, blue, green, yellow\n- Second row: magenta, yellow, red, blue\n- Third row: blue, green, yellow, green\n- Bottom row: green, yellow, green, red\n\nThe expert should now attempt to solve the puzzle."}
+{"from": "EXPERT", "value": "Thank you for the detailed description. Based on the table, the color group with the fewest squares is \"Yellow\". Press all yellow squares to progress the module."}
+{"from": "SOLVER", "value": "click_row_2_col_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Great job! You've pressed the correct group. Now, press the group with the next fewest squares. According to the table, that would be \"Green\". Press all green squares."}
+{"from": "SOLVER", "value": "click_row_3_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Excellent! You've pressed the correct group. Keep going."}
+{"from": "SOLVER", "value": "click_row_3_col_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}

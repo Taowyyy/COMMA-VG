@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "I see a 4\u00d74 grid of colored squares. Reading rows 0 to 3, columns 0 to 3:\n\nRow 0: Red, Blue, Green, Yellow  \nRow 1: Magenta (pink), Blue, Blue, Magenta  \nRow 2: Yellow, Blue, Green, Magenta  \nRow 3: Blue, Yellow, Green, Yellow  \n\nThere is also a small circle indicator in the upper-right corner of the module, time is 100:00, serial 123456. Which squares should I click, and in what order?"}
+{"from": "EXPERT", "value": "Stage\u00a01: Press all Red squares \u2013 that\u2019s (row\u00a00,col\u00a00).  \nStage\u00a02: You now have 1 white square. Table lookup gives Blue. Press all Blue squares: (0,1), (1,1), (1,2), (2,1), (3,0).  \nAfter that the non\u2011white squares will shift colors. Please read me the new 4\u00d74 grid so we can determine Stage\u00a03."}
+{"from": "SOLVER", "value": "click_row_0_col_0\nclick_row_0_col_1\nclick_row_1_col_1\nclick_row_1_col_2\nclick_row_2_col_1\nclick_row_3_col_0\n\nExpert, please describe the new 4\u00d74 grid so we can determine Stage\u00a03."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0625"}

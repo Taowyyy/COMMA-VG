@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a 2x2 grid with four symbols. The top left symbol is a circle with a line through it, the top right symbol is a Greek letter lambda (\u03bb), the bottom left symbol is a symbol that looks like a sideways \"U\" with a line through it, and the bottom right symbol is a Greek letter chi (\u03a7). Below the grid, there is a timer indicating \"Time Left: 50:00\" and a serial number \"123456\".\n\nTo proceed, I will press the top right button."}
+{"from": "EXPERT", "value": "You have pressed the top right button, which corresponds to the Greek letter lambda (\u03bb). To continue, please press the bottom right button, which is the Greek letter chi (\u03a7)."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the bottom right button, which is the Greek letter chi (\u03a7). To proceed, please press the bottom left button, which is the symbol that looks like a sideways \"U\" with a line through it."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the bottom left button, which is the symbol that looks like a sideways \"U\" with a line through it. To proceed, please press the top left button, which is the circle with a line through it."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have pressed the top left button, which is the circle with a line through it. You have successfully pressed all four buttons in the order their symbols appear from top to bottom within the column that has all four symbols. Well done!"}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

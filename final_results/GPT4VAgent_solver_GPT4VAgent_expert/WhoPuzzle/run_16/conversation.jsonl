@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows a module with a display and six buttons arranged in two columns and three rows. The display reads \"THEY'RE.\" The buttons from top to bottom, left to right, read \"NO,\" \"YOU ARE,\" \"WHAT?,\" \"UH UH,\" \"YOU'RE,\" \"UHHH.\" There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790.\" I need to know which button to press based on the word in the display."}
+{"from": "EXPERT", "value": "Press the button in the bottom left position."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, what does the display read?"}
+{"from": "SOLVER", "value": "The display still reads \"THEY'RE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"UHHH.\""}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. What does the display read now?"}
+{"from": "SOLVER", "value": "The display still reads \"THEY'RE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"UHHH.\""}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

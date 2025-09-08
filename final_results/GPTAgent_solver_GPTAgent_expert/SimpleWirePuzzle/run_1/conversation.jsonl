@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see six horizontal wires stretched between two posts. From top to bottom their colors are:\n  1. Black  \n  2. Black  \n  3. Red  \n  4. Blue  \n  5. Blue  \n  6. Red  \n\nThe serial number\u2019s last digit is 6 (even), and there are no yellow or white wires. Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the fourth wire (the first blue wire)."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

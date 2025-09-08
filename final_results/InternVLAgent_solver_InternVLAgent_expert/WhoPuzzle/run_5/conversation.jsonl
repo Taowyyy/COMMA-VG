@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a grid of buttons. The top-left button is labeled \"LIKE,\" the top-right button is labeled \"OKAY,\" the middle-left button is labeled \"DONE,\" the middle-right button is labeled \"U,\" the bottom-left button is labeled \"MIDDLE,\" and the bottom-right button is labeled \"NO.\" The top of the interface has a red background with the word \"RED\" in green text. Below the grid, there is a status bar showing \"Time Left: 50:00\" and \"Serial Number: 123456.\"\n\nTo solve the puzzle, I need to press the \"LIKE\" button.\n\nAction: press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have successfully pressed the \"LIKE\" button."}
+{"from": "SOLVER", "value": "Action: press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have successfully pressed the \"OKAY\" button."}
+{"from": "SOLVER", "value": "Action: press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I\u2019m looking at the Button Grid module. The screen is showing \u201cLED\u201d in green. The six buttons read, in layout form:\n\n\u2022 Top\u2011left: MIDDLE  \n\u2022 Top\u2011right: PRESS  \n\u2022 Middle\u2011left: YOU  \n\u2022 Middle\u2011right: YES  \n\u2022 Bottom\u2011left: YOU ARE  \n\u2022 Bottom\u2011right: RIGHT  \n\nWhat does the manual say I should press when the display shows \u201cLED\u201d?"}
+{"from": "EXPERT", "value": "Read the middle\u2011left button (\u201cYOU\u201d). On the \u201cYOU\u201d list the first present label is \u201cYOU ARE,\u201d so press the bottom\u2011left button."}
+{"from": "SOLVER", "value": "I\u2019m looking at the Button Grid module. The display reads \u201cLED\u201d in green, and the six buttons are:\n\nTop\u2011left: MIDDLE  \nTop\u2011right: PRESS  \nMiddle\u2011left: YOU  \nMiddle\u2011right: YES  \nBottom\u2011left: YOU ARE  \nBottom\u2011right: RIGHT  \n\nWhat ordered list of words does the manual give for the display \u201cLED\u201d?"}
+{"from": "EXPERT", "value": "For \u201cLED,\u201d Step\u00a01 says read the middle\u2011left label: \u201cYOU.\u201d  \nStep\u00a02\u2019s full ordered list for YOU is:  \nSURE, YOU ARE, YOUR, YOU\u2019RE, NEXT, UH\u00a0HUH, UR, HOLD, WHAT?, YOU, UH\u00a0UH, LIKE, DONE, U."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

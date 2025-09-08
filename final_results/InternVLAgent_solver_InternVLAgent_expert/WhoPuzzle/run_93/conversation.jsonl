@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a black background and a green \"SEE\" button at the top. Below the button, there are four buttons arranged in a 2x2 grid. The buttons are labeled as follows: \"OKAY,\" \"WHAT,\" \"UH UH,\" and \"RIGHT.\" At the bottom of the image, there is a status bar displaying \"Time Left: 50:00\" and \"Serial Number: 123456.\"\n\nTo solve the puzzle, I will press the \"SEE\" button to reveal the next step."}
+{"from": "EXPERT", "value": "Great job! You have successfully pressed the \"SEE\" button. Now, please read the label of the button that appears on the display."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Thank you for the information. Based on the label \"press_top_left_button,\" you should now press the button labeled \"OKAY\" on the display."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Excellent! You have successfully pressed the \"OKAY\" button. Now, please read the label of the button that appears on the display."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

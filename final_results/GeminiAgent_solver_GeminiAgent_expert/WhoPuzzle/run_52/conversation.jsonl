@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a gray interface with a black rectangle at the top displaying the word \"YOU\" in green. Below this are six white buttons arranged in two columns of three. The buttons are labeled \"READY\", \"LIKE\", \"WHAT?\", \"NEXT\", \"YOU\", and \"WAIT\" from top to bottom and left to right. At the bottom of the interface, there is text indicating \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner. I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the button in the middle right. Then, push the first button in the list corresponding to that label.\n"}
+{"from": "SOLVER", "value": "press_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the middle right button is labeled \"YOU\". Now, push the button labeled \"SURE\".\n"}
+{"from": "SOLVER", "value": "I don't see a button labeled \"SURE\". I see buttons labeled \"READY\", \"LIKE\", \"WHAT?\", \"NEXT\", \"YOU\", and \"WAIT\". I'll ask the expert again.\n"}
+{"from": "EXPERT", "value": "My apologies. Based on the \"YOU\" label, push the button labeled \"YOU ARE\".\n"}
+{"from": "SOLVER", "value": "I don't see a button labeled \"YOU ARE\". I see buttons labeled \"READY\", \"LIKE\", \"WHAT?\", \"NEXT\", \"YOU\", and \"WAIT\". I'll ask the expert again.\n"}
+{"from": "EXPERT", "value": "Okay, based on the \"YOU\" label, push the button labeled \"SURE\". If you don't see \"SURE\", push the button labeled \"YOU ARE\". If you don't see \"YOU ARE\", push the button labeled \"YOUR\". If you don't see \"YOUR\", push the button labeled \"YOU'RE\".\n"}
+{"from": "SOLVER", "value": "I don't see any of those buttons. I see buttons labeled \"READY\", \"LIKE\", \"WHAT?\", \"NEXT\", \"YOU\", and \"WAIT\". I'll ask the expert again.\n"}
+{"from": "EXPERT", "value": "Okay, based on the \"YOU\" label, push the button labeled \"YOU\".\n"}
+{"from": "SOLVER", "value": "press_bottom_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

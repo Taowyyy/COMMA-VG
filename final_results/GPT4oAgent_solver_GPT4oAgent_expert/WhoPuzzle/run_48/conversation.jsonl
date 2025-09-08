@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The display shows the word \"NOTHING\" in green text. The six buttons below it are labeled as follows:\n- Top left: U\n- Top right: RIGHT\n- Middle left: UHHH\n- Middle right: YOU ARE\n- Bottom left: OKAY\n- Bottom right: NO\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "EXPERT: Read the label of the \"Middle Left\" button."}
+{"from": "SOLVER", "value": "The label of the \"Middle Left\" button is \"UHHH\". Which button should I press?"}
+{"from": "EXPERT", "value": "Press the button labeled \"READY\"."}
+{"from": "SOLVER", "value": "The button labeled \"READY\" is not present. Which button should I press instead?"}
+{"from": "EXPERT", "value": "Press the button labeled \"NOTHING\"."}
+{"from": "SOLVER", "value": "The button labeled \"NOTHING\" is not present. Which button should I press instead?"}
+{"from": "EXPERT", "value": "Press the button labeled \"LEFT\"."}
+{"from": "SOLVER", "value": "The button labeled \"LEFT\" is not present. Which button should I press instead?"}
+{"from": "EXPERT", "value": "Press the button labeled \"WHAT\"."}
+{"from": "SOLVER", "value": "The button labeled \"WHAT\" is not present. Which button should I press instead?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

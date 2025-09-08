@@ -1,0 +1,23 @@
+{"from": "SOLVER", "value": "I see a square maze made of white path\u2010tiles on a black background, surrounded by a white border, all on a grey field. In each corner of the maze there is one colored dot on the path: green (top\u2010left), blue (top\u2010right), red (bottom\u2010left), and yellow (bottom\u2010right). At the very center of the maze on a white tile is a large blue circle; directly one tile below that is a small grey circle. Outside the maze, in the upper right corner of the grey field, is another small grey circle. At the bottom it reads \u201cTime Left: 100:00\u201d and \u201cSerial Number: 123456.\u201d\n\nWhat is the goal of this module? In particular:\n\u2022 Are we supposed to move the large blue circle through the maze?  \n\u2022 Do the colored corner dots indicate possible destinations, or something else?  \n\u2022 What do the grey circles represent?"}
+{"from": "EXPERT", "value": "The large blue circle is the torus whose color tells you which corner dot is the correct goal. You do NOT move it. The small grey sphere on the tile just below it is the mouse; the other grey circle outside the maze is the \u201clabyrinth\u201d button. The four colored corner dots are the four possible accepting positions\u2014but only the one whose color matches the torus via  \nGreen\u2192Blue, Blue\u2192Red, Red\u2192Green, Yellow\u2192Yellow  \nis correct. Navigate the mouse there, then press the button."}
+{"from": "SOLVER", "value": "move_left\nmove_left\nmove_up\nmove_left\nmove_down\nmove_down\nmove_down\nmove_left\nmove_up\ncheck_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You\u2019re not on the red corner sphere. The red accepting dot sits at the bottom\u2010left corner of the maze. Continue moving down and left along the white paths until you reach that red dot, then press the circular \u201clabyrinth\u201d button."}
+{"from": "SOLVER", "value": "move_down\nmove_down\ncheck_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You\u2019re now standing on the red corner sphere\u2014the correct accepting position. Press the circular \u201clabyrinth\u201d button to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

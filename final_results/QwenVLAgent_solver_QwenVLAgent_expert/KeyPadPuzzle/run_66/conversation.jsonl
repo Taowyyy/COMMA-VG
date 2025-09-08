@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The puzzle consists of four squares, each containing a symbol. The symbols are: a vertical line, a horizontal line, a curved line, and a combination of a dot and a curved line. The expert should be able to identify these symbols."}
+{"from": "EXPERT", "value": "The correct column is the one with the symbols: vertical line, horizontal line, curved line, and dot and curved line. Press the buttons in the order of these symbols from top to bottom within that column."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

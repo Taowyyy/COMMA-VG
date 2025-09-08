@@ -1,0 +1,21 @@
+{"from": "SOLVER", "value": "I see a maze with 5 balls. The top left ball is green. The top right ball is blue. The bottom right ball is yellow, and the bottom left ball is red. The middle ball is green and bigger than the rest."}
+{"from": "EXPERT", "value": "The middle ball is green, so the accepting position is the blue sphere. Navigate the mouse to the top right ball and press the circular button with the labyrinth."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please describe the current position of the mouse and the layout of the maze, including any walls or obstacles. This will help me guide you accurately."}
+{"from": "SOLVER", "value": "move_up\\nmove_up\\nmove_right\\nmove_right\\nmove_down\\nmove_down\\nmove_right\\nmove_right\\nmove_up\\nmove_up"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please describe the current position of the mouse and any walls or obstacles in the maze. This will help me guide you accurately to the blue sphere."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

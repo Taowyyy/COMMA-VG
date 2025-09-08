@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "I see a 4\u00d74 grid of colored squares centered on a gray background. In the top\u2010right corner of the gray area is an uncolored circle. The grid\u2019s rows (0 through 3, top to bottom) and columns (0 through 3, left to right) are:\n\nRow\u00a00: red, blue, green, yellow  \nRow\u00a01: magenta, green, green, yellow  \nRow\u00a02: magenta, red, green, magenta  \nRow\u00a03: magenta, red, yellow, red  \n\nThe serial number is 123456. What is the rule for pressing squares (or the circle), and which square(s) should I click first?"}
+{"from": "EXPERT", "value": "The rule is: at each stage press every square of the \u201cgroup\u201d with the fewest non\u2010white members (ties broken by the order Red, Blue, Green, Yellow, Magenta).  On your initial grid the counts are Red\u00a04, Blue\u00a01, Green\u00a04, Yellow\u00a03, Magenta\u00a04 \u2013 so you must press the lone blue square first (row\u00a00, column\u00a01)."}
+{"from": "SOLVER", "value": "click_row_0_col_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Next, the table gives \u201cColumn.\u201d Press all non\u2011white squares in the leftmost non\u2011white column (col\u00a00): click (0,0), (1,0), (2,0) and (3,0)."}
+{"from": "SOLVER", "value": "click_row_0_col_0\nclick_row_1_col_0\nclick_row_2_col_0\nclick_row_3_col_0"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "With 5 whites and \u201cPreviously Pressed\u201d=Column, the table entry is \u201cGreen.\u201d Press every green square now:  \nclick_row_0_col_2  \nclick_row_1_col_1  \nclick_row_1_col_2  \nclick_row_2_col_2"}
+{"from": "SOLVER", "value": "click_row_0_col_2\nclick_row_1_col_1\nclick_row_1_col_2\nclick_row_2_col_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.3125"}

@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a module from a bomb defusal game. The module has a display with the word \"CEE\" in green letters. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"UH UH\", \"WAIT\", \"U\", \"YOU ARE\", \"FIRST\", \"YOU'RE\". On the right side of the module, there is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\". There is also an unlit indicator with a circular shape at the top right corner of the module.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Ask the solver to press the button labeled \"BOTTOM RIGHT\" and then tell me the word to proceed to step 2."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

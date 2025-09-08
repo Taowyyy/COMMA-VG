@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. There are four buttons labeled 'C', 'G', 'X', and 'W'. The expert should be able to solve this puzzle."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. The correct button is 'C' because 3 * 2 % 26 = 6, which is the regular value of 'C'. Press 'C' to proceed to stage 2."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 2, the multiplier is 3. The correct button is 'G' because 7 * 3 % 26 = 21, which is the regular value of 'G'. Press 'G' to proceed to stage 3."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 3, the multiplier is 4. The correct button is 'X' because 10 * 4 % 26 = 40 % 26 = 14, which is the regular value of 'X'. Press 'X' to proceed to stage 4."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

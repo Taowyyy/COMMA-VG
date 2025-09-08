@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "I see a puzzle with a LED display at the top, and six buttons arranged in two rows of three. The buttons are labeled \"YOU ARE,\" \"RIGHT,\" \"FIRST,\" \"LIKE,\" \"YOU,\" and \"NEXT.\" There is also a timer showing \"Time Left: 50:00\" and a serial number \"123456\" at the bottom. What should I do next?"}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"YOU ARE\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"OKAY\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

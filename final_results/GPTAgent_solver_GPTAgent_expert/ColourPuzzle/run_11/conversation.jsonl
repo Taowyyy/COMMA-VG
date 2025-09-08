@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "I see a 4\u00d74 grid of colored squares on a grey background. From top\u2010left, the rows are:\n\nRow\u00a00: red, blue, green, yellow  \nRow\u00a01: magenta, green, green, blue  \nRow\u00a02: blue, green, green, yellow  \nRow\u00a03: magenta, yellow, magenta, yellow  \n\nThere\u2019s also a small empty circle in the upper right corner of the grey area and below the grid it reads \u201cTime Left: 100:00\u201d and \u201cSerial Number: 123456.\u201d What is the goal of this puzzle and how do these colors and the circle factor into determining which squares to click?"}
+{"from": "EXPERT", "value": "The aim is to turn every square white by pressing entire \u201cgroups\u201d in the right order.  A group is either all squares of one color or all non\u2011white squares in the topmost non\u2011white row or leftmost non\u2011white column.  Start by pressing the color with the fewest squares (ties broken Red\u2192Blue\u2192Green\u2192Yellow\u2192Magenta).  Each time you press, those squares go white and the little circle in the corner fills with that group\u2019s color (\u201cpreviously pressed colour\u201d).  Count how many whites you now have, look up that number in the table under the row for that color, and press that next group."}
+{"from": "SOLVER", "value": "I\u2019ve pressed the red square at (row\u00a00, col\u00a00), turning it white and making 1 total white. The corner circle now shows red. I need the lookup table under the red row for white\u2011count\u00a0=\u00a01 to know which group to press next. Can you provide that mapping?"}
+{"from": "EXPERT", "value": "For 1 white and \u201cRed\u201d as the previous colour, the table entry is \u201cBlue.\u201d Press the entire blue group (all non\u2011white blue squares)."}
+{"from": "SOLVER", "value": "The mapping entry for 1 white with previous colour Red is \u201cBlue\u201d \u2013 press all remaining blue squares."}
+{"from": "EXPERT", "value": "Press all non\u2011white blue squares at (row\u00a00, col\u00a01), (row\u00a01, col\u00a03) and (row\u00a02, col\u00a00)."}
+{"from": "SOLVER", "value": "click_row_0_col_1\nclick_row_1_col_3\nclick_row_2_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}

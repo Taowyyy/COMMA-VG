@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a black rectangle at the top displaying the word \"SEE\" in green. Below the black rectangle are six white buttons arranged in two columns and three rows. The buttons are labeled \"OKAY\", \"WHAT\", \"UH UH\", \"PRESS\", \"RIGHT\", and \"NOTHING\" from top to bottom and left to right. There is a small circle in the top right corner of the panel. At the bottom of the panel, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to press the button that corresponds to the word displayed in the black rectangle. In this case, it is \"SEE\", which is not a button. I need to ask the expert what to do.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"SEE\" in step 1. Then, using that label, push the button indicated in step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the black rectangle displays \"SEE\". There is no button labeled \"SEE\". I need to ask the expert what to do.\n"}
+{"from": "EXPERT", "value": "According to step 1, \"SEE\" corresponds to the Bottom Right button. Read the label on the Bottom Right button. Then, using that label, follow step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the bottom right button is labeled \"NOTHING\". I need to ask the expert what to do.\n"}
+{"from": "EXPERT", "value": "Using \"NOTHING\" from step 1, push the button indicated by \"NOTHING\" in step 2.\n"}
+{"from": "SOLVER", "value": "press_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, you pushed the bottom right button.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The black rectangle displays \"SEE\". The expert said \"SEE\" corresponds to the bottom right button, which is labeled \"NOTHING\". The expert then said to push the button indicated by \"NOTHING\". So I should press the bottom right button again.\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The black rectangle displays \"SEE\". The expert said \"SEE\" corresponds to the bottom right button, which is labeled \"NOTHING\". The expert then said to push the button indicated by \"NOTHING\". So I should press the bottom right button again.\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,34 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- The screen displays \"Welcome to COMMA Bank\" and prompts to \"Please Select Transaction Type: Deposit Withdrawal\".\n- There is an arrow pointing to \"Deposit\".\n- There is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to select the transaction type first. The arrow is currently pointing to \"Deposit\". To select \"Withdrawal\", I need to move the arrow down.\n\npress_down_arrow"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the down arrow once to move the selection to \"Withdrawal\". Then press the enter button to select \"Withdrawal\". If your balance is at least $500, proceed to withdraw $300. If not, go back and select \"Deposit\" to deposit $100."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it's at least $500, enter $300 and press enter to withdraw. If not, press the cancel button to go back, select \"Deposit\" by pressing the up arrow, and press enter. Then, enter $100 and press enter to deposit."}
+{"from": "SOLVER", "value": "press_6\npress_4\npress_6\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "If your balance is at least $500, enter $300 and press enter to confirm the withdrawal. If your balance is less than $500, press the cancel button to go back, select \"Deposit\" by pressing the up arrow, and press enter. Then, enter $100 and press enter to confirm the deposit."}
+{"from": "SOLVER", "value": "press_2\npress_9\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "If your balance is at least $500, enter $300 and press enter to confirm the withdrawal. If your balance is less than $500, press the cancel button to go back, select \"Deposit\" by pressing the up arrow, and press enter. Then, enter $100 and press enter to confirm the deposit."}
+{"from": "SOLVER", "value": "press_delete\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "If the withdrawal was successful, you are done. If the balance was insufficient, press the cancel button, then press the up arrow to select \"Deposit\" and press enter. Enter $100 and press enter to confirm the deposit."}
+{"from": "SOLVER", "value": "press_delete\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

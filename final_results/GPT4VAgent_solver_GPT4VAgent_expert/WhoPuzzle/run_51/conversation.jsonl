@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The image displays a panel with a screen at the top showing the word \"YOU'RE\" in green text. To the right of the screen is a circular indicator that is unlit. Below the screen, there are six buttons arranged in two columns and three rows. The buttons from top to bottom on the left column are labeled \"RIGHT,\" \"PRESS,\" and \"NEXT.\" The buttons on the right column from top to bottom are labeled \"READY,\" \"NOTHING,\" and \"NO.\" At the bottom of the panel, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790.\"\n\nBased on the information provided, I need to consult the manual for the correct button to press. Since I cannot see the manual, I will describe the situation to the expert.\n\nEXPERT: Given the display reads \"YOU'RE,\" which button should I press according to the manual?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU.\" If \"YOU\" is not present, press \"YOU'RE.\" If neither is present, press \"UR.\" If none of these are present, continue down the list in the manual until you find the first label that is present on the buttons and press that one."}
+{"from": "SOLVER", "value": "action_name"}
+{"from": "EXPERT", "value": "Just press the button labeled \"YOU'RE.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

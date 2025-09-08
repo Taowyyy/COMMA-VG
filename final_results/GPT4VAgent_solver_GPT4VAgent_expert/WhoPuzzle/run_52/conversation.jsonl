@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a module with a display and six buttons arranged in two columns and three rows. The display is at the top and it reads \"YOU\" in green letters. Below the display, the six buttons each have a word on them. From top to bottom, left to right, the words are: \"READY,\" \"WHAT?,\" \"YOU,\" \"LIKE,\" \"NEXT,\" \"WAIT.\" There is a timer on the bottom left showing \"Time Left: 50:00\" and a serial number \"Serial Number: 135790\" on the bottom right. \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Read the label of the middle right button and tell me what it says."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU.\""}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"NEXT.\""}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

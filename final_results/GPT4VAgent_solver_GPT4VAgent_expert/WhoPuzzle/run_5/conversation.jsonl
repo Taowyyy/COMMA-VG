@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"RED\" in green letters. There is a black circle to the right of this display, which seems to be unlit. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"LIKE,\" \"OKAY,\" \"DONE,\" \"U,\" \"MIDDLE,\" \"NO.\"\n\nThere is also a timer at the bottom of the module indicating \"Time Left: 50:00\" and a \"Serial Number: 135790.\"\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button labeled \"MIDDLE.\""}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Incorrect. Read the display label again and provide the correct label for further instructions."}
+{"from": "SOLVER", "value": "The display reads \"RED\" in green letters."}
+{"from": "EXPERT", "value": "Press the button labeled \"MIDDLE.\""}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Incorrect. The label \"MIDDLE\" corresponds to the middle right button. Press the middle right button."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

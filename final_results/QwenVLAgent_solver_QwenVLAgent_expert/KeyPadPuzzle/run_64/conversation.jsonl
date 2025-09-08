@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The puzzle consists of four buttons, each with a different symbol: a letter, another letter, a star, and a letter. The expert should be able to identify the correct sequence based on the symbols."}
+{"from": "EXPERT", "value": "Look at the symbols in each column. Identify the column that contains all four symbols from the keypad. Then, press the buttons in the order of their symbols from top to bottom within that column."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the top left button, then the top right button, followed by the bottom left button, and finally the bottom right button."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

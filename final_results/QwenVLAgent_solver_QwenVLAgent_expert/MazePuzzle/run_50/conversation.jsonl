@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with walls and open spaces. There are four characters: a red character, a green character, a blue character, and a yellow character. The red character is in the center of the grid, facing the north direction. The green character is to the left of the red character, the blue character is to the right of the red character, and the yellow character is below the red character. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The red character is the mouse. It can only move into white squares and cannot move into dark squares. It can move forward, backward, or turn left or right. The accepting position is marked with one of four colored spheres, which depends on the color of the torus in the middle of the maze. The torus colors are Green, Blue, Red, and Yellow, and the sphere colors are Blue, Red, Green, and Yellow. The accepting position is marked with the sphere color that matches the torus color. Please describe the current position of the mouse and the torus color."}
+{"from": "SOLVER", "value": "The mouse is in the center of the grid, facing north. The torus color is Green."}
+{"from": "EXPERT", "value": "Navigate the mouse to the center of the grid, facing north. The accepting position is marked with a Green sphere. Press the circular button with the Green sphere to disarm the module."}
+{"from": "SOLVER", "value": "move_up"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The mouse is now in the center of the grid, facing north. Press the circular button with the Green sphere to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The mouse is in the center of the grid, facing north. The accepting position is marked with a Green sphere. Press the circular button with the Green sphere to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The mouse is in the center of the grid, facing north. The accepting position is marked with a Green sphere. Press the circular button with the Green sphere to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

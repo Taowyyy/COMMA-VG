@@ -1,0 +1,26 @@
+{"from": "SOLVER", "value": "I see a display with the number 2 on it and four buttons below it labeled 3, 1, 2, and 4 from left to right. There is also a serial number 135790. \n\nEXPERT: What should I do next?"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "I see a display with the number 4 on it and four buttons below it labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. \n\nWhat should I do next?"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "I see a display with the number 1 on it and four buttons below it labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. \n\nWhat should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"4\"."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "I see a display with the number 1 on it and four buttons below it labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. \n\nWhat should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"4\"."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "I see a display with the number 4 on it and four buttons below it labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. \n\nWhat should I do next?"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.4"}

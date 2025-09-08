@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the words \"THEY ARE\" and six buttons labeled \"UH HUH,\" \"UH UH,\" \"YES,\" \"OKAY,\" \"YOU ARE,\" and \"NO.\" What should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the middle left button."}
+{"from": "SOLVER", "value": "The middle left button is labeled \"YES.\" What should I do next?"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: OKAY, RIGHT, UHHH, MIDDLE, FIRST, WHAT, PRESS, READY, NOTHING, YES, LEFT, BLANK, NO, WAIT."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

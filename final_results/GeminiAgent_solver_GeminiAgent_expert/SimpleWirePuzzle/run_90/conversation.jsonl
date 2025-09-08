@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The image shows a gray rectangle with a black border. Inside, there are two vertical black bars on the left and right sides. Four wires run diagonally from the left bar to the right bar. The top two wires are white, and the bottom two are black. Each wire has a \"CUT\" label next to it. There is a circle in the top right corner. At the bottom, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I believe the solution is to cut the black wires.\ncut_wire_3\ncut_wire_4\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "There are four wires. The last digit of the serial number is even. There are no red wires. The last wire is not yellow. There is not exactly one blue wire. There are two black wires, which are not yellow. Cut the second wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_2\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

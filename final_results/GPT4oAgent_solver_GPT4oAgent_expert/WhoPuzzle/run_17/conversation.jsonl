@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The display shows the phrase \"HOLD ON\" in green text. The six buttons below the display are labeled as follows:\n- Top left: NO\n- Top right: BLANK\n- Middle left: NEXT\n- Middle right: YOU\n- Bottom left: NOTHING\n- Bottom right: WHAT\n\nEXPERT: What should I do?"}
+{"from": "EXPERT", "value": "Read the label on the bottom right button (\"WHAT\"). \n\nTell me the label."}
+{"from": "SOLVER", "value": "WHAT"}
+{"from": "EXPERT", "value": "Press the first button in this order: \"UHHH\", \"WHAT\", \"LEFT\", \"NOTHING\", \"READY\", \"BLANK\", \"MIDDLE\", \"NO\", \"OKAY\", \"FIRST\", \"WAIT\", \"YES\", \"PRESS\", \"RIGHT\"."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

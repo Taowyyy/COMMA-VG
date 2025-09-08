@@ -1,0 +1,229 @@
+{"from": "SOLVER", "value": "I see an ATM screen reading \u201cPlease Select Transaction Type:\u201d with two options, Deposit and Withdrawal. A yellow arrow indicates Deposit is currently selected. There are up/down arrow buttons and Enter to confirm. Should I press Enter to proceed with a deposit, or press the down arrow first to choose Withdrawal?"}
+{"from": "EXPERT", "value": "Do you know whether your balance is at least $500?  \n- If yes: press the down arrow to highlight \u201cWithdrawal\u201d and hit ENTER (to withdraw $300).  \n- If no: hit ENTER now on \u201cDeposit\u201d (to deposit $100)."}
+{"from": "SOLVER", "value": "The screen reads \u201cPlease Select Transaction Type:\u201d with two options, Deposit (highlighted) and Withdrawal below. An arrow points to Deposit. I\u2019m not sure if my account balance is at least $500. Should I press ENTER now to deposit $100, or press the down arrow then ENTER to withdraw $300?"}
+{"from": "EXPERT", "value": "Since you\u2019re unsure your balance is at least $500, leave \u201cDeposit\u201d highlighted and press\u00a0ENTER now to deposit $100."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What does the screen show now?  \nIf it reads \u201cEnter deposit amount:\u201d use the up/down arrows to set it to 100, then press\u00a0ENTER to deposit $100. Let me know when that\u2019s done."}
+{"from": "SOLVER", "value": "The screen now reads \u201cEnter deposit amount:\u201d showing 0 with up/down arrows available. Should I press the up arrow until it reads 100, then press ENTER?"}
+{"from": "EXPERT", "value": "Yes. Press the up\u2011arrow until the display reads 100, then hit ENTER to confirm the $100 deposit. Once it processes, tell me what message or screen appears next."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Look for a confirmation message (\u201c$100 deposited\u201d or \u201cTransaction complete\u201d). After it processes, the ATM will return to the main menu (\u201cPlease Select Transaction Type:\u201d). Tell me what you see then."}
+{"from": "SOLVER", "value": "The screen now shows \u201cPlease Select Transaction Type:\u201d with two options:\n- Deposit (highlighted)\n- Withdrawal (below)"}
+{"from": "EXPERT", "value": "Do you know whether your balance is now at least $500?  \n\u2022 If yes: press \u2193 to highlight \u201cWithdrawal\u201d and hit ENTER (to withdraw $300).  \n\u2022 If no or you\u2019re still unsure: leave \u201cDeposit\u201d highlighted and hit ENTER again to deposit another $100.  \nTell me which you choose."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You should now see \u201cEnter deposit amount:\u201d. Use the up\u2011arrow to set it to 100, then press\u00a0ENTER. Once the $100 posts and you return to the main menu (\u201cPlease Select Transaction Type:\u201d), tell me what options are displayed and which is highlighted."}
+{"from": "SOLVER", "value": "I pressed ENTER on \u201cDeposit\u201d but got an error. What does the screen display now?"}
+{"from": "EXPERT", "value": "What exactly does the screen display now? Please tell me the full error message or prompt so I can guide you through the next steps."}
+{"from": "SOLVER", "value": "The screen now reads:\n\n\u201cEnter deposit amount:\u201d\n\nwith the amount showing \u201c0\u201d and the up/down arrows beside it, plus the ENTER button."}
+{"from": "EXPERT", "value": "Press the up arrow until the display reads 100, then hit\u00a0ENTER to submit the $100 deposit. Once it processes, note the confirmation message and any return to the main menu. Tell me exactly what you see next."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_up_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a gray panel with a black rectangle at the top containing the green text \"LED\". There's a small circle in the top right corner. Below the black rectangle are six gray buttons arranged in two columns of three. The buttons are labeled \"BLANK\", \"NEXT\", \"U\", \"UH UH\", \"UR\", and \"UHHH\" from top to bottom and left to right. At the bottom of the panel, there's text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the Middle Left button. Then, push the first button in that list.\n"}
+{"from": "SOLVER", "value": "press_middle_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the Middle Left button is \"UH UH\". Push the first button in the \"UH UH\" list.\n"}
+{"from": "SOLVER", "value": "press_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the first button in the \"UH UH\" list is \"UR\". Push the \"UR\" button.\n"}
+{"from": "SOLVER", "value": "press_bottom_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

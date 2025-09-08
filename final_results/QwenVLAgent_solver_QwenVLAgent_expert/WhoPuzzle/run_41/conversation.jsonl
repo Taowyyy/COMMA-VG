@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a blank screen at the top, followed by six buttons labeled \"UHHH,\" \"SURE,\" \"NEXT,\" \"UH UH,\" \"FIRST,\" and \"UH HUH.\" There is also a timer displaying \"Time Left: 50:00\" and a serial number \"123456.\" The expert should be able to solve this puzzle by pressing the buttons in a specific sequence to reveal the solution."}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"SURE\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"SURE\" button."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"SURE\" button."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

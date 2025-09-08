@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a different symbol. The symbols are: a small dot above a lowercase letter 'i', a lowercase letter 'o' with a dot above it, a lowercase letter 'e' with a dot above it, and a lowercase letter 'k'. The time left is 50 minutes and 0 seconds, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Identify the column that contains all four of these symbols. The correct order is: small dot above 'i', 'o' with dot above, 'e' with dot above, and 'k'. Press the buttons in that order."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a 4x4 grid of colored squares. The colors in the grid are red, blue, green, yellow, pink, and magenta. The grid is surrounded by a gray border. The top right corner of the image has a small circle. The bottom of the image displays the time left as 50:00 and a serial number as 123456.\n\nclick_row_0_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the color group containing the fewest squares. If there is a tie, choose the first color in the list. Use the table to determine the next group to press in each stage. Pressing an incorrect square will result in a strike and reset the module. White squares will remain white for the duration of the module, but non-white squares may change color in each stage."}
+{"from": "SOLVER", "value": "click_row_0_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the red squares. The next group to press is the blue squares. Press the blue squares in the correct order to progress the module."}
+{"from": "SOLVER", "value": "click_row_1_col_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}

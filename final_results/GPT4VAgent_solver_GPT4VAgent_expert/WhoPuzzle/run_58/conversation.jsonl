@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a module with a display and six buttons arranged in two columns and three rows. The display reads \"LEED\" in green letters. Below the display, the six buttons have the following words on them, from top to bottom, left to right: \"YOU'RE\", \"YOUR\", \"U\", \"YOU\", \"UH HUH\", \"UR\". There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. \n\nEXPERT, I need assistance with the \"Who's on First\" module. The display reads \"LEED\". Which button should I press?"}
+{"from": "EXPERT", "value": "Press the button with the label \"BOTTOM LEFT\" and tell me what word is on it."}
+{"from": "SOLVER", "value": "action_press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

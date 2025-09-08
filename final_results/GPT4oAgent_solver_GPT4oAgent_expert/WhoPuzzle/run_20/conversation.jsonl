@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the words \"HOLD ON\" and six buttons labeled \"BLANK,\" \"FIRST,\" \"UH HUH,\" \"UHHH,\" \"UH UH,\" and \"READY.\" The serial number is 135790. Expert, which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button."}
+{"from": "SOLVER", "value": "The bottom right button is labeled \"READY.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YES.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

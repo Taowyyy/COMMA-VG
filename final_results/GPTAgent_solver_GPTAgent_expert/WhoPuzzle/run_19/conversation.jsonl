@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a display at the top that reads \u201cYOU ARE\u201d in green on black. Below it are six buttons arranged in two columns of three:\n\n\u2022 Top\u2010left: \u201cMIDDLE\u201d  \n\u2022 Top\u2010right: \u201cYOU\u2019RE\u201d  \n\u2022 Middle\u2010left: \u201cUH HUH\u201d  \n\u2022 Middle\u2010right: \u201cYES\u201d  \n\u2022 Bottom\u2010left: \u201cWHAT?\u201d  \n\u2022 Bottom\u2010right: \u201cFIRST\u201d  \n\nGiven the display text \u201cYOU ARE\u201d and these button labels/positions, which button should I press first?"}
+{"from": "EXPERT", "value": "Step\u00a01: Read the bottom\u2011right button label \u2192 \u201cFIRST.\u201d  \nStep\u00a02: In the FIRST list, the first label you actually have is YES.  \nPress the YES button."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

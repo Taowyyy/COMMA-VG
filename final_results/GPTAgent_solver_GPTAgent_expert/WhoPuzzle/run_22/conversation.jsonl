@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The display is showing the word \u201cLED\u201d in green. The module has six buttons arranged in two columns of three:\n\nTop\u2011left: \u201cYOU ARE\u201d  \nTop\u2011right: \u201cRIGHT\u201d  \nMiddle\u2011left: \u201cFIRST\u201d  \nMiddle\u2011right: \u201cLIKE\u201d  \nBottom\u2011left: \u201cYOU\u201d  \nBottom\u2011right: \u201cNEXT\u201d  \n\nGiven the display reads \u201cLED,\u201d what is the correct order of button presses?"}
+{"from": "EXPERT", "value": "Step\u00a01: Read the middle\u2011left button\u2019s label.  \nIt\u2019s \u201cFIRST.\u201d  \nStep\u00a02: Consult the FIRST list:  \nLEFT, OKAY, YES, MIDDLE, NO, RIGHT, NOTHING, UHHH, WAIT, READY, BLANK, WHAT, PRESS, FIRST.  \nOf those, only RIGHT and FIRST are on your module.  \nPress in this order:  \n1) Top\u2011right \u201cRIGHT\u201d  \n2) Middle\u2011left \u201cFIRST\u201d"}
+{"from": "SOLVER", "value": "press_top_right_button\npress_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

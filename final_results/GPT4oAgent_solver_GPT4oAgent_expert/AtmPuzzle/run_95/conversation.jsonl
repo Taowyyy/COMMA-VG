@@ -1,0 +1,45 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following options:\n- A screen displaying \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to \"Deposit\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer showing \"Time Left: 50:00\" and a serial number \"135790\".\n\nI need to select the transaction type and then enter the PIN number 2152.\n\npress_down_arrow\npress_enter\npress_2\npress_1\npress_5\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up arrow to select \"Withdrawal\" if you have at least $500. Press enter. If the balance is less than $500, press the down arrow to select \"Deposit\" and press enter. Enter the amount: for withdrawal, enter 300; for deposit, enter 100. Press enter to confirm the transaction."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Check the screen to confirm the transaction. If it shows \"Transaction Successful,\" you're done. If it asks for confirmation, press enter again. If there's an error, follow the on-screen instructions to correct it."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- The screen displays \"Making a Withdrawal...\" and \"Your Current Balance is $147\".\n- It prompts to \"Enter Amount: 300\" with an option to \"Go Back\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer showing \"Time Left: 50:00\" and a serial number \"135790\".\n\nSince the current balance is $147, I cannot withdraw $300. I need to go back and select a different transaction or enter a valid amount.\n\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the down arrow to select \"Go Back\" and press enter. Then, press the down arrow to select \"Deposit\" and press enter. Enter the amount 100 and press enter to confirm the deposit."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_down_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the screen to confirm the deposit. If it shows \"Transaction Successful,\" you're done. If it asks for confirmation, press enter again. If there's an error, follow the on-screen instructions to correct it."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- The screen displays \"Making a Deposit...\" and \"Enter your PIN: Go Back\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer showing \"Time Left: 50:00\" and a serial number \"135790\".\n\nI need to enter the PIN number 2152.\n\npress_2\npress_1\npress_5\npress_2\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the screen to confirm the deposit. If it shows \"Transaction Successful,\" you're done. If it asks for confirmation, press enter again. If there's an error, follow the on-screen instructions to correct it."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- The screen displays \"Making a Deposit...\" and \"Your Current Balance is $147\".\n- It prompts to \"Enter Amount: 300\" with an option to \"Go Back\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer showing \"Time Left: 50:00\" and a serial number \"135790\".\n\nSince the current balance is $147, I need to enter a valid deposit amount.\n\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

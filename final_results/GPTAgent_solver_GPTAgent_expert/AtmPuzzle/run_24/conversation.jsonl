@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The screen is an ATM interface from \u201cCOMMA Bank.\u201d It shows:\n\n- \u201cWelcome to COMMA Bank\u201d  \n- \u201cPlease Select Transaction Type:\u201d  \n- A yellow arrow pointing at \u201cDeposit,\u201d with \u201cWithdrawal\u201d below it  \n- Up/Down arrows and an ENTER key to change/confirm the selection  \n\nHow would you like me to proceed?"}
+{"from": "EXPERT", "value": "Do you have at least $500 in your account? (Just answer \u201cyes\u201d or \u201cno,\u201d no numbers.)\n\nIf yes:  \n\u2022 Press Down once to highlight \u201cWithdrawal,\u201d then ENTER.  \n\nIf no:  \n\u2022 Press ENTER now to select \u201cDeposit.\u201d"}
+{"from": "SOLVER", "value": "yes\n\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "\u2022 Enter \u201c300\u201d using the keypad.  \n\u2022 Press ENTER to confirm the $300 withdrawal."}
+{"from": "SOLVER", "value": "press_6\npress_6\npress_0\npress_6\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

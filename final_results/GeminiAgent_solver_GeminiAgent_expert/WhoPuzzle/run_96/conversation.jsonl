@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a gray rectangle with a black rectangle at the top and a circle in the top right corner. Below the black rectangle are six buttons arranged in two columns and three rows. The buttons are labeled \"SURE\", \"LIKE\", \"MIDDLE\", \"YES\", \"NOTHING\", and \"UR\". At the bottom of the gray rectangle, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I'm not sure what to do.\n"}
+{"from": "EXPERT", "value": "Read the display. What does the display say?\n"}
+{"from": "SOLVER", "value": "The display is the black rectangle at the top. It is currently blank.\n"}
+{"from": "EXPERT", "value": "The display is \"BLANK\". Read the label of the button indicated by \"BLANK\" in step 1.\n"}
+{"from": "SOLVER", "value": "The button labeled \"BLANK\" is not present. The buttons are labeled \"SURE\", \"LIKE\", \"MIDDLE\", \"YES\", \"NOTHING\", and \"UR\". I'm not sure what to do.\n"}
+{"from": "EXPERT", "value": "My apologies. The display is \"BLANK\". According to step 1, read the label of the button indicated by \"BLANK\". Then, using that label, follow step 2. What is the label of the button indicated by \"BLANK\" in step 1?\n"}
+{"from": "SOLVER", "value": "There is no button labeled \"BLANK\". The display is blank. I'm not sure what to do.\n"}
+{"from": "EXPERT", "value": "Okay, the display is \"BLANK\". According to step 1, the button to read is \"Middle Right\". What is the label of the button in the middle right position?\n"}
+{"from": "SOLVER", "value": "The button in the middle right position is labeled \"YES\".\n"}
+{"from": "EXPERT", "value": "Okay, the label is \"YES\". According to step 2, push the first button in the \"YES\" list. What is the first button in the \"YES\" list?\n"}
+{"from": "SOLVER", "value": "press_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

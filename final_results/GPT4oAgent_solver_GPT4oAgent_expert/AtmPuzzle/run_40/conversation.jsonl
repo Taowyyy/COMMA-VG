@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- A screen displaying \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to \"Deposit\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an ENTER button, and a DELETE button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nI need to select the transaction type and then enter the PIN number 9914.\n\nTo select \"Withdrawal\", I need to move the arrow down and then press ENTER. After that, I will enter the PIN number.\n\npress_down_arrow\npress_enter\npress_9\npress_9\npress_1\npress_4\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You need to check your balance first. If it's $500 or more, proceed to withdraw $300. If it's less than $500, deposit $100.\n\n1. Press the down arrow to select \"Withdrawal\" and press ENTER.\n2. Enter your PIN (9914) and press ENTER.\n3. Check your balance:\n   - If $500 or more, select \"Withdraw\" and enter $300.\n   - If less than $500, press the up arrow to select \"Deposit\" and enter $100.\n4. Confirm the transaction by pressing ENTER."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n- A screen displaying \"Making a Withdrawal...\" and \"Your Current Balance is $648\".\n- A prompt to \"Enter Amount\" or \"Go Back\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an ENTER button, and a DELETE button.\n- The time left is 50:00.\n- The serial number is 135790.\n\nSince the balance is $648, which is more than $500, I will proceed to withdraw $300.\n\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

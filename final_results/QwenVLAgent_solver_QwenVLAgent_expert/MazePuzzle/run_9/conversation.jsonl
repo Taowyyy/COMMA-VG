@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with walls and open spaces. There are four colored balls: red, green, blue, and yellow. The red ball is in the center, the green ball is on the left side, the blue ball is on the right side, and the yellow ball is on the bottom right. The goal is to move the red ball to the exit. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The red ball is the target. Start at the red ball's position. Move the mouse to the left, then up, then right, then down. The accepting position is marked with a yellow sphere. Move the mouse to the yellow sphere and press the circular button."}
+{"from": "SOLVER", "value": "move_left\\nmove_up\\nmove_right\\nmove_down"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct. Now, move the mouse to the yellow sphere and press the circular button."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. The puzzle is solved."}
+{"from": "SOLVER", "value": "move_left"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Wrong move. The red ball is already in the accepting position. You can press the circular button now."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. The puzzle is solved."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

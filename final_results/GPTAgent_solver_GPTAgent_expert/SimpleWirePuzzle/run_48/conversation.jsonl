@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "How many wires are on the module, what are their colors in order (top to bottom), and what\u2019s the last digit of the serial number?"}
+{"from": "SOLVER", "value": "There are three wires, from top to bottom: red, black, and yellow. The last digit of the serial number is 6."}
+{"from": "EXPERT", "value": "Cut the last wire\u2014wire\u00a03 (the yellow one)."}
+{"from": "SOLVER", "value": "cut_wire_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

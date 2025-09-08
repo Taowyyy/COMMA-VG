@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each button has a symbol on it. The top left button has a symbol that looks like a person sitting in a wheelchair. The top right button has a symbol resembling a backward 'P' with a 'T' shape attached to the straight edge. The bottom left button has a symbol that looks like an 'H' with an 'X' through the middle. The bottom right button has what appears to be the number '6'. Above the panel, there is a timer set to 50:00 and a serial number which is 135790. There is also a small circle in the top right corner outside of the panel.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "EXPERT: Based on your description, press the buttons in this order: the '6' symbol, the 'H' with an 'X', the backward 'P' with a 'T', and then the symbol that looks like a person in a wheelchair."}
+{"from": "SOLVER", "value": "action_press_bottom_right_button\n\\naction_press_bottom_left_button\n\\naction_press_top_right_button\n\\naction_press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

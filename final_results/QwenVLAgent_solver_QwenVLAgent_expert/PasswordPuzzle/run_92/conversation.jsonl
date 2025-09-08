@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "The puzzle consists of five white boxes arranged in a row. Each box contains a letter: W, G, F, Q, and D. There are arrows pointing up and down on the sides of the boxes, indicating that the letters can be moved up or down. The \"SUBMIT\" button is located at the bottom center. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Please describe the current arrangement of letters in the boxes."}
+{"from": "SOLVER", "value": "W G F Q D"}
+{"from": "EXPERT", "value": "Great, you've started. Now, let's focus on the arrows. Are they pointing up or down?"}
+{"from": "SOLVER", "value": "up_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up button on the first box to move the W up."}
+{"from": "SOLVER", "value": "up_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up button on the second box to move the G up."}
+{"from": "SOLVER", "value": "up_button_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the up button on the third box to move the F up."}
+{"from": "SOLVER", "value": "up_button_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

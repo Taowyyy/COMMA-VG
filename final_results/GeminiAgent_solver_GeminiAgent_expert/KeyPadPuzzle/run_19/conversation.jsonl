@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a gray square with four white squares inside, arranged in a 2x2 grid. Each white square contains a different symbol. The top left square has a Cyrillic letter \"\u0419\" with a breve accent. The top right square has the Greek letter \"\u03a8\". The bottom left square has the \"\u00e6\" ligature. The bottom right square has a rotated hash symbol. There is a circle in the top right corner of the gray square. Below the grid, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, the symbols on the keypad are: \"\u0419\" with a breve accent, \"\u03a8\", \"\u00e6\", and a rotated hash symbol. Look at the columns of symbols below the keypad. Find the column that contains all four of those symbols. Press the buttons in that column in the order they appear from top to bottom. What is the column that contains all four symbols?\n"}
+{"from": "SOLVER", "value": "I need to know which column contains all four symbols.\n"}
+{"from": "EXPERT", "value": "The column with the symbols \"\u0419\" with a breve accent, \"\u03a8\", \"\u00e6\", and a rotated hash symbol is the sixth column from the left. Press the buttons in that column in the order they appear from top to bottom.\n"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

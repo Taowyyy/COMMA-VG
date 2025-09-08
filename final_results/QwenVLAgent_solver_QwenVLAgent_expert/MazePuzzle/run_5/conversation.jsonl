@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a 5x5 grid with some cells blocked by black walls. There are four colored balls: green, red, gray, and blue. The goal is to move the red ball to the exit. The current position of the red ball is in the center of the grid. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The red ball is in the center. To move it, you need to navigate the mouse to the accepting position. The accepting position is marked by a colored sphere that matches the color of the torus in the middle of the maze. The torus color is red, so the accepting position is marked by a red sphere. Move the mouse to the red sphere and press the circular button."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Good move! Now, move the mouse to the right until it reaches the red sphere. Press the circular button to disarm the module."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You're doing great! Keep moving the mouse to the right until you reach the red sphere. Then, press the circular button to disarm the module."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You're almost there! Keep moving the mouse to the right until you reach the red sphere. Then, press the circular button to disarm the module and complete the puzzle."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Congratulations! You have successfully navigated the mouse to the accepting position and disarmed the module. You have completed the puzzle."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.3333333333333333"}

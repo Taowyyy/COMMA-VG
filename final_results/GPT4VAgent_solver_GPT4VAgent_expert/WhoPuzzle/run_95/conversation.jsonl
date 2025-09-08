@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a module from a bomb defusal game. The display at the top reads \"SAYS\" in green letters. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"YOUR,\" \"SURE,\" \"LEFT,\" \"UH UH,\" \"UH HUH,\" \"BLANK.\" There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. There is also an unlit indicator with a label above it on the top right, but the label is not visible.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Ask the solver for the label of the bottom right button, then proceed to step 2."}
+{"from": "SOLVER", "value": "The label on the bottom right button is \"BLANK.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"WAIT.\" If it's not there, press \"RIGHT.\" If neither is present, press \"OKAY.\""}
+{"from": "SOLVER", "value": "None of the buttons are labeled \"WAIT,\" \"RIGHT,\" or \"OKAY.\""}
+{"from": "EXPERT", "value": "Press \"MIDDLE.\" If that's not present, press \"BLANK.\""}
+{"from": "SOLVER", "value": "action_press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

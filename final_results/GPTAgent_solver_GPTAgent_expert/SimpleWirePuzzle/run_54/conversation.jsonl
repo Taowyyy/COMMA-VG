@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see four wires connecting the left and right panels in a grey enclosure with serial number 123456:\n- Wire 1: black, highest position, slanted down to the right  \n- Wire 2: black, just below the first, slanted down to the right  \n- Wire 3: black, below the second, slanted down to the right  \n- Wire 4: yellow, bottom, horizontal  \n\nWhich wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the first wire."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

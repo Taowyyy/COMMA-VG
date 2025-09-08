@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a bomb defusal puzzle with four wires and a timer. The wires are arranged vertically and are colored yellow, black, blue, and red from top to bottom. Each wire has a label next to it that says \"CUT.\" There is a timer at the bottom left corner indicating \"Time Left: 50:00\" and a serial number \"135790\" at the bottom right corner. The background is gray, and there is a circular object at the top right corner, which seems to be unrelated to the wire puzzle.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Cut the first wire."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the words \"YOU ARE\" and six buttons labeled: \"LIKE\" (top left), \"UHHH\" (top right), \"HOLD\" (middle left), \"YOU ARE\" (middle right), \"NEXT\" (bottom left), and \"UR\" (bottom right). The serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Read the label on the bottom right button (\"UR\") and tell me what it says."}
+{"from": "SOLVER", "value": "\"UR\""}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: DONE, U, UR, UH HUH, WHAT?, SURE, YOUR, HOLD, YOU'RE, LIKE, NEXT, UH UH, YOU ARE, YOU."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

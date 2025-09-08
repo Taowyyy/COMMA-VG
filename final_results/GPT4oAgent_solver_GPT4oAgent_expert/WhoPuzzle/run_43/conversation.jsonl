@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The display shows \"YOU ARE\" in green text. The six buttons below are labeled as follows:\n- Top left: SURE\n- Top right: U\n- Middle left: DONE\n- Middle right: NEXT\n- Bottom left: YES\n- Bottom right: UHHH\n\nExpert, which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"UHHH\") and tell me what it says."}
+{"from": "SOLVER", "value": "The bottom right button says \"UHHH\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button in this list: READY, NOTHING, LEFT, WHAT, OKAY, YES, RIGHT, NO, PRESS, BLANK, UHHH, MIDDLE, WAIT, FIRST."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

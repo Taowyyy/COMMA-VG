@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. The available buttons are labeled 'U', 'O', 'E', and 'X'. The time left is 50 minutes and 0 seconds. The serial number is 123456."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. The correct button is 'U' because 2 * 21 (U's value) modulo 26 equals 21, which is the regular value of 'U'. Press 'U' to proceed."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 2, the multiplier is 3. The correct button is 'O' because 3 * 14 (O's value) modulo 26 equals 14, which is the regular value of 'O'. Press 'O' to proceed."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "At stage 3, the multiplier is 4. The correct button is 'E' because 4 * 4 (E's value) modulo 26 equals 4, which is the regular value of 'E'. Press 'E' to proceed."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 4, the multiplier is 5. The correct button is 'X' because 5 * 23 (X's value) modulo 26 equals 23, which is the regular value of 'X'. Press 'X' to proceed."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

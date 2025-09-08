@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "**Image Description:**\n\nThe image shows a gray screen with a black rectangle at the top, containing the text \"YOU ARE\" in green. Below this, there are six white buttons arranged in two rows of three, each with a different label: \"LIKE\", \"UHHH\", \"HOLD\", \"YOU ARE\", \"NEXT\", and \"UR\". At the bottom of the screen, there is a white bar with the text \"Time Left: 50:00\" and \"Serial Number: 123456\".\n\n**Action:**\n\npress_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the image description, the top-left button is labeled \"LIKE\". \n\nTo proceed, I need you to read the label of the button that corresponds to \"LIKE\". According to the list, the button to push is \"LEFT\"."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The label \"LIKE\" corresponds to the list \"LEFT\". However, you pressed the \"MIDDLE LEFT\" button. Let's try again. The correct button to push is indeed \"LEFT\". Please press the \"LEFT\" button."}
+{"from": "SOLVER", "value": "press_left_button"}
+{"from": "EXPERT", "value": "You've pressed the correct button. Now, let's proceed to the next step. The label \"LEFT\" corresponds to the list \"LEFT\": RIGHT, LEFT, FIRST, NO, MIDDLE, YES, BLANK, WHAT, UHHH, WAIT, PRESS, READY, OKAY, NOTHING. \n\nSince you've pressed the \"LEFT\" button, I need you to read the label of the button that appears next in the list. The next button is \"RIGHT\"."}
+{"from": "SOLVER", "value": "press_right_button"}
+{"from": "EXPERT", "value": "The label \"RIGHT\" corresponds to the list \"RIGHT\": YES, NOTHING, READY, PRESS, NO, WAIT, WHAT, RIGHT, MIDDLE, LEFT, UHHH, BLANK, OKAY, FIRST. \n\nSince you've pressed the \"RIGHT\" button, I need you to read the label of the button that appears next in the list. The next button is \"NO\"."}
+{"from": "SOLVER", "value": "press_no_button"}
+{"from": "EXPERT", "value": "The label \"NO\" corresponds to the list \"NO\": BLANK, UHHH, WAIT, FIRST, WHAT, READY, RIGHT, YES, NOTHING, LEFT, PRESS, OKAY, NO, MIDDLE. \n\nSince you've pressed the \"NO\" button, I need you to read the label of the button that appears next in the list. The next button is \"BLANK\"."}
+{"from": "SOLVER", "value": "press_blank_button"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

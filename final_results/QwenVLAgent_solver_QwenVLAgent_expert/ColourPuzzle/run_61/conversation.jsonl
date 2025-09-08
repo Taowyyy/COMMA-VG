@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a 4x4 grid of colored squares. The colors in the grid are red, blue, green, yellow, pink, and magenta. The grid is surrounded by a gray border. The top right corner of the image has a small circle. The bottom of the image displays the time left as 50:00 and a serial number as 123456."}
+{"from": "EXPERT", "value": "Understood. Please describe the colors and their arrangement in the grid."}
+{"from": "SOLVER", "value": "The grid has the following arrangement:\n- Top row: red, blue, green, yellow\n- Second row: pink, magenta, red, blue\n- Third row: green, yellow, pink, magenta\n- Bottom row: yellow, magenta, green, red"}
+{"from": "EXPERT", "value": "Great. Let's start by pressing the color group containing the fewest squares. In this case, it's the \"Yellow\" group. Press the yellow squares to light them up white."}
+{"from": "SOLVER", "value": "click_row_0_col_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Good job! Now, press the \"Green\" group next."}
+{"from": "SOLVER", "value": "click_row_2_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"Yellow\" group now."}
+{"from": "SOLVER", "value": "click_row_3_col_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}

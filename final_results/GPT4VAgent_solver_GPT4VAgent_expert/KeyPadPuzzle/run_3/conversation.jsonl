@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each featuring a different symbol. The symbols are stylized and abstract, and they are arranged in a 2x2 grid. The top left button has a symbol that looks like an \"at\" sign (@) with extra loops. The bottom left button has a symbol resembling an \"X\" with a line through the center and a loop on the bottom right. The top right button has a symbol that looks like a cursive \"R\" or a stylized number \"3\". The bottom right button has a symbol that appears to be an Arabic character or a mirrored and rotated \"G\". \n\nAbove the grid, there is a circle that seems to be a timer or indicator, and below the grid, there is a display that reads \"Time Left: 50:00\" and \"Serial Number: 135790\".\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Based on your description, press the buttons in this order: the \"at\" sign with extra loops, the cursive \"R\" or stylized \"3\", the \"X\" with a line and loop, and then the symbol that looks like an Arabic character or mirrored and rotated \"G\"."}
+{"from": "SOLVER", "value": "action_press_top_left_button\n\\naction_press_top_right_button\n\\naction_press_bottom_left_button\n\\naction_press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

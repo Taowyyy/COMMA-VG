@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons labeled R, W, L, and P. There is also a timer indicating 50:00 and a serial number 123456. The stage is set to 1."}
+{"from": "EXPERT", "value": "Understood. At stage 1, the multiplier is 2. Press the button whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct. At stage 1, press the button whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Correct. At stage 1, press the button whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. At stage 1, press the button whose letter value, multiplied by 2 and modulo 26, equals the regular value of the letter on its diagonally opposite button."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

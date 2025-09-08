@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "I see a 2\u00d72 grid of symbols on the module. From top\u2010left clockwise they are:\n\n\u2022 Top\u2010left: a wavy, moustache\u2010like shape with a small curled accent just above its center.  \n\u2022 Top\u2010right: a standard \u00a9 copyright symbol (a \u201cC\u201d inside a circle).  \n\u2022 Bottom\u2010right: two overlapping circles, the right one having a small inward tail (like a mirrored \u201cQ\u201d).  \n\u2022 Bottom\u2010left: a single curly\u2010brace\u2010style line, facing right.\n\nThe bomb\u2019s serial number is 123456. Which of these four buttons is the correct one to press?"}
+{"from": "EXPERT", "value": "Looking at the seven (really six) candidate columns, you will find that only the third column contains all four of the little glyphs you have on your keypad.  From top to bottom that column reads:\n\n  1) \u00a9  \n  2) the squiggly \u201cmustache\u201d\u2010shape with the little apostrophe above it  \n  3) the round \u201cQ\u2010like\u201d character  \n  4) \u0416  \n\nSo you simply press those four keys in that exact order."}
+{"from": "SOLVER", "value": "press_top_right_button\npress_top_left_button\npress_bottom_right_button\npress_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

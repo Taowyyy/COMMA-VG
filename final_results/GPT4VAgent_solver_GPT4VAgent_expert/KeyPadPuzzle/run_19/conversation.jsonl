@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each featuring a different symbol. The top left button has a symbol that looks like an 'H' with a curved line connecting the two vertical lines. The top right button has a symbol resembling a trident or a psi (\u03a8). The bottom left button has a symbol that looks like a lowercase 'ae' ligature. The bottom right button has a symbol that looks like a hashtag or a pound sign (#).\n\nAbove the buttons, there is a small screen with a circle, which might indicate a light or a sensor. Below the buttons, there is a display that reads \"Time Left: 50:00\" and \"Serial Number: 135790.\"\n\nBased on this description, could you provide the necessary steps to solve this puzzle?"}
+{"from": "EXPERT", "value": "Press the buttons in this order: the 'H' with the curved line (first column, fourth symbol), the 'ae' ligature (second column, fourth symbol), the hashtag or pound sign (third column, third symbol), and then the trident or psi symbol (fourth column, second symbol)."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_left_button\npress_bottom_right_button\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

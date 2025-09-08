@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "I\u2019m seeing a Simon Says module (stage\u00a01) with the lights flashing in this order: Red, Yellow, Green, Green. The four color buttons are labelled as follows:\n- Top\u2010left (Red): \u201cE\u201d\n- Top\u2010right (Yellow): \u201cU\u201d\n- Bottom\u2010left (Blue): \u201cX\u201d\n- Bottom\u2010right (Green): \u201cR\u201d\n\nThe serial number ends in 6 (even). According to the standard Simon rules, which button (letter) sequence should I press?"}
+{"from": "EXPERT", "value": "For an even\u2010serial Simon:\nRed \u2192 Blue, Yellow \u2192 Green, Green \u2192 Yellow.\n\nSo press: Blue (X), Green (R), Yellow (U), Yellow (U).  \nLetter sequence: X\u00a0R\u00a0U\u00a0U."}
+{"from": "SOLVER", "value": "press_bottom_left_button\npress_bottom_right_button\npress_top_right_button\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

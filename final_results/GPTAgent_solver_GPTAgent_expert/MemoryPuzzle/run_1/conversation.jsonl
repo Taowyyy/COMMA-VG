@@ -1,0 +1,19 @@
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What number was shown on the display for stage\u00a01?"}
+{"from": "SOLVER", "value": "The display showed the number 3."}
+{"from": "EXPERT", "value": "Press the button in the third position. Then tell me what label was on that button."}
+{"from": "SOLVER", "value": "press_3  \nThe label on that button is 2."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What number is shown on the display for stage\u00a02?"}
+{"from": "SOLVER", "value": "4"}
+{"from": "EXPERT", "value": "Press the button in the third position. Then tell me the label on that button."}
+{"from": "SOLVER", "value": "press_3  \nThe label on that button is 2."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What number is shown on the display for stage\u00a03?"}
+{"from": "SOLVER", "value": "2"}
+{"from": "EXPERT", "value": "Press the button labeled \u201c2.\u201d Then tell me which position it\u2019s in."}
+{"from": "SOLVER", "value": "press_3  \nThe button is in the third position."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.2"}

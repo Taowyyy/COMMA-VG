@@ -1,0 +1,43 @@
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Which menu option is displayed now? If it shows your balance, please tell me only whether it\u2019s at least $500 or below. If it\u2019s back on the main menu, let me know which options you see."}
+{"from": "SOLVER", "value": "I\u2019m back on the main menu. It lists three options in this order:\n1. Make a Withdrawal  \n2. Check Balance  \n3. Make a Deposit"}
+{"from": "EXPERT", "value": "Highlight \u201cCheck Balance\u201d (press Down once) and press ENTER. Then tell me only whether your balance is at least $500 or below."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What did the Check Balance screen show? Please respond only \u201cat least $500\u201d or \u201cbelow $500.\u201d"}
+{"from": "SOLVER", "value": "below $500"}
+{"from": "EXPERT", "value": "Since your balance is below $500, we\u2019ll deposit $100.  \n1. From the main menu, press Down twice to highlight \u201cMake a Deposit.\u201d  \n2. Press ENTER.  \n3. In the deposit screen\u2019s amount field, enter 100.  \n4. Press ENTER to submit."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_down_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Deposit complete. Process finished."}
+{"from": "SOLVER", "value": "There was an issue getting a response..."}
+{"from": "EXPERT", "value": "Let\u2019s confirm your deposit.  \n1. From the main menu, press Down once to highlight \u201cCheck Balance.\u201d  \n2. Press ENTER.  \n3. Tell me only \u201cat least $500\u201d or \u201cbelow $500.\u201d"}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What did the Check Balance screen show? Please respond only \u201cat least\u00a0$500\u201d or \u201cbelow\u00a0$500.\u201d"}
+{"from": "SOLVER", "value": "at least $500"}
+{"from": "EXPERT", "value": "Since your balance is at least $500, we\u2019ll withdraw $300.  \n1. From the main menu, press Up once to highlight \u201cMake a Withdrawal.\u201d  \n2. Press ENTER.  \n3. In the withdrawal screen\u2019s amount field, enter 300.  \n4. Press ENTER to submit.  \nWithdrawal complete. Process finished."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Withdrawal complete. Process finished."}
+{"from": "SOLVER", "value": "There was an issue getting a response..."}
+{"from": "EXPERT", "value": "Let\u2019s confirm your withdrawal.  \n1. From the main menu, press Down once to highlight \u201cCheck Balance.\u201d  \n2. Press ENTER.  \n3. Tell me only \u201cat least $200\u201d or \u201cbelow $200.\u201d"}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

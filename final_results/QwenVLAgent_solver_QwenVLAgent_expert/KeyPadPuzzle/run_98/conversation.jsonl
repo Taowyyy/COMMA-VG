@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The puzzle consists of four white squares on a gray background. Each square contains a different symbol: a dot, a question mark, a lowercase 'q', and a star. The time left is 50 minutes and 0 seconds, and the serial number is 123456."}
+{"from": "EXPERT", "value": "The column with all four symbols from the keypad is the one with the dot, question mark, lowercase 'q', and star. Press the buttons in the order of their symbols from top to bottom: dot, question mark, lowercase 'q', and star."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

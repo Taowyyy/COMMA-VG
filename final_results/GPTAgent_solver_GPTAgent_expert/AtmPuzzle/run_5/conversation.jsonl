@@ -1,0 +1,25 @@
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What menu option did you land on? Describe the current screen\u2019s prompt or list of options so I can tell you the next arrow presses or whether to hit ENTER."}
+{"from": "SOLVER", "value": "I\u2019m back at the main menu. The screen reads \u201cPlease select a transaction:\u201d and lists:\n\n\u2022 Withdraw Cash  \n\u2022 Deposit  \n\u2022 Check Balance  \n\u2022 Transfer Funds  \n\u2022 Exit  \n\nThe \u201cWithdraw Cash\u201d option is highlighted."}
+{"from": "EXPERT", "value": "Do you know whether your balance is at least $500? If not, press the down arrow twice to highlight \u201cCheck Balance\u201d and press ENTER. Tell me the balance you see. If you are sure you have \u2265$500, simply press ENTER on \u201cWithdraw Cash,\u201d enter 300 at the prompt, then press ENTER to confirm."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What balance does the screen display? Please tell me the exact dollar amount so I can advise the next step."}
+{"from": "SOLVER", "value": "The balance displayed is $875.00."}
+{"from": "EXPERT", "value": "Since your balance is $875 (\u2265\u00a0$500), withdraw $300:\n\n1. Press ENTER to exit the balance screen.  \n2. At the main menu \u201cWithdraw Cash\u201d should be highlighted\u2014press ENTER.  \n3. When prompted, type\u00a0300 and press ENTER to confirm."}
+{"from": "SOLVER", "value": "press_enter\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Transaction complete. Press ENTER to return to the main menu, use the down arrow to highlight \u201cExit,\u201d then press ENTER to finish."}
+{"from": "SOLVER", "value": "press_enter\npress_down_arrow\npress_down_arrow\npress_down_arrow\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The image shows a 4x4 grid of colored squares. The colors are red, blue, green, yellow, and magenta. The first row is red, blue, green, yellow. The second row is magenta, blue, magenta, green. The third row is magenta, red, magenta, green. The fourth row is green, blue, red, magenta. There is a circle in the top right corner and text at the bottom that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to find the matching pairs of colors. I see two magenta squares in the first column, two magenta squares in the third column, two blue squares in the second column, two green squares in the second and fourth columns, two red squares in the first and third columns. I need to know which pairs to click.\n"}
+{"from": "EXPERT", "value": "Okay, you don't need to find matching pairs. Start by pressing the group with the fewest squares. In this case, that's the red group. Press all red squares. Then, tell me how many white squares there are and what color you just pressed.\n"}
+{"from": "SOLVER", "value": "click_row_0_col_0\nclick_row_2_col_1\nclick_row_3_col_2\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}

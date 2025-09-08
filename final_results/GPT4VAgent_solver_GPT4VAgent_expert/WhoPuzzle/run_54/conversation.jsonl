@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"THERE\" in green at the top. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"PRESS,\" \"DONE,\" \"UH HUH,\" \"NOTHING,\" \"SURE,\" \"YOU ARE.\" To the right of the display, there is a round indicator that is unlit. At the bottom of the module, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790.\"\n\nBased on the word \"THERE\" in the display, I need to know the correct sequence of button presses according to the rules of the game."}
+{"from": "EXPERT", "value": "For the word \"THERE\" on the display, press the button labeled \"YOU ARE\" in the bottom right position. Now, tell me the new word on the display so we can proceed to the next sequence."}
+{"from": "SOLVER", "value": "action_press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What is the new word displayed?"}
+{"from": "SOLVER", "value": "The action did not result in a new word being displayed, as it was incorrect. Therefore, the display still shows the word \"THERE.\""}
+{"from": "EXPERT", "value": "My apologies for the confusion. For \"THERE,\" press the button labeled \"BOTTOM RIGHT.\" Now, what is the new word on the display?"}
+{"from": "SOLVER", "value": "action_press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What is the new word displayed?"}
+{"from": "SOLVER", "value": "The action did not result in a new word being displayed, as it was incorrect. Therefore, the display still shows the word \"THERE.\""}
+{"from": "EXPERT", "value": "I apologize for the oversight. For \"THERE,\" press the button labeled \"YOU ARE\" in the bottom right. Now, tell me the new word on the display."}
+{"from": "SOLVER", "value": "action_press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

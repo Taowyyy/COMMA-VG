@@ -1,0 +1,41 @@
+{"from": "SOLVER", "value": "I see an ATM interface with options to select a transaction type (Deposit or Withdrawal) using up and down arrows, and an enter button to confirm the selection. There is also a numeric keypad and a delete button. The screen shows \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to Deposit. The time left is 50:00 and the serial number is 135790.\n\nEXPERT: What should I do next?"}
+{"from": "EXPERT", "value": "First, press the down button to move the arrow to \"Withdrawal.\" Then, press ENTER. If the balance is at least $500, use the numeric keypad to enter 300 and press ENTER to confirm. If the balance is less than $500, press the up button to move the arrow back to \"Deposit,\" press ENTER, enter 100 using the numeric keypad, and press ENTER to confirm."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it shows at least $500, use the numeric keypad to enter 300 and press ENTER to confirm the withdrawal. If the balance is less than $500, press the cancel or back button to return to the main menu, press the up button to move the arrow to \"Deposit,\" press ENTER, enter 100 using the numeric keypad, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "I see a screen that says \"Making a Withdrawal... Enter your PIN: Go Back\" with a numeric keypad and options to press up, down, enter, and delete. The time left is 50:00 and the serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "EXPERT: Enter your PIN using the numeric keypad and press ENTER. If the balance is displayed and is at least $500, enter 300 and press ENTER to confirm the withdrawal. If the balance is less than $500, press the \"Go Back\" option, then select \"Deposit,\" enter 100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "press_2\npress_8\npress_0\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it is at least $500, use the numeric keypad to enter 300 and press ENTER to confirm the withdrawal. If the balance is less than $500, press the \"Go Back\" option, then select \"Deposit,\" enter 100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "The balance displayed is $456, which is less than $500. I will press the \"Go Back\" option, then select \"Deposit,\" enter 100, and press ENTER to confirm the deposit.\n\npress_down_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Great! You've successfully initiated the deposit. The screen should confirm the transaction. If it does, you're done. If it asks for further confirmation, press ENTER again. If there are any issues or additional prompts, let me know what they are."}
+{"from": "SOLVER", "value": "I see a screen that says \"Making a Deposit... Enter your PIN: Go Back\" with a numeric keypad and options to press up, down, enter, and delete. The time left is 50:00 and the serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Enter your PIN using the numeric keypad and press ENTER. This should confirm the deposit. If there are any additional prompts or issues, let me know what they are."}
+{"from": "SOLVER", "value": "press_2\npress_8\npress_0\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Wait for the confirmation screen. If it confirms the deposit, you're done. If it asks for further confirmation, press ENTER again. If there are any issues or additional prompts, let me know what they are."}
+{"from": "SOLVER", "value": "I see a screen that says \"Making a Deposit... Your Current Balance is $456 Enter Amount: Go Back\" with a numeric keypad and options to press up, down, enter, and delete. The time left is 50:00 and the serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "EXPERT: Enter 100 using the numeric keypad and press ENTER to confirm the deposit. If there are any additional prompts or issues, let me know what they are."}
+{"from": "SOLVER", "value": "press_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

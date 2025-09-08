@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows a module with a display and six buttons arranged in two columns and three rows. The display at the top has the word \"READ\" in green letters. To the right of the display, there is a circular indicator that is unlit. Below the display, the six buttons are labeled with words. From top to bottom, left to right, the labels are: \"SURE,\" \"PRESS,\" \"LIKE,\" \"RIGHT,\" \"YOU'RE,\" \"YOU ARE.\"\n\nThere is also a countdown timer at the bottom of the module reading \"Time Left: 50:00\" and a \"Serial Number: 135790.\"\n\nBased on the information provided, I need to know which button to press according to the rules of the game we are playing. Since I cannot see the manual or rules, I will describe the situation to the expert:\n\nEXPERT: I am looking at a module with a display that reads \"READ\" and six buttons with different words on them. Can you guide me through which button to press?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU'RE\" in the bottom left position."}
+{"from": "SOLVER", "value": "action_press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, what does the display read?"}
+{"from": "SOLVER", "value": "The display still reads \"READ.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU'RE\" again, bottom left position."}
+{"from": "SOLVER", "value": "action_press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What does the display read now?"}
+{"from": "SOLVER", "value": "The display still reads \"READ.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU'RE\" again, bottom left position."}
+{"from": "SOLVER", "value": "action_press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

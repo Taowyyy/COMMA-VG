@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons arranged in a square. Each button has a different symbol on it. The top left button has a symbol that resembles a female sign (a circle with a small cross extending from the bottom). The top right button has a star symbol. The bottom left button has a symbol that looks like a smiley face with a tongue sticking out. The bottom right button has a symbol that looks like a curly 'H' or a stylized 'X'. There is a timer at the top right corner showing \"Time Left: 50:00\", and a serial number at the bottom of the panel which reads \"Serial Number: 135790\". \n\nEXPERT:"}
+{"from": "EXPERT", "value": "EXPERT: Based on the symbols you've described, press the buttons in this order: the female sign, the smiley face with a tongue, the curly 'H' or stylized 'X', and then the star."}
+{"from": "SOLVER", "value": "action_press_top_left_button\n\\naction_press_bottom_left_button\n\\naction_press_bottom_right_button\n\\naction_press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

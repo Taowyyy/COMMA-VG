@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "I see a 4\u00d74 grid of colored squares with these colors:\n\n\u2022 Row 0: red, blue, green, yellow  \n\u2022 Row 1: magenta (pink), red, red, green  \n\u2022 Row 2: blue, blue, blue, yellow  \n\u2022 Row 3: green, yellow, yellow, yellow  \n\nThere is also an unfilled circle in the upper\u2010right corner of the module, and the serial number is 123456. What module is this and what are the rules for solving it?"}
+{"from": "EXPERT", "value": "This is the Painted Squares module. Your goal is to turn all 16 tiles white by repeatedly \u201cpressing\u201d entire colour\u2010groups. Rules:\n\n1. A \u201cgroup\u201d is all tiles of one colour, or all non\u2010white in the topmost non\u2010white row or leftmost non\u2010white column.  \n2. Stage\u00a01: press the colour with the fewest tiles (tie broken by \u201cRed,\u00a0Blue,\u00a0Green,\u00a0Yellow,\u00a0Magenta\u201d).  \n3. Subsequent stages: count current white tiles (1\u201315), look up that row in the table, find the column indexed by your last pressed group (order: Red,\u00a0Blue,\u00a0Green,\u00a0Yellow,\u00a0Magenta,\u00a0Row,\u00a0Column), and press that group.  \n4. Wrong presses strike and reset. White tiles stay white; others recolour each stage."}
+{"from": "SOLVER", "value": "click_row_1_col_0"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You now have 1 white. \u201cMagenta\u201d is index\u00a04 in the key list. Look up row\u00a01, col\u00a04 in the table \u2192 \u201cRow.\u201d Press all non\u2011white tiles in the topmost non\u2011white row (row\u00a00: red, blue, green, yellow)."}
+{"from": "SOLVER", "value": "click_row_0_col_0\nclick_row_0_col_1\nclick_row_0_col_2\nclick_row_0_col_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You now have 5 white tiles and your last press was \u201cRow.\u201d  \nLookup table entry\u00a05 at \u201cRow\u201d \u2192 \u201cRed.\u201d  \nPress all red tiles: (1,1) and (1,2).  \nYou\u2019ll then have 7 whites. Last press \u201cRed\u201d \u2192 table\u00a07 at \u201cRed\u201d \u2192 \u201cGreen.\u201d  \nPress all green tiles: (1,3) and (3,0)."}
+{"from": "SOLVER", "value": "click_row_1_col_1\nclick_row_1_col_2\nclick_row_1_col_3\nclick_row_3_col_0"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.4375"}

@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"THERE\" in green. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"BLANK,\" \"UHHH,\" \"HOLD,\" \"YOUR,\" \"WAIT,\" \"DONE.\" There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. \n\nEXPERT, based on the word \"THERE\" in the display, which button should I press?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YOUR\" in the bottom left position."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Now, using the label \"YOUR,\" press the first button that appears in its corresponding list: \"UH UH,\" \"YOU ARE,\" \"UH HUH,\" \"YOUR,\" \"NEXT,\" \"UR,\" \"SURE,\" \"U,\" \"YOU'RE,\" \"YOU,\" \"WHAT?,\" \"HOLD,\" \"LIKE,\" \"DONE.\" Press the button labeled \"UH UH.\""}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. If there's another puzzle to solve, describe it to me. If not, well done."}
+{"from": "SOLVER", "value": "The actions taken seem to have been incorrect. Let's try again. The display reads \"THERE,\" and the buttons from top to bottom, left to right, are \"BLANK,\" \"UHHH,\" \"HOLD,\" \"YOUR,\" \"WAIT,\" \"DONE.\" Given this information, please provide the correct button to press based on the word \"THERE\" in the display."}
+{"from": "EXPERT", "value": "My apologies for the confusion. For the display reading \"THERE,\" press the button labeled \"YOUR\" in the bottom left position. Then, using the label \"YOUR,\" press the button labeled \"UH UH\" if it is present. If \"UH UH\" is not present, press the first button that appears in the list for \"YOUR.\""}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the word \"RED\". There are 6 buttons labeled LIKE, OKAY, DONE, U, MIDDLE, NO"}
+{"from": "EXPERT", "value": "Read the label of the middle right button."}
+{"from": "SOLVER", "value": "It says U"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: UH HUH, SURE, NEXT, WHAT?, YOU'RE, UR, UH UH, DONE, U, YOU, LIKE, HOLD, YOU ARE, YOUR."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

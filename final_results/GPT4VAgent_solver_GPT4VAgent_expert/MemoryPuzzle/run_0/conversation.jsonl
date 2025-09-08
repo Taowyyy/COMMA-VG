@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with a dark screen in the center, displaying a large green number \"1\". Below the screen, there are four buttons labeled \"3\", \"1\", \"2\", and \"4\" from left to right. To the right of the screen, there is a vertical bar with five indicators, the bottom four are unlit and the top one is lit. Above the screen, there is a circular indicator that is unlit. At the bottom of the image, there is a timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\".\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "action_press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button labeled \"4\"."}
+{"from": "SOLVER", "value": "action_press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button with the same label you pressed in stage 2."}
+{"from": "SOLVER", "value": "action_press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button in the same position as you pressed in stage 2."}
+{"from": "SOLVER", "value": "action_press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button with the same label you pressed in stage 2."}
+{"from": "SOLVER", "value": "action_press_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.2"}

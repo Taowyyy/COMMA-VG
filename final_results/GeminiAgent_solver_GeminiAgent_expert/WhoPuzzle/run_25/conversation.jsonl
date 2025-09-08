@@ -1,0 +1,11 @@
+{"from": "SOLVER", "value": "The image shows a gray screen with a black rectangle at the top that says \"DISPLAY\" in green text. Below that are six white buttons arranged in two columns of three. The buttons from top to bottom and left to right say \"WAIT\", \"YOU'RE\", \"UR\", \"NEXT\", \"SURE\", and \"YOUR\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner. I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the Bottom Right button. Then, using that label, push the first button in its corresponding list.\n"}
+{"from": "SOLVER", "value": "The bottom right button says \"YOUR\". The first button in the list of \"YOUR\" is \"YOU'RE\". So I should press the middle left button.\npress_middle_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. I made a mistake. I will describe the image again and ask the expert for the correct action. The image shows a gray screen with a black rectangle at the top that says \"DISPLAY\" in green text. Below that are six white buttons arranged in two columns of three. The buttons from top to bottom and left to right say \"WAIT\", \"YOU'RE\", \"UR\", \"NEXT\", \"SURE\", and \"YOUR\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner. I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the Bottom Right button. Then, using that label, push the first button in its corresponding list.\n"}
+{"from": "SOLVER", "value": "The bottom right button says \"YOUR\". The first button in the list of \"YOUR\" is \"YOUR\". So I should press the bottom right button.\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

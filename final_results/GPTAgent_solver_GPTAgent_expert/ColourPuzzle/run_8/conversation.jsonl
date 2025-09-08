@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "I see a 4\u00d74 grid of colored squares on a grey background (serial\u00a0123456). From top to bottom, left to right the rows are:\nRow\u00a00: red, blue, green, yellow  \nRow\u00a01: magenta, blue, yellow, red  \nRow\u00a02: red, magenta, green, yellow  \nRow\u00a03: yellow, green, red, yellow  \n\nThere\u2019s also an unlit circle indicator in the upper-right corner. What rule or pattern determines which squares I should click next?"}
+{"from": "EXPERT", "value": "Stage\u00a01: pick the color group with the fewest squares (tie\u2011break by [Red,Blue,Green,Yellow,Magenta]). Here it\u2019s Blue \u2192 press both blues.  \nEach press turns it white. Now W=2 whites; \u201cBlue\u201d is index\u00a01 in [Red,Blue,Green,Yellow,Magenta,Row,Column]; table[2][1] = \u201cGreen\u201d \u2192 press all greens.  \nAfter each stage: let W = # white squares, P = index of the last pressed group in the prev\u2011list; next group = table[W][P] (it may be a color, \u201cRow\u201d or \u201cColumn\u201d)."}
+{"from": "SOLVER", "value": "I\u2019ve clicked:\nclick_row_0_col_1  \nclick_row_1_col_1  \nclick_row_0_col_2  \nclick_row_2_col_2  \nclick_row_3_col_1  \n\nNow there are whites at (0,1), (1,1), (0,2), (2,2), (3,1) so W=5, and the last group was Green (P=2). What group does table[5][2] give me next?"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.125"}

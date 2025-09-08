@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "I see a 4\u00d74 grid of colored squares on a gray background, with a small empty circle in the top right corner. The serial number is 123456. The grid rows (0\u20133) look like this:\n\nRow\u00a00: red, blue, green, yellow  \nRow\u00a01: magenta, magenta, green, yellow  \nRow\u00a02: red, green, yellow, magenta  \nRow\u00a03: yellow, yellow, red, blue  \n\nHow should I proceed?"}
+{"from": "EXPERT", "value": "Press both blue squares (row\u00a00, col\u00a01 and row\u00a03, col\u00a03). That lights two whites. Looking up 2 white squares and \u201cBlue\u201d in the table gives \u201cGreen,\u201d so next press all green squares."}
+{"from": "SOLVER", "value": "click_row_0_col_1\nclick_row_3_col_3\nclick_row_0_col_2\nclick_row_1_col_2\nclick_row_2_col_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.125"}

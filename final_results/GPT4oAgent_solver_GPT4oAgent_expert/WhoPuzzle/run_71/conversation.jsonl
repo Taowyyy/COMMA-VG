@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The display shows \"THEY ARE\" and the buttons are labeled as follows:\n- Top left: BLANK\n- Top right: UH UH\n- Middle left: LEFT\n- Middle right: U\n- Bottom left: HOLD\n- Bottom right: MIDDLE\n\nEXPERT: What should I do?"}
+{"from": "EXPERT", "value": "Read the label of the \"Middle Left\" button."}
+{"from": "SOLVER", "value": "LEFT"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: RIGHT, LEFT, FIRST, NO, MIDDLE, YES, BLANK, WHAT, UHHH, WAIT, PRESS, READY, OKAY, NOTHING."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

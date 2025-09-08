@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a gray background with two vertical black bars on the left and right sides. There are five wires going from left to right, each at a downward angle. The top wire is black, the next three are blue, and the bottom wire is red. Each wire has a \"CUT\" label next to it. The time left is 100:00 and the serial number is 123456. I need to know which wire to cut.\n"}
+{"from": "EXPERT", "value": "The last digit of the serial number is even. There is one red wire and more than one blue wire. Cut the first wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_1\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

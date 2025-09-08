@@ -1,0 +1,19 @@
+{"from": "SOLVER", "value": "The puzzle consists of five white boxes arranged in a row. Each box contains a letter or a number. The letters are 'O', 'I', 'O', 'U', and 'O'. There are arrows pointing up and down on the sides of the boxes, indicating that the letters can be moved up or down. The 'SUBMIT' button is located at the bottom center. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. Please describe the current arrangement of the letters in the boxes."}
+{"from": "SOLVER", "value": "The current arrangement is as follows:\n- Box 1: 'O'\n- Box 2: 'I'\n- Box 3: 'O'\n- Box 4: 'U'\n- Box 5: 'O'"}
+{"from": "EXPERT", "value": "Great, you've described the current arrangement. Please move the letters to form the word \"OIOUO\". Once you have the correct word, press the 'SUBMIT' button."}
+{"from": "SOLVER", "value": "up_button_1\ndown_button_2\nup_button_3\ndown_button_4\ndown_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The word \"OIOUO\" is now correctly arranged. Press the 'SUBMIT' button to complete the puzzle."}
+{"from": "SOLVER", "value": "submit"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The puzzle is now solved. You have 40 seconds remaining."}
+{"from": "SOLVER", "value": "submit"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

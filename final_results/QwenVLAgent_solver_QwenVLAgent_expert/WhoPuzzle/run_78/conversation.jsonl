@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle displays a screen with a black background and green text that reads \"THEIR.\" Below the text, there are six buttons labeled \"LEFT,\" \"HOLD,\" \"YES,\" \"READY,\" \"WHAT,\" and \"FIRST.\" At the bottom, there is a timer showing \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\" The expert should be able to solve this puzzle by pressing the \"HOLD\" button."}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"HOLD\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"HOLD\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"HOLD\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a module with a black display showing the word \u201cSAYS\u201d in green. Below it are six white buttons in two columns of three:\n\n\u2022 Top left: NEXT  \n\u2022 Top right: LIKE  \n\u2022 Middle left: FIRST  \n\u2022 Middle right: YOU\u2019RE  \n\u2022 Bottom left: WAIT  \n\u2022 Bottom right: RIGHT  \n\nThe serial number ends in 6 (even). Which button should I press?"}
+{"from": "EXPERT", "value": "Step\u00a01: Read the bottom\u2010right button label (it\u2019s \u201cRIGHT\u201d).  \nStep\u00a02: In the \u201cRIGHT\u201d list, the first of your six labels to appear is WAIT.  \nPress the WAIT button."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

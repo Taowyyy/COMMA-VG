@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with a yellow wire and several black wires. The goal is to cut the yellow wire to solve the puzzle. The available actions are to cut wires numbered 1 through 6. \n\nTo solve the puzzle, I will cut the yellow wire.\n\naction_name: cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have cut the yellow wire."}
+{"from": "SOLVER", "value": "action_name: cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have cut the yellow wire."}
+{"from": "SOLVER", "value": "action_name: cut_wire_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

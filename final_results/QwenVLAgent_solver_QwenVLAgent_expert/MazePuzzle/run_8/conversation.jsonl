@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with walls and open spaces. There are four colored balls: green, blue, red, and yellow. The green ball is in the top left corner, the blue ball is in the center, the red ball is in the bottom left corner, and the yellow ball is in the bottom right corner. The goal is to move the blue ball to the exit. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The blue ball is the accepting position. Start at the center and move the blue ball to the exit. Remember, the mouse can only move into white squares and cannot move into dark squares. Good luck!"}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Great move! Now, move the blue ball up one space. Keep going until you reach the exit."}
+{"from": "SOLVER", "value": "move_up"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Excellent! You're almost there. Just one more move to the right and you'll be at the exit. Press the circular button with the blue sphere to disarm the module."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Perfect! You've reached the exit. Press the blue sphere button to disarm the module. Congratulations, you've completed the puzzle!"}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The blue sphere is in the accepting position. Press the blue sphere button to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

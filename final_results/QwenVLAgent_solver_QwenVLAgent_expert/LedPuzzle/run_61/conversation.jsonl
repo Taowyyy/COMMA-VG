@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. There are four buttons with the letters 'Y', 'M', 'Y', and 'J'. The expert should be able to solve this puzzle."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 5. The correct button is 'Y', as 5 * 25 (Y's value) modulo 26 equals 25, which is the regular value of 'Y'. Press 'Y' to proceed."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 2, the multiplier is 4. The correct button is 'M', as 4 * 13 (M's value) modulo 26 equals 13, which is the regular value of 'M'. Press 'M' to proceed."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "At stage 3, the multiplier is 3. The correct button is 'Y', as 3 * 25 (Y's value) modulo 26 equals 25, which is the regular value of 'Y'. Press 'Y' to proceed."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 4, the multiplier is 2. The correct button is 'J', as 2 * 10 (J's value) modulo 26 equals 10, which is the regular value of 'J'. Press 'J' to proceed."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "At stage 5, the multiplier is 1. The correct button is 'Y', as 1 * 25 (Y's value) modulo 26 equals 25, which is the regular value of 'Y'. Press 'Y' to proceed. The module is now disarmed."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.5"}

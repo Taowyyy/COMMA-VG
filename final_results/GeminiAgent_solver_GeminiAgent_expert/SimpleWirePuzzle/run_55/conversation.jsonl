@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a gray background with six colored wires running diagonally from left to right. The wires are red, yellow, black, blue, blue, and yellow from top to bottom. Each wire has a \"CUT\" label next to it. There are two vertical gray bars on the left and right sides of the wires. There is a circle in the top right corner. At the bottom, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which wire to cut.\n"}
+{"from": "EXPERT", "value": "The serial number ends in an even number. There are two yellow wires and two blue wires. There are also red and black wires. Cut the fourth wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_4\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

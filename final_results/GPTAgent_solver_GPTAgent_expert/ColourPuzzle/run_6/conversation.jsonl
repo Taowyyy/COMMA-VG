@@ -1,0 +1,11 @@
+{"from": "SOLVER", "value": "I see a 4\u00d74 grid of colored squares laid out as follows (rows 0\u20133, cols 0\u20133):\n\nRow 0: Red, Blue, Green, Yellow  \nRow 1: Magenta, Yellow, Magenta, Red  \nRow 2: Yellow, Yellow, Blue, Red  \nRow 3: Red, Red, Blue, Green  \n\nThere is an unlit indicator (empty circle) at the top\u2010right of the module, and the serial number is 123456. Which squares should I click?"}
+{"from": "EXPERT", "value": "Stage\u00a01: Press Greens at (0,2) and (3,3).  \nStage\u00a02: Press Blues at (0,1), (2,2) and (3,2).  \nStage\u00a03: Press the non\u2011white in the topmost row: (0,0) and (0,3).  \nStage\u00a04: Press Yellows at (1,1), (2,0) and (2,1).  \nStage\u00a05: Press Reds at (1,3), (2,3), (3,0) and (3,1).  \nStage\u00a06: Press the non\u2011white in the leftmost column: (1,0).  \nStage\u00a07: Press the last non\u2011white in the topmost row: (1,2)."}
+{"from": "SOLVER", "value": "click_row_0_col_2\nclick_row_3_col_3\nclick_row_0_col_1\nclick_row_2_col_2\nclick_row_3_col_2\nclick_row_0_col_0\nclick_row_0_col_3\nclick_row_1_col_1\nclick_row_2_col_0\nclick_row_2_col_1\nclick_row_1_col_3\nclick_row_2_col_3\nclick_row_3_col_0\nclick_row_3_col_1\nclick_row_1_col_0\nclick_row_1_col_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

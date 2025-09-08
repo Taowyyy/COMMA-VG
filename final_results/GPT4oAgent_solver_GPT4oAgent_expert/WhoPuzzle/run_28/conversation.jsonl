@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The display shows the phrase \"HOLD ON\" in green text. There are six buttons with the following labels:\n- Top left: LIKE\n- Top right: UR\n- Middle left: HOLD\n- Middle right: YOU'RE\n- Bottom left: UH HUH\n- Bottom right: SURE\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"SURE\") and tell me."}
+{"from": "SOLVER", "value": "The label of the bottom right button is \"SURE\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the first button that appears in the list for \"SURE\": YOU ARE, DONE, LIKE, YOU'RE, YOU, HOLD, UH HUH, UR, SURE, U, WHAT?, NEXT, YOUR, UH UH. \n\nCheck the labels and press \"YOU ARE\" if it is present. If not, press \"DONE\". Continue down the list until you find a match."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

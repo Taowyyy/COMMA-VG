@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "I see a screen with a display that says \"SAYS\" and several buttons labeled \"YOUR,\" \"SURE,\" \"LEFT,\" \"UH UH,\" \"UH HUH,\" and \"BLANK.\" There is also a timer showing \"Time Left: 50:00\" and a serial number \"123456.\" The screen has a gray background."}
+{"from": "EXPERT", "value": "Based on the display, read the label \"SAYS\" and proceed to step 2."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using the label \"SAYS,\" push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have successfully completed step 2. Please proceed to step 3."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

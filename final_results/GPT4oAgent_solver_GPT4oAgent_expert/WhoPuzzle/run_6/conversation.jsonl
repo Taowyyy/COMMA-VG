@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The puzzle is a \"Who's on First?\" module from the game \"Keep Talking and Nobody Explodes.\" The display shows the word \"LED\" and there are six buttons with the following labels:\n\n- Top left: MIDDLE\n- Top right: PRESS\n- Middle left: YOU\n- Middle right: YES\n- Bottom left: YOU ARE\n- Bottom right: RIGHT\n\nExpert, could you please provide the correct sequence of actions based on this information?"}
+{"from": "EXPERT", "value": "Read the label of the \"Middle Left\" button, which is \"YOU.\" \n\nNow, push the first button that appears in this list: SURE, YOU ARE, YOUR, YOU'RE, NEXT, UH HUH, UR, HOLD, WHAT?, YOU, UH UH, LIKE, DONE, U.\n\nDo you need any further assistance?"}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Since the label is \"YOU,\" push the first button that appears in this list: SURE, YOU ARE, YOUR, YOU'RE, NEXT, UH HUH, UR, HOLD, WHAT?, YOU, UH UH, LIKE, DONE, U.\n\nCheck the buttons for these labels and push the first one you find."}
+{"from": "SOLVER", "value": "The buttons available are:\n\n- Top left: MIDDLE\n- Top right: PRESS\n- Middle left: YOU\n- Middle right: YES\n- Bottom left: YOU ARE\n- Bottom right: RIGHT\n\nThe first label in the list provided by the expert that matches one of the buttons is \"YOU ARE.\"\n\npress_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

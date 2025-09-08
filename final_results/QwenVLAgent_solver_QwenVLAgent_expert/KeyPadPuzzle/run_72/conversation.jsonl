@@ -1,0 +1,11 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a different symbol. The symbols are: a tilde above a small letter, a small letter with a dot above it, a small letter with a dot below it, and a small letter with a dot above it. The time left is 50:00 seconds, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Identify the column that contains all four of these symbols. Press the buttons in the order they appear from top to bottom within that column."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the top left button, then the top right button, then the bottom left button, and finally the bottom right button."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a black screen displaying the word \"YES\" in green text. There are six buttons below the screen, labeled \"SURE,\" \"UHHH,\" \"LIKE,\" \"LEFT,\" \"YOU ARE,\" and \"READY.\" At the bottom of the interface, there is a timer showing \"Time Left: 50:00\" and a serial number \"123456.\""}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label of the \"SURE\" button. Next, using the label \"SURE,\" push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"SURE\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"SURE\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

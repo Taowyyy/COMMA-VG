@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a screen with a black background and green text that says \"NOTHING\". There are six buttons arranged in two rows of three. The buttons are labeled \"YOU ARE\", \"U\", \"HOLD\", \"RIGHT\", \"UHHH\", and \"YOU'RE\". There is also a timer showing \"Time Left: 50:00\" and a serial number \"123456\". What should I do next?"}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"NOTHING\" button. According to the list, you should push the \"NOTHING\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

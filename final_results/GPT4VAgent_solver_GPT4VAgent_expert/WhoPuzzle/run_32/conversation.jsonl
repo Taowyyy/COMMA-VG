@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The device appears to be a bomb defusal module from a game. The module has a display with the word \"LEED\" in green letters. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"UHHH,\" \"HOLD,\" \"DONE,\" \"LEFT,\" \"YOU,\" \"OKAY.\" There is a timer indicating 50:00 minutes remaining and a serial number of 135790. Based on the game's mechanics, I would need to communicate the word on the display and the words on the buttons to an expert who has the manual to find out the correct button to press.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Read the label of the bottom left button and tell me what it says."}
+{"from": "SOLVER", "value": "action_name: press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"DONE.\""}
+{"from": "SOLVER", "value": "action_name: press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "I see a display with the word \"SEE\" and six buttons labeled \"UH UH\", \"UHHH\", \"NEXT\", \"HOLD\", \"WAIT\", and \"READY\". The serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button and tell me what it says."}
+{"from": "SOLVER", "value": "READY"}
+{"from": "EXPERT", "value": "Push the button labeled \"YES\"."}
+{"from": "SOLVER", "value": "There is no button labeled \"YES\". What should I do next?"}
+{"from": "EXPERT", "value": "EXPERT: My apologies. Push the button labeled \"OKAY\"."}
+{"from": "SOLVER", "value": "There is no button labeled \"OKAY\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the button labeled \"WHAT\"."}
+{"from": "SOLVER", "value": "There is no button labeled \"WHAT\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the button labeled \"MIDDLE\"."}
+{"from": "SOLVER", "value": "There is no button labeled \"MIDDLE\". The buttons are labeled \"UH UH\", \"UHHH\", \"NEXT\", \"HOLD\", \"WAIT\", and \"READY\". What should I do next?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

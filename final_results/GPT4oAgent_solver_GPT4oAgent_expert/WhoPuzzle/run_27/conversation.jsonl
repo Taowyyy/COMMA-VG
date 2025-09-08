@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The display shows the word \"LED\" in green text. The buttons from top left to bottom right are labeled: NEXT, SURE, U, UH UH, YES, MIDDLE. The serial number is 135790. What should I do?"}
+{"from": "EXPERT", "value": "Read the label of the \"Middle Left\" button."}
+{"from": "SOLVER", "value": "The label of the \"Middle Left\" button is \"U\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: \"UH HUH\", \"SURE\", \"NEXT\", \"WHAT?\", \"YOU'RE\", \"UR\", \"UH UH\", \"DONE\", \"U\", \"YOU\", \"LIKE\", \"HOLD\", \"YOU ARE\", \"YOUR\"."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The middle right button is labeled \"MIDDLE,\" which is not in the list. Please read the labels of the remaining buttons and find the first one that matches the list: \"UH HUH,\" \"SURE,\" \"NEXT,\" \"WHAT?,\" \"YOU'RE,\" \"UR,\" \"UH UH,\" \"DONE,\" \"U,\" \"YOU,\" \"LIKE,\" \"HOLD,\" \"YOU ARE,\" \"YOUR.\""}
+{"from": "SOLVER", "value": "The remaining buttons are labeled as follows:\n- Top left: NEXT\n- Top right: SURE\n- Bottom left: YES\n- Bottom right: MIDDLE\n\nThe first button that matches the list is \"SURE.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"SURE.\""}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

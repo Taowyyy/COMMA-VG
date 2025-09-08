@@ -1,0 +1,36 @@
+{"from": "SOLVER", "value": "I see a bank interface saying COMMA Bank. There are also 2 options for deposit/withdrawal"}
+{"from": "EXPERT", "value": "Use the up and down buttons to navigate to the \"Withdraw\" option. Press ENTER to select it. Check if the balance is at least $500. If it is, navigate to the amount field, enter $300, and press ENTER to confirm the withdrawal. If the balance is less than $500, navigate to the \"Deposit\" option, select it, enter $100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "press_down_arrow\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it is at least $500, navigate to the amount field, enter $300, and press ENTER to confirm the withdrawal. If the balance is less than $500, navigate to the \"Deposit\" option, select it, enter $100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "I see it is saying to enter my PIN, the balance is not displayed"}
+{"from": "EXPERT", "value": "Enter your PIN and press ENTER. Once the balance is displayed, if it is at least $500, navigate to the amount field, enter $300, and press ENTER to confirm the withdrawal. If the balance is less than $500, navigate to the \"Deposit\" option, select it, enter $100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "press_1\\npress_5\\npress_8\\npress_8\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it is at least $500, navigate to the amount field, enter $300, and press ENTER to confirm the withdrawal. If the balance is less than $500, navigate to the \"Deposit\" option, select it, enter $100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "press_down_arrow\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "If the balance is displayed and is at least $500, navigate to the amount field, enter $300, and press ENTER to confirm the withdrawal. If the balance is less than $500, navigate to the \"Deposit\" option, select it, enter $100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "If the balance is at least $500, navigate to the amount field, enter $300, and press ENTER to confirm the withdrawal. If the balance is less than $500, navigate to the \"Deposit\" option, select it, enter $100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "press_1\\npress_5\\npress_8\\npress_8\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it is at least $500, navigate to the amount field, enter $300, and press ENTER to confirm the withdrawal. If the balance is less than $500, navigate to the \"Deposit\" option, select it, enter $100, and press ENTER to confirm the deposit."}
+{"from": "SOLVER", "value": "press_1\\npress_0\\npress_0\\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

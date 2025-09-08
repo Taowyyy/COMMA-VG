@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a screen with the text \"THEY ARE\" in green at the top. Below that are six buttons arranged in two columns of three. The buttons are labeled \"WHAT\", \"U\", \"BLANK\", \"UR\", \"UHHH\", and \"YOUR\". At the bottom of the screen, there is a timer that reads \"Time Left: 100:00\" and a serial number that reads \"Serial Number: 123456\". I need to choose the correct button to complete the phrase \"THEY ARE\". I think the answer is \"YOUR\".\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, read the label of the button indicated by \"THEY ARE\" in step 1. Then, using that label, tell me which button to press according to step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the label of the button indicated by \"THEY ARE\" is \"YOUR\". I need to press the button labeled \"UR\".\npress_middle_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, read the label of the button indicated by \"YOUR\" in step 1. Then, using that label, tell me which button to press according to step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the label of the button indicated by \"YOUR\" is \"UR\". I need to press the button labeled \"U\".\npress_top_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

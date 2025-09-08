@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each button has a different symbol on it. The top left button has a symbol that looks like a fancy 'H' or a cursive 'E'. The top right button has a symbol resembling a 'C' with a dot in the center. The bottom left button has a symbol that looks like a trident or a 'Psi' from the Greek alphabet. The bottom right button has a symbol that looks like a lowercase 'b' with a T-shape at the top.\n\nThere is a timer at the bottom of the panel that reads \"Time Left: 50:00\" and a serial number \"Serial Number: 135790\". Above the panel, to the right, there is a small circle which could be a light or an indicator of some sort.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "EXPERT: Based on your description, press the buttons in this order: the 'Psi' symbol (trident), the 'H' or cursive 'E', the 'C' with a dot, and then the 'b' with the T-shape at the top."}
+{"from": "SOLVER", "value": "press_bottom_left_button\n\\npress_top_left_button\n\\npress_top_right_button\n\\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

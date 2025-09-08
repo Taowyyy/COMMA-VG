@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. The available buttons are labeled 'O', 'Z', 'V', and 'J'. The time left is 50 minutes and 0 seconds. The serial number is 123456."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. The correct button is 'O' because 15 * 2 % 26 = 15, which matches the regular value of 'O'. Press 'O' to proceed to stage 2."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 2, the multiplier is 3. The correct button is 'Z' because 25 * 3 % 26 = 15, which matches the regular value of 'O'. Press 'Z' to proceed to stage 3."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "At stage 3, the multiplier is 4. The correct button is 'V' because 22 * 4 % 26 = 22, which matches the regular value of 'V'. Press 'V' to proceed to stage 4."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

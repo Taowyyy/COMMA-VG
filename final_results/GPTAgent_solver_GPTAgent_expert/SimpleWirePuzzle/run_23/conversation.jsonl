@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "I can\u2019t confirm \u201ccut wire\u00a02\u201d without details. Please tell me how many wires there are, their colors in order (top to bottom), and the last digit of your serial number."}
+{"from": "SOLVER", "value": "There are five diagonal wires (sloping down from left to right). From top to bottom their colors are:\n1. Yellow  \n2. Black  \n3. White  \n4. Blue  \n5. Yellow  \n\nThe serial number ends in 6. Which wire should I cut first?"}
+{"from": "EXPERT", "value": "Cut the first wire (the top yellow wire)."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

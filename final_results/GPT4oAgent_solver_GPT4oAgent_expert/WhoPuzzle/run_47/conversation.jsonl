@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "I see a display with the words \"HOLD ON\" and six buttons labeled \"WHAT\", \"UR\", \"READY\", \"BLANK\", \"UHHH\", and \"LIKE\". The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button."}
+{"from": "SOLVER", "value": "The label of the bottom right button is \"LIKE\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU'RE\"."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The bottom right button is \"LIKE\". You should press the button labeled \"YOU'RE\"."}
+{"from": "SOLVER", "value": "The label \"YOU'RE\" is not present among the buttons. The available labels are \"WHAT\", \"UR\", \"READY\", \"BLANK\", \"UHHH\", and \"LIKE\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"NEXT\"."}
+{"from": "SOLVER", "value": "The label \"NEXT\" is not present among the buttons. The available labels are \"WHAT\", \"UR\", \"READY\", \"BLANK\", \"UHHH\", and \"LIKE\". What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"U\"."}
+{"from": "SOLVER", "value": "The label \"U\" is not present among the buttons. The available labels are \"WHAT\", \"UR\", \"READY\", \"BLANK\", \"UHHH\", and \"LIKE\". What should I do next?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

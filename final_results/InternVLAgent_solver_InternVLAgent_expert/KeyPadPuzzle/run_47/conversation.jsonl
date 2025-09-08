@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The image shows four symbols arranged in a 2x2 grid. The symbols are as follows:\n\n1. Top-left: A symbol resembling a smiley face.\n2. Top-right: A symbol resembling a cross.\n3. Bottom-left: A symbol resembling a crescent moon.\n4. Bottom-right: A symbol resembling a star.\n\nThere is also a circle with a line through it in the top-right corner of the image.\n\nThe bottom of the image shows \"Time Left: 50:00\" and \"Serial Number: 123456\".\n\nPlease provide the next step or action to take."}
+{"from": "EXPERT", "value": "The symbols in the top-right column have all four symbols from the keypad. Press the four buttons in the order their symbols appear from top to bottom within that column."}
+{"from": "SOLVER", "value": "press_top_right_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the top-right and bottom-right buttons. Please press the top-left button next."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have pressed the top-left button. Please press the bottom-left button next."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

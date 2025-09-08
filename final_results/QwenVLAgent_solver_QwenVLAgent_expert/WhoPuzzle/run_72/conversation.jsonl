@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The puzzle displays a screen with a black background and the word \"REED\" in green text at the top. Below the text, there are six buttons arranged in two rows of three. The buttons are labeled \"UHHH,\" \"SURE,\" \"WHAT,\" \"YOU'RE,\" \"LEFT,\" and \"PRESS.\" At the bottom of the screen, there is a timer showing \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\""}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"SURE\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"SURE\" button."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"SURE\" button."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

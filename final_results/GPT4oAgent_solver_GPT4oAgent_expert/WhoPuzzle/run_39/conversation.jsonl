@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "I see a display with the word \"YES\" and six buttons labeled \"SURE,\" \"UHHH,\" \"LIKE,\" \"LEFT,\" \"YOU ARE,\" and \"READY.\" The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the \"Middle Left\" button."}
+{"from": "SOLVER", "value": "The label of the \"Middle Left\" button is \"LIKE.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the \"YOU'RE\" button."}
+{"from": "SOLVER", "value": "There is no \"YOU'RE\" button. What should I do next?"}
+{"from": "EXPERT", "value": "Press the \"NEXT\" button."}
+{"from": "SOLVER", "value": "There is no \"NEXT\" button. What should I do next?"}
+{"from": "EXPERT", "value": "Press the \"U\" button."}
+{"from": "SOLVER", "value": "There is no \"U\" button. What should I do next?"}
+{"from": "EXPERT", "value": "Press the \"UR\" button."}
+{"from": "SOLVER", "value": "There is no \"UR\" button. What should I do next?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

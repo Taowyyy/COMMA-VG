@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see four wires between two posts:\n- Wire\u00a01 (top): white, slanting down from left to right  \n- Wire\u00a02: red, slanting down from left to right  \n- Wire\u00a03: black, slanting down from left to right  \n- Wire\u00a04 (bottom): white, running straight across  \n\nThe serial number ends in an even digit (6). Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the second wire."}
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

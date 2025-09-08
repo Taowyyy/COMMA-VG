@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- A screen displaying \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to \"Deposit\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer at the bottom showing \"Time Left: 50:00\".\n- A serial number \"135790\".\n\nI need to select the transaction type first. The arrow is currently pointing to \"Deposit\". To select \"Withdrawal\", I need to move the arrow down.\n\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the down arrow to move the selection to \"Withdrawal\". Then press ENTER to select \"Withdrawal\". Next, check your balance. If your balance is at least $500, proceed to withdraw $300. If your balance is less than $500, switch back to \"Deposit\" and deposit $100."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- A screen displaying \"Making a Withdrawal...\" and \"Enter your PIN: Go Back\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer at the bottom showing \"Time Left: 50:00\".\n- A serial number \"135790\".\n\nI need to enter the PIN number for the bank account. The PIN number is 7083. What should I do next?"}
+{"from": "EXPERT", "value": "Enter the PIN number 7083 using the keypad. After entering the PIN, press ENTER. The screen should then display your balance. If your balance is at least $500, proceed to withdraw $300 by following the on-screen instructions. If your balance is less than $500, press the up arrow to go back, select \"Deposit\", and deposit $100."}
+{"from": "SOLVER", "value": "press_7\npress_0\npress_8\npress_3\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Wait for the balance to be displayed. If the balance is at least $500, follow the on-screen instructions to withdraw $300. If the balance is less than $500, press the up arrow to go back, select \"Deposit\", and deposit $100."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- A screen displaying \"Making a Withdrawal...\" and \"Your Current Balance is $620\".\n- A prompt to \"Enter Amount: Go Back\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer at the bottom showing \"Time Left: 50:00\".\n- A serial number \"135790\".\n\nI need to withdraw $300 since the balance is at least $500.\n\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

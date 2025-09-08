@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"SAYS\" in green text. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words on them, from top to bottom, left to right: \"READY,\" \"UH UH,\" \"NOTHING,\" \"HOLD,\" \"PRESS,\" \"WAIT.\" There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. There is also an unlit indicator with a circular shape on the top right of the module.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button and tell me what it says."}
+{"from": "SOLVER", "value": "action_name: press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"WAIT.\""}
+{"from": "SOLVER", "value": "action_name: press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct, now what does the display show?"}
+{"from": "SOLVER", "value": "The display still shows the word \"SAYS.\""}
+{"from": "EXPERT", "value": "Read the label of the bottom right button again and tell me what it says."}
+{"from": "SOLVER", "value": "The label of the bottom right button says \"WAIT.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"UHHH.\""}
+{"from": "SOLVER", "value": "action_name: press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

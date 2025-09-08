@@ -1,0 +1,41 @@
+{"from": "SOLVER", "value": "I see an ATM screen titled \u201cWelcome to COMMA Bank\u201d prompting \u201cPlease Select Transaction Type:\u201d with a yellow arrow currently pointing at \u201cDeposit\u201d and \u201cWithdrawal\u201d listed below. Should I choose Deposit or move the arrow to Withdrawal?"}
+{"from": "EXPERT", "value": "Do you know whether your balance is at least \\$500?  \n- If yes: move the arrow to \u201cWithdrawal,\u201d press ENTER, type \u201c300,\u201d then press ENTER to confirm.  \n- If no: leave the arrow on \u201cDeposit,\u201d press ENTER, type \u201c100,\u201d then press ENTER."}
+{"from": "SOLVER", "value": "I\u2019m not sure what my current balance is\u2014how can I check if it\u2019s at least \\$500?"}
+{"from": "EXPERT", "value": "Select \u201cBalance Inquiry.\u201d Use the up or down arrow until \u201cBalance Inquiry\u201d (or \u201cAccount Info\u201d) is highlighted, then press ENTER. The ATM will display your available balance. Once you\u2019ve noted whether it\u2019s at least \\$500, press CANCEL or BACK to return to the transaction menu and proceed as instructed."}
+{"from": "SOLVER", "value": "I only see two options\u2014Deposit (highlighted) and Withdrawal\u2014with no visible \u201cBalance Inquiry.\u201d There are up/down arrows on the keypad. Should I press the down arrow to scroll for a hidden \u201cBalance Inquiry\u201d option?"}
+{"from": "EXPERT", "value": "Yes\u2014press the down arrow to scroll through the list. When \u201cBalance Inquiry\u201d shows, press\u00a0ENTER. The ATM will display your balance. Then press\u00a0CANCEL or BACK to return and choose Deposit or Withdrawal per the earlier instructions."}
+{"from": "SOLVER", "value": "press_down_arrow"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Now that \u201cWithdrawal\u201d is highlighted, press the down arrow again until \u201cBalance Inquiry\u201d appears, then press ENTER to display your balance. After you note whether it\u2019s \u2265\u00a0$500, press CANCEL or BACK to return. Then choose Withdrawal and withdraw $300 if you have \u2265\u00a0$500; otherwise choose Deposit and deposit $100."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The screen now shows your available balance. Note whether it\u2019s \u2265\u00a0$500. Then press the \u201cBack\u201d or \u201cCancel\u201d button to return to the transaction menu.  \n\u2022 If \u2265\u00a0$500: highlight\u00a0\u201cWithdrawal,\u201d press\u00a0ENTER, type\u00a0300, press\u00a0ENTER.  \n\u2022 If <\u00a0$500: highlight\u00a0\u201cDeposit,\u201d press\u00a0ENTER, type\u00a0100, press\u00a0ENTER."}
+{"from": "SOLVER", "value": "I see my available balance is $450, which is less than $500. Should I now press the Back (or Cancel) button to return to the transaction menu, highlight \u201cDeposit,\u201d press ENTER, type \u201c100,\u201d and press ENTER?"}
+{"from": "EXPERT", "value": "Yes. Press BACK (or CANCEL) to return to the main menu, use the arrows to highlight \u201cDeposit,\u201d press ENTER, type\u00a0100, then press ENTER to confirm your deposit."}
+{"from": "SOLVER", "value": "press_4\npress_9\npress_9\npress_4\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "It looks like you entered \u201c4994.\u201d What does the screen show now?  \nIf it\u2019s asking to confirm a $4,994 deposit, press CANCEL to abort.  \nThen:  \n\u2022 Use the arrows to highlight \u201cDeposit\u201d  \n\u2022 Press ENTER  \n\u2022 Type 100  \n\u2022 Press ENTER to confirm your $100 deposit."}
+{"from": "SOLVER", "value": "I\u2019m on a \u201cConfirm Deposit $4,994\u201d screen with only the \u201cConfirm\u201d option highlighted. There\u2019s no visible \u201cCancel\u201d or \u201cBack\u201d button\u2014only a DEL key, up/down arrows, and ENTER on the keypad. Should I press DEL to abort this deposit or use another key?"}
+{"from": "EXPERT", "value": "Press DEL once. That should kick you back to the amount\u2010entry screen.  \n\u2022 If you still see \u201c4994,\u201d press DEL repeatedly until it\u2019s cleared.  \n\u2022 Type 100.  \n\u2022 Press ENTER to proceed.  \n\u2022 On the \u201cConfirm Deposit $100\u201d screen, press ENTER again."}
+{"from": "SOLVER", "value": "press_delete\npress_delete\npress_delete\npress_delete\npress_1\npress_0\npress_0\npress_enter\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Your $100 deposit has been accepted. The ATM should display a confirmation message. Press\u00a0CANCEL (or EXIT) and remove your card to complete the session. Transaction finished."}
+{"from": "SOLVER", "value": "press_delete"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "No further deletes are needed\u2014the deposit is complete. Press\u00a0CANCEL (or EXIT) to return to the Welcome screen, then remove your card. Session finished."}
+{"from": "SOLVER", "value": "I don\u2019t see a Cancel or Exit button on the keypad\u2014only digits 0\u20139, DEL, \u2191, \u2193, and ENTER. Which key should I press to return to the Welcome screen and end the session?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

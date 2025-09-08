@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each button has a different symbol on it. The top left button has a symbol that looks like a curly \"H\" or a stylized \"3\". The top right button has a symbol resembling a mirrored \"K\" with an extra line through the vertical stroke. The bottom left button has a symbol that looks like a semicolon or a \"J\" with a solid dot above it. The bottom right button has a symbol that looks like a trident or a \"U\" with a line through it.\n\nThere is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" displayed at the bottom of the panel. Above the panel, there is a small circle which might indicate a light or a sensor of some sort.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "EXPERT: Based on your description, press the buttons in this order: the \"curly H\" symbol, the \"trident\" symbol, the \"semicolon\" symbol, and then the \"mirrored K\" symbol."}
+{"from": "SOLVER", "value": "action_press_top_left_button\n\\naction_press_bottom_right_button\n\\naction_press_bottom_left_button\n\\naction_press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

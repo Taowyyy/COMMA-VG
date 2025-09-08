@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a gray rectangle with a black rectangle at the top containing the word \"SEE\" in green. Below the black rectangle are six white buttons arranged in two columns of three. The left column buttons are labeled \"U\", \"NO\", and \"NEXT\" from top to bottom. The right column buttons are labeled \"WAIT\", \"SURE\", and \"BLANK\" from top to bottom. In the top right corner of the gray rectangle is a small circle. At the bottom of the gray rectangle, there are two lines of text: \"Time Left: 100:00\" and \"Serial Number: 123456\". I'm not sure what to do, so I'll ask the expert.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"SEE\" in step 1. Then, using that label, push the button indicated in step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the label indicated by \"SEE\" is \"U\". So I should press the button labeled \"U\".\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "No, using the label \"U\", refer to step 2 and push the button indicated there.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The label \"U\" is on the top left button. So I should press the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "No, using the label \"U\", refer to step 2 and push the button indicated there. The first button in the list for \"U\" is \"UH HUH\".\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The label \"U\" is on the top left button. The first button in the list for \"U\" is \"UH HUH\". I don't see a button labeled \"UH HUH\". I need more information.\n"}
+{"from": "EXPERT", "value": "The label \"U\" from step 1 indicates which list to use in step 2. The first button in the list for \"U\" is \"UH HUH\". You need to find the button labeled \"UH HUH\" on the module.\n"}
+{"from": "SOLVER", "value": "I don't see a button labeled \"UH HUH\" on the module. I need more information.\n"}
+{"from": "EXPERT", "value": "You are not looking for a button labeled \"UH HUH\" on the module. You are looking for the button indicated by the word \"UH HUH\" in the list for \"U\" in step 2. The list is: \"UH HUH, SURE, NEXT, WHAT?, YOU'RE, UR, UH UH, DONE, U, YOU, LIKE, HOLD, YOU ARE, YOUR\". The first button in that list is \"UH HUH\".\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The label \"U\" from step 1 indicates which list to use in step 2. The first button in the list for \"U\" is \"UH HUH\". I don't see a button labeled \"UH HUH\" on the module. I need to ask the expert again.\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

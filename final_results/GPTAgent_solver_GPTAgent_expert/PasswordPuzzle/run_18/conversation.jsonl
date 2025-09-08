@@ -1,0 +1,38 @@
+{"from": "SOLVER", "value": "up_button_1\nup_button_1\ndown_button_2\ndown_button_2\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "That sequence doesn\u2019t match any word on the list. Please tell me the five letters currently showing on each dial (positions\u00a01\u20135), and I\u2019ll guide you to the correct password."}
+{"from": "SOLVER", "value": "The five letters currently showing are S\u00a0N\u00a0I\u00a0O\u00a0U."}
+{"from": "EXPERT", "value": "Your dials cover R\u00a0/\u00a0S\u00a0/\u00a0T, M\u00a0/\u00a0N\u00a0/\u00a0O, H\u00a0/\u00a0I\u00a0/\u00a0J, N\u00a0/\u00a0O\u00a0/\u00a0P and T\u00a0/\u00a0U\u00a0/\u00a0V \u2013 no listed word can be made. Please cycle each dial fully and tell me its three\u2010letter set (e.g. Dial\u00a01: R/S/T, Dial\u00a02:\u00a0M/N/O, etc.), and I\u2019ll point you to the right password."}
+{"from": "SOLVER", "value": "Dial 1: R/S/T  \nDial 2: M/N/O  \nDial 3: H/I/J  \nDial 4: N/O/P  \nDial 5: T/U/V"}
+{"from": "EXPERT", "value": "No valid word uses R/S/T, M/N/O, H/I/J, N/O/P, T/U/V. Let\u2019s re\u2011verify each dial\u2019s triplet. One at a time, fully cycle a dial until it returns to its start, note its three letters (e.g. Dial\u00a01: R/S/T), then move to the next. Report all five sets again and I\u2019ll identify the password."}
+{"from": "SOLVER", "value": "up_button_1\nup_button_1\nup_button_1\nup_button_2\nup_button_2\nup_button_2\nup_button_3\nup_button_3\nup_button_3\nup_button_4\nup_button_4\nup_button_4\nup_button_5\nup_button_5\nup_button_5"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please list each dial\u2019s three letters now that you\u2019ve cycled them fully. For example:  \nDial\u00a01: X/Y/Z  \nDial\u00a02: A/B/C  \nDial\u00a03: D/E/F  \nDial\u00a04: G/H/I  \nDial\u00a05: J/K/L  \n\nOnce I have those five triplets, I\u2019ll pinpoint the correct word."}
+{"from": "SOLVER", "value": "Dial 1: P/Q/R  \nDial 2: O/P/Q  \nDial 3: H/I/J  \nDial 4: N/O/P  \nDial 5: T/U/V"}
+{"from": "EXPERT", "value": "The only match is POINT. Set each dial to spell P\u2011O\u2011I\u2011N\u2011T:\n\n\u2022 Dial\u00a01 (P/Q/R): P  \n\u2022 Dial\u00a02 (O/P/Q): O  \n\u2022 Dial\u00a03 (H/I/J): I  \n\u2022 Dial\u00a04 (N/O/P): N  \n\u2022 Dial\u00a05 (T/U/V): T  \n\nThen press Submit."}
+{"from": "SOLVER", "value": "down_button_1\ndown_button_2\ndown_button_4\ndown_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

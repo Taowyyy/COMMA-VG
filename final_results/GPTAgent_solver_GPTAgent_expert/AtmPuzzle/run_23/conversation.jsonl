@@ -1,0 +1,35 @@
+{"from": "SOLVER", "value": "I see a screen prompting \u201cPlease Select Transaction Type:\u201d with two options, Deposit (currently highlighted) and Withdrawal. Which transaction type should we choose?"}
+{"from": "EXPERT", "value": "Do you know if your current balance is at least\u00a0$500?  \n- If yes: press the down arrow to highlight \u201cWithdrawal\u201d and press ENTER.  \n- If no: leave \u201cDeposit\u201d highlighted and press ENTER."}
+{"from": "SOLVER", "value": "I\u2019m not sure of my current balance. Is it at least $500?"}
+{"from": "EXPERT", "value": "EXPERT: Do you see a \u201cCheck Balance\u201d option on\u2011screen?  \n- If yes: use the arrow keys to highlight \u201cCheck Balance,\u201d press ENTER, then tell me if it shows \u2265\u00a0$500.  \n- If no: please recall or verify your last known balance from your records and let me know if it\u2019s at least $500."}
+{"from": "SOLVER", "value": "I see only two options on the ATM screen: \u201cDeposit\u201d (currently highlighted) and \u201cWithdrawal.\u201d There is no \u201cCheck Balance\u201d option. I don\u2019t recall if my balance is at least $500\u2014should I select Deposit or Withdrawal?"}
+{"from": "EXPERT", "value": "Please confirm your balance first\u2014use your bank\u2019s mobile app, online portal, recent statement, or call customer service. Once you know:  \n- If it\u2019s \u2265\u00a0$500: press the down arrow to highlight \u201cWithdrawal\u201d and press ENTER.  \n- If it\u2019s <\u00a0$500: leave \u201cDeposit\u201d highlighted and press ENTER."}
+{"from": "SOLVER", "value": "I don\u2019t see any \u201cCheck Balance\u201d option\u2014just \u201cDeposit\u201d (highlighted) and \u201cWithdrawal.\u201d I\u2019m not sure if my balance is \u2265\u00a0$500. Should I choose Deposit or Withdrawal?"}
+{"from": "EXPERT", "value": "Since the ATM can\u2019t show your balance, please verify it first via your bank\u2019s mobile app, online portal, paper statement or by calling customer service. Once you know:\n\n\u2022 If your balance is \u2265\u00a0$500: press \u2193 to highlight \u201cWithdrawal,\u201d then ENTER.  \n\u2022 If it\u2019s <\u00a0$500: leave \u201cDeposit\u201d highlighted and press ENTER."}
+{"from": "SOLVER", "value": "I will verify my balance using my bank\u2019s mobile app and then let you know if it\u2019s at least $500."}
+{"from": "EXPERT", "value": "Great. Once you\u2019ve checked your balance, let me know whether it\u2019s at least $500.  \n- If yes: press \u2193 to highlight \u201cWithdrawal,\u201d press ENTER, enter \u201c300,\u201d then press ENTER.  \n- If no: leave \u201cDeposit\u201d highlighted, press ENTER, enter \u201c100,\u201d then press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please enter your PIN on the keypad, then press ENTER. The ATM will then process a $300 withdrawal and dispense your cash. Take the money and let me know when the transaction completes successfully\u2014or tell me any error message you see."}
+{"from": "SOLVER", "value": "press_5\npress_9\npress_2\npress_8\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The ATM will now process your PIN. Wait for \u201cTransaction Approved\u201d (or any error message).  \n\u2022 If approved: collect your $300 and receipt, then tell me it\u2019s done.  \n\u2022 If you see an error message: tell me exactly what it says."}
+{"from": "SOLVER", "value": "The screen now reads \u201cInvalid PIN. Please re\u2011enter your PIN.\u201d"}
+{"from": "EXPERT", "value": "Please re\u2011enter your correct 4\u2011digit PIN carefully, then press ENTER.  \n\u2022 If it\u2019s accepted, the ATM will proceed and dispense your cash\u2014tell me when it\u2019s done.  \n\u2022 If you still see \u201cInvalid PIN,\u201d double\u2011check you\u2019re using the right code. After three failed tries your card may lock, in which case you\u2019ll need to contact your bank."}
+{"from": "SOLVER", "value": "press_5\npress_9\npress_2\npress_8\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

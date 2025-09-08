@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each featuring a different symbol. The symbols resemble letters or glyphs but are not standard English alphabet characters. The top left button has a symbol that looks like a backward 'P' with a 'T' inside it. The top right button has a symbol similar to a 'C' with a dot in the center. The bottom left button has a smiley face with a tongue sticking out. The bottom right button has a symbol that looks like a 'B' with a 'T' inside it, and the 'B' is crossed.\n\nThere is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" displayed at the bottom of the panel. At the top right corner, outside of the panel, there is a small circle, possibly indicating a light or indicator of some sort.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the buttons in this order: backward 'P' with a 'T' inside it, 'B' with a 'T' inside it and crossed, 'C' with a dot, and then the smiley face with the tongue sticking out."}
+{"from": "SOLVER", "value": "action_press_top_left_button\n\\naction_press_bottom_right_button\n\\naction_press_top_right_button\n\\naction_press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The display shows the word \"YOUR\" in green text. The six buttons below it are labeled as follows:\n- Top left: MIDDLE\n- Top right: BLANK\n- Middle left: SURE\n- Middle right: WHAT?\n- Bottom left: WHAT\n- Bottom right: NEXT\n\nExpert, what should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the \"Middle Right\" button."}
+{"from": "SOLVER", "value": "The label of the \"Middle Right\" button is \"WHAT?\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: YOU, HOLD, YOU'RE, YOUR, U, DONE, UH UH, LIKE, YOU ARE, UH HUH, UR, NEXT, WHAT?, SURE."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The top left button is labeled \"MIDDLE,\" which is not in the list. Please check the labels again and push the first button that appears in the list I provided."}
+{"from": "SOLVER", "value": "The display shows the word \"YOUR\" in green text. The six buttons below it are labeled as follows:\n- Top left: MIDDLE\n- Top right: BLANK\n- Middle left: SURE\n- Middle right: WHAT?\n- Bottom left: WHAT\n- Bottom right: NEXT\n\nThe label of the \"Middle Right\" button is \"WHAT?\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: YOU, HOLD, YOU'RE, YOUR, U, DONE, UH UH, LIKE, YOU ARE, UH HUH, UR, NEXT, WHAT?, SURE."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

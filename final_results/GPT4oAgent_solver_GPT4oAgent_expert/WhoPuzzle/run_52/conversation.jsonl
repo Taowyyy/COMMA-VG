@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see a display with the word \"YOU\" in green at the top and six buttons below it labeled: READY (top left), LIKE (top right), WHAT? (middle left), NEXT (middle right), YOU (bottom left), and WAIT (bottom right). The serial number is 135790. \n\nEXPERT: What should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the button in the middle right position."}
+{"from": "SOLVER", "value": "NEXT"}
+{"from": "EXPERT", "value": "Push the first button that appears in this list: \"WHAT?\", \"UH HUH\", \"UH UH\", \"YOUR\", \"HOLD\", \"SURE\", \"NEXT\", \"LIKE\", \"DONE\", \"YOU ARE\", \"UR\", \"YOU'RE\", \"U\", \"YOU\"."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

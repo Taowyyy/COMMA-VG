@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The display shows the word \"YOU'RE\" in green text. There are six buttons with the following labels:\n- Top left: RIGHT\n- Top right: READY\n- Middle left: PRESS\n- Middle right: NOTHING\n- Bottom left: NEXT\n- Bottom right: NO\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the Middle Right button (\"NOTHING\") and use it to determine which button to press. \n\nFrom the list for \"NOTHING,\" press the first button that appears in this order: UHHH, RIGHT, OKAY, MIDDLE, YES, BLANK, NO, PRESS, LEFT, WHAT, WAIT, FIRST, NOTHING, READY.\n\nThe first button in this list that matches your labels is \"RIGHT\" (Top Left). Press the \"RIGHT\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

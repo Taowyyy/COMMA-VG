@@ -1,0 +1,48 @@
+{"from": "SOLVER", "value": "I have a puzzle with five slots, each containing a letter. The current letters are E, O, U, O, E. There are up and down buttons above and below each slot to change the letters. The goal is to form a valid word. The serial number is 135790. Can you help me figure out the correct word?"}
+{"from": "EXPERT", "value": "Sure, let's find the correct word. The letters you have are E, O, U, O, E. \n\nCycle through the letters in each slot to match one of the possible words. \n\nTry these combinations:\n1. E, V, E, R, Y (every)\n2. H, O, U, S, E (house)\n3. W, O, U, L, D (would)\n\nAdjust each slot to match one of these words and press submit."}
+{"from": "SOLVER", "value": "up_button_1\nup_button_1\nup_button_2\nup_button_3\nup_button_3\nup_button_3\nup_button_4\nup_button_4\nup_button_4\nup_button_5\nup_button_5\nup_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Did the word \"HOUSE\" appear after your adjustments? If not, let's try another combination. \n\nSet the slots to:\n1. W\n2. O\n3. U\n4. L\n5. D\n\nPress submit once you have \"WOULD\" displayed."}
+{"from": "SOLVER", "value": "up_button_1\nup_button_1\nup_button_1\nup_button_1\nup_button_3\nup_button_4\nup_button_4\nup_button_4\nup_button_4\nup_button_5\nup_button_5\nup_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Did the word \"WOULD\" work? If not, let's try \"EVERY.\"\n\nSet the slots to:\n1. E\n2. V\n3. E\n4. R\n5. Y\n\nPress submit once you have \"EVERY\" displayed."}
+{"from": "SOLVER", "value": "up_button_2\nup_button_2\nup_button_2\nup_button_3\nup_button_3\nup_button_3\nup_button_4\nup_button_4\nup_button_4\nup_button_5\nup_button_5\nup_button_5\nsubmit"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

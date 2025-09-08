@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The display shows the word \"THERE\" in green text. The six buttons below it are labeled as follows:\n- Top left: BLANK\n- Top right: YOUR\n- Middle left: UHHH\n- Middle right: WAIT\n- Bottom left: HOLD\n- Bottom right: DONE\n\nEXPERT: What should I do?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"DONE\") and tell me what it says."}
+{"from": "SOLVER", "value": "DONE"}
+{"from": "EXPERT", "value": "Press the first button that appears in this list: SURE, UH HUH, NEXT, WHAT?, YOUR, UR, YOU'RE, HOLD, LIKE, YOU, U, YOU ARE, UH UH, DONE."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

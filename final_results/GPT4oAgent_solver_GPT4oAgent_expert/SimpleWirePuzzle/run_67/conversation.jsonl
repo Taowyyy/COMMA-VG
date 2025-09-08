@@ -1,0 +1,5 @@
+{"from": "SOLVER", "value": "I see a panel with five wires. From top to bottom, the wires are colored blue, yellow, blue, black, and white. The serial number of the bomb is 135790. Which wires should I cut?"}
+{"from": "EXPERT", "value": "Since the last wire is not black, we can skip the first condition. There is no red wire, so we skip the second condition. There is a black wire, so we skip the third condition. Therefore, you should cut the first wire."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

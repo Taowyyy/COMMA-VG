@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The image shows a maze with a red circle in the center. There are four other colored circles: green in the top left, blue in the top right, red in the bottom left, and yellow in the bottom right. There is also a gray circle near the red circle. The maze is black and white, and the background is gray. There is a timer at the bottom that says \"Time Left: 100:00\" and a serial number \"Serial Number: 123456\". There is a gray circle in the top right corner outside of the maze. I need to know what the goal is.\ncheck_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The torus is red, so the goal is the green sphere. Navigate the gray mouse to the green sphere in the top left and press the button.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. I need to move the gray circle to the green circle.\nmove_up\nmove_left\nmove_left\nmove_up\nmove_up\nmove_left\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, you are now at the green sphere. Press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You are at the green sphere. Press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

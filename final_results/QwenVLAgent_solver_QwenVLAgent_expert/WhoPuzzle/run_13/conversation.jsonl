@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a screen displaying the word \"SAYS\" in green letters. Below the screen, there are six buttons arranged in two rows of three. The buttons are labeled \"NEXT,\" \"LIKE,\" \"FIRST,\" \"YOU'RE,\" \"WAIT,\" and \"RIGHT.\" At the bottom of the interface, there is a timer showing \"Time Left: 50:00\" and a serial number \"123456.\""}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label of the button labeled \"SAYS.\" This corresponds to the \"YES\" button. Next, the SOLVER should push the first button that appears in the \"YES\" list, which is \"OKAY.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"OKAY\" as it is the first button in the \"YES\" list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"OKAY\" as it is the first button in the \"YES\" list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

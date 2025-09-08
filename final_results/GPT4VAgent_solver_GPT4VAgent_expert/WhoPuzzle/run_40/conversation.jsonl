@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"READ\" in green. Below the display, there are six buttons arranged in two columns and three rows. The buttons have the following words from top to bottom, left to right: HOLD, UR, YOU ARE, UHHH, NOTHING, BLANK. There is a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" at the bottom of the module. \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button labeled \"MIDDLE RIGHT\" and tell me what the label is."}
+{"from": "SOLVER", "value": "action_name: press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU ARE\" and report back the new display."}
+{"from": "SOLVER", "value": "action_name: press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Incorrect action. Press the button labeled \"NOTHING\" and tell me the new display."}
+{"from": "SOLVER", "value": "action_name: press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

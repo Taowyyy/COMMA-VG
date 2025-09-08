@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"REED\" in green. Below that are six white buttons arranged in two columns and three rows. The buttons from top to bottom and left to right read \"UHHH\", \"YOU'RE\", \"SURE\", \"LEFT\", \"WHAT\", and \"PRESS\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a circle in the top right corner. I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"REED\" in step 1. Then, using that label, follow step 2 to determine which button to press.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The word \"REED\" is displayed at the top. I need to use that to determine which button to press. I will ask the expert for step 2.\n"}
+{"from": "EXPERT", "value": "The label from step 1 is \"Bottom Left\". Read the label of the button in the bottom left position. Then, using that label, follow step 2 to determine which button to press.\n"}
+{"from": "SOLVER", "value": "Okay, the label from step 1 is \"Bottom Left\". The button in the bottom left position is labeled \"WHAT\". I need to use \"WHAT\" to determine which button to press. I will ask the expert for step 2.\n"}
+{"from": "EXPERT", "value": "Using \"WHAT\" in step 2, press the button labeled \"UHHH\".\n"}
+{"from": "SOLVER", "value": "press_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,5 @@
+{"from": "SOLVER", "value": "I see a panel with three wires. The first wire is red, the second wire is white, and the third wire is red. The serial number is 135790. Which wires should I cut?"}
+{"from": "EXPERT", "value": "Since there are three wires and the last wire is red, follow the rule for three wires:\n\n- If there are no red wires, cut the second wire.\n- Otherwise, if the last wire is white, cut the last wire.\n- Otherwise, if there is more than one blue wire, cut the last blue wire.\n- Otherwise, cut the last wire.\n\nIn this case, the last wire is red, so you should cut the last wire."}
+{"from": "SOLVER", "value": "cut_wire_3"}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

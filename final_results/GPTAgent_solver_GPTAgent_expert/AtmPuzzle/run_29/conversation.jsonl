@@ -1,0 +1,24 @@
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What does the screen display now? Simply tell me if your balance is $500 or more (yes/no)."}
+{"from": "SOLVER", "value": "I\u2019ve returned to the previous screen. Can you tell me what text and menu options are displayed now?"}
+{"from": "EXPERT", "value": "I can\u2019t see your screen. Please read me exactly what\u2019s displayed: the header or prompt line and each menu option in the list (including which one the yellow arrow is pointing to)."}
+{"from": "SOLVER", "value": "The header reads: \u201cMaking a Withdrawal\u2026\u201d  \nBelow it are two options:  \n\u2192 Enter your PIN:  \n   Go Back"}
+{"from": "EXPERT", "value": "Press ENTER on \u201cEnter your PIN\u201d to open the PIN entry. Then, without revealing any digits, just tell me: is your balance at least $500? (yes/no)"}
+{"from": "SOLVER", "value": "press_enter\n\nyes"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press ENTER to open the PIN\u2010entry field, type your PIN (don\u2019t read it out), then press ENTER. Once the \u201cEnter amount\u201d prompt appears, use the number keys (or arrows) to set 300, then press ENTER to confirm the $300 withdrawal."}
+{"from": "SOLVER", "value": "press_enter\npress_9\npress_2\npress_4\npress_2\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

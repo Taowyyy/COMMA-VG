@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a symbol. The symbols are: a Cyrillic letter, a star, another Cyrillic letter, and a Greek letter. There is also a timer showing 50:00 and a serial number 123456. The expert cannot see the image, so I will describe it in detail.\n\nThe top left button has a Cyrillic letter with a dot above it.\nThe top right button has a star.\nThe bottom left button has another Cyrillic letter.\nThe bottom right button has a Greek letter.\n\nThe expert should now be able to solve the puzzle."}
+{"from": "EXPERT", "value": "The correct column is the one with the Cyrillic letter, star, another Cyrillic letter, and a Greek letter. Press the buttons in the order of their symbols from top to bottom: top left, top right, bottom left, bottom right."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a user interface with a display area at the top labeled \"LED,\" a circular button on the top right, and six buttons arranged in two rows of three. The buttons are labeled \"BLANK,\" \"NEXT,\" \"U,\" \"UH UH,\" \"UR,\" and \"UHHH.\" At the bottom, there is a timer displaying \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\""}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label \"LED\" and proceed to step 2."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using the label \"LED\" from step 1, push the first button that appears in its corresponding list: \"READY.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using the label \"READY\" from step 1, push the first button that appears in its corresponding list: \"OKAY.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

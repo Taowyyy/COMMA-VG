@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a panel with three wires to cut:\n- Wire 1 (top): blue, runs diagonally down from left to right  \n- Wire 2 (middle): yellow, also slopes slightly down from left to right  \n- Wire 3 (bottom): black, runs straight across horizontally  \n\nThe bomb\u2019s serial number is 123456. Which wire should I cut?"}
+{"from": "EXPERT", "value": "Since there are no red wires, cut the second (middle) wire."}
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

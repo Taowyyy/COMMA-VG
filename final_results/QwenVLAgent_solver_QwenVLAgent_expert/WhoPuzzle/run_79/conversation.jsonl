@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a display screen with a black background and green text that reads \"DISPLAY.\" Below the display, there are six buttons labeled \"HOLD,\" \"OKAY,\" \"NOTHING,\" \"NEXT,\" \"UH UH,\" and \"YOU ARE.\" At the bottom of the screen, there is a timer showing \"Time Left: 50:00\" and a serial number \"Serial Number: 123456.\""}
+{"from": "EXPERT", "value": "Based on the display, please read the label of the \"DISPLAY\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"DISPLAY,\" please push the button labeled \"OKAY.\""}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"OKAY,\" please push the button labeled \"OKAY.\""}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

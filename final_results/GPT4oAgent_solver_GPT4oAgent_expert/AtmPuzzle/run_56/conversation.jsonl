@@ -1,0 +1,25 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following options on the screen:\n- Deposit\n- Withdrawal\n\nThere is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The screen also displays \"Time Left: 50:00\" and \"Serial Number: 135790\".\n\nI need to select a transaction type. The current selection is \"Deposit\".\n\npress_down_arrow"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the down arrow once to select \"Withdrawal,\" then press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance. If it's $500 or more, proceed to withdraw $300. If it's less than $500, deposit $100. Use the up and down arrows to navigate and ENTER to select."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following options on the screen:\n- Making a Withdrawal...\n- Enter your PIN:\n- Go Back\n\nThere is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The screen also displays \"Time Left: 50:00\" and \"Serial Number: 135790\".\n\nI need to enter the PIN number for the bank account. What should I do next?"}
+{"from": "EXPERT", "value": "Enter your PIN using the keypad. After entering the PIN, press ENTER."}
+{"from": "SOLVER", "value": "press_3\npress_7\npress_5\npress_8\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Wait for the balance to be displayed. If the balance is $500 or more, use the keypad to enter 300 and press ENTER to withdraw. If the balance is less than $500, press the down arrow to go back, select \"Deposit,\" and use the keypad to enter 100, then press ENTER to deposit."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following options on the screen:\n- Making a Withdrawal...\n- Your Current Balance is $988\n- Enter Amount:\n- Go Back\n\nThere is a keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button. The screen also displays \"Time Left: 50:00\" and \"Serial Number: 135790\".\n\nI need to enter the amount to withdraw. What should I do next?"}
+{"from": "EXPERT", "value": "Enter 300 using the keypad and press ENTER to withdraw $300."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

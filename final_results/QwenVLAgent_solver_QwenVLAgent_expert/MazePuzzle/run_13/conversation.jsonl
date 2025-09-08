@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with black and white tiles. There are four colored balls: green, blue, red, and yellow. The green ball is on the left side, the blue ball is on the right side, the red ball is at the bottom, and the yellow ball is in the center. The goal is to move the balls to specific positions. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The puzzle involves moving colored balls to specific positions. The green ball is on the left, blue on the right, red at the bottom, and yellow in the center. The goal is to move the balls to their respective positions. The time left is 50:00, and the serial number is 123456."}
+{"from": "SOLVER", "value": "move_left"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the green ball to the left side of the maze."}
+{"from": "SOLVER", "value": "move_left"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the blue ball to the right side of the maze."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the red ball to the bottom of the maze."}
+{"from": "SOLVER", "value": "move_down"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the yellow ball to the center of the maze."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.11654779140122756"}

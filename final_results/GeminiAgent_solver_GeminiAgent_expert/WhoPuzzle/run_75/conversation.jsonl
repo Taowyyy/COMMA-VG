@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"SAYS\" in green. Below that are six white buttons arranged in two columns of three. The buttons are labeled \"LIKE\", \"PRESS\", \"WAIT\", \"OKAY\", \"YES\", and \"FIRST\" from top to bottom, left to right. At the bottom of the screen, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner. I need to press the button that matches the word in the black rectangle, which is \"SAYS\". However, none of the buttons say \"SAYS\". I need to ask the expert for help.\n"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button. Then, using that label, push the first button in its corresponding list.\n"}
+{"from": "SOLVER", "value": "The bottom right button says \"FIRST\". The first button in the list is the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay.\n"}
+{"from": "SOLVER", "value": "Okay, I made a mistake. The bottom right button says \"FIRST\". I need to ask the expert what to do next.\n"}
+{"from": "EXPERT", "value": "Using \"FIRST\", push the left button.\n"}
+{"from": "SOLVER", "value": "Okay, using \"FIRST\", push the left button. The left button is the top left button.\npress_top_left_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay.\n"}
+{"from": "SOLVER", "value": "Okay, I made another mistake. The bottom right button says \"FIRST\". I need to ask the expert what to do next.\n"}
+{"from": "EXPERT", "value": "Using \"FIRST\", push the left button.\n"}
+{"from": "SOLVER", "value": "Okay, I made another mistake. The bottom right button says \"FIRST\". I need to ask the expert what to do next.\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The module appears to be the \u201cWho\u2019s on First\u201d puzzle. The display shows the word \u201cSEE\u201d in green. The six buttons (arranged in two columns) read, from top to bottom:\n\n\u2022 Left column: LEFT, RIGHT, HOLD  \n\u2022 Right column: YOU ARE, UR, BLANK  \n\nThe serial number ends in 6 (even).  \nWhat is the correct button to press first?"}
+{"from": "EXPERT", "value": "Read the bottom\u2011right button label.  \n(Solver: It\u2019s BLANK.)  \nNow, from the BLANK list, press the first entry: WAIT."}
+{"from": "SOLVER", "value": "I don\u2019t see a button labeled \u201cWAIT.\u201d The six buttons read:\n\u2022 LEFT, RIGHT, HOLD  \n\u2022 YOU ARE, UR, BLANK  \nWhich one should I press?"}
+{"from": "EXPERT", "value": "No WAIT is present; in the BLANK list (WAIT,\u00a0RIGHT,\u00a0OKAY,\u00a0MIDDLE,\u00a0BLANK,\u00a0\u2026), the first label you do have is RIGHT. Press RIGHT."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

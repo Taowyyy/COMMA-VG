@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a gray background with two vertical black bars on the left and right sides. Five wires of different colors are stretched between the bars. From top to bottom, the wires are blue, black, blue, blue, and red. Each wire has a \"CUT\" label next to it. There is a circle in the top right corner. At the bottom, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to cut the wires in a specific order. I need to ask the expert for the correct order to cut the wires.\n"}
+{"from": "EXPERT", "value": "The last digit of the serial number is even. There are three blue wires, one black wire, and one red wire. Cut the first wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_1\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

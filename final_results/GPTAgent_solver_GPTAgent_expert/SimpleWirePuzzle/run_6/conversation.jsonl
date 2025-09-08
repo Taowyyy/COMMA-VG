@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see four wires running from left to right in the bomb module. From top to bottom their colors are:\n\n1. Blue  \n2. Blue  \n3. Black  \n4. White  \n\nThe serial number ends in an even digit. Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the second wire."}
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

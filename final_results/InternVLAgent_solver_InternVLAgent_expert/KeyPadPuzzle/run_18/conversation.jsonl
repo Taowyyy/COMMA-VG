@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows a 2x2 grid with four symbols. The top left symbol is a circle with a line through it, the top right symbol is a circle with a line through it and a small circle above it, the bottom left symbol is a circle with a line through it and a small circle below it, and the bottom right symbol is a circle with a line through it and a small circle above and below it. The time left is 50:00 and the serial number is 123456.\n\nI need to press the top right button.\n\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the top right button."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have pressed the bottom left button."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have pressed the bottom right button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the top left button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.5"}

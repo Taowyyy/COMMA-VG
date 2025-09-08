@@ -1,0 +1,20 @@
+{"from": "SOLVER", "value": "I see an ATM interface prompting \u201cPlease Select Transaction Type\u201d with two options:\n- Deposit (currently highlighted by an arrow)\n- Withdrawal\n\nShould I press the down arrow to choose Withdrawal, or simply press Enter to confirm Deposit?"}
+{"from": "EXPERT", "value": "Do you know whether your balance is at least \\$500?  \n- If yes, press Down to highlight Withdrawal, then Enter to select it.  \n- If no, leave Deposit highlighted and press Enter."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You\u2019ve selected Deposit. At the \u201cEnter Amount\u201d prompt, type\u00a0100 and press\u00a0Enter to deposit \\$100."}
+{"from": "SOLVER", "value": "press_6\npress_2\npress_6\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What amount is shown on the \u201cEnter Amount\u201d screen?  \nIf it reads 6266, press the Clear (or Cancel) key to reset the entry, then type\u00a0100 and press\u00a0Enter."}
+{"from": "SOLVER", "value": "press_delete\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

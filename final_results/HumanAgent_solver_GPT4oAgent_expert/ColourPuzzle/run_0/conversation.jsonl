@@ -1,0 +1,24 @@
+{"from": "SOLVER", "value": "I see a 4x4 grid of colors. They are red, blue, green, yellow | magenta, yellow, green, red | green, magenta, green, magenta | blue, yellow, green, yellow"}
+{"from": "EXPERT", "value": "Press the magenta group first."}
+{"from": "SOLVER", "value": "click_row_1_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You should press the magenta squares in row 2, column 1 and row 3, columns 2 and 3. \n\nNext, count the number of white squares. Based on the table, if there are 3 white squares, press the yellow group."}
+{"from": "SOLVER", "value": "That seems to have been a mistake, nothing changed"}
+{"from": "EXPERT", "value": "Let's try again. Press all magenta squares: row 2, column 1; row 3, columns 2 and 3.\n\nCount the white squares. If there are 3 white squares, press the yellow group next. If not, let me know the number of white squares."}
+{"from": "SOLVER", "value": "click_row_2_col_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the magenta squares in row 2, column 1; row 3, columns 2 and 3.\n\nCount the white squares. If there are 3 white squares, press the yellow group next. If not, let me know the number of white squares."}
+{"from": "SOLVER", "value": "click_row_0_col_0"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the magenta squares in row 2, column 1; row 3, columns 2 and 3.\n\nCount the white squares. If there are 3 white squares, press the yellow group next. If not, let me know the number of white squares."}
+{"from": "SOLVER", "value": "There are 2 white squares"}
+{"from": "EXPERT", "value": "Press the green group next."}
+{"from": "SOLVER", "value": "click_row_0_col_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press all green squares: row 0, column 2; row 1, columns 2 and 3; row 2, columns 0 and 2; row 3, column 2.\n\nCount the white squares. If there are 7 white squares, press the row group. If not, let me know the number of white squares."}
+{"from": "SOLVER", "value": "There are 5 white squares"}
+{"from": "EXPERT", "value": "Press the magenta group next."}
+{"from": "SOLVER", "value": "click_row_2_col_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.3125"}

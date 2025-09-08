@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image shows a 4x4 grid of colored squares. The colors in the grid are red, blue, green, yellow, magenta, and cyan. The grid is surrounded by a gray border. The top right corner of the image has a small circle. The bottom of the image displays the time left as 50:00 and a serial number as 123456.\n\nclick_row_0_col_0"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the color group containing the fewest squares. If there is a tie, choose the first color in the list. Use the table to determine the next group to press in each stage. Remember, pressing an incorrect square will result in a strike and reset the module."}
+{"from": "SOLVER", "value": "click_row_0_col_0"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have pressed the red squares. Next, press the group with the fewest yellow squares."}
+{"from": "SOLVER", "value": "click_row_1_col_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the yellow squares. Next, press the group with the fewest green squares."}
+{"from": "SOLVER", "value": "click_row_2_col_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the green squares. Next, press the group with the fewest blue squares."}
+{"from": "SOLVER", "value": "click_row_3_col_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.125"}

@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a 2x2 grid with four symbols: a symbol resembling a musical note, a symbol resembling a letter \"Q\", a symbol resembling a letter \"E\", and a symbol resembling a star. The top right corner has a circle, and the bottom left corner has a square. The bottom of the image shows \"Time Left: 50:00\" and \"Serial Number: 123456\".\n\nTo proceed, I will press the top right button."}
+{"from": "EXPERT", "value": "You have pressed the top right button. Please press the bottom right button next."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the bottom right button. Please press the bottom left button next."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have pressed the bottom left button. Please press the top left button next."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the top left button. You have successfully pressed all four buttons in the order their symbols appear from top to bottom within the column that has all four symbols. Well done!"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_left_button\npress_top_right_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

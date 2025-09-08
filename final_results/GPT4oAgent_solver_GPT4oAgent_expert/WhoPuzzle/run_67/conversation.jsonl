@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a display with the word \"BLANK\" and six buttons labeled as follows:\n- Top left: YES\n- Top right: YOU ARE\n- Middle left: PRESS\n- Middle right: UH UH\n- Bottom left: UR\n- Bottom right: YOUR\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "EXPERT: Read the label of the middle right button (\"UH UH\"). \n\nNow, press the first button that appears in this list: UR, U, YOU ARE, YOU'RE, NEXT, UH UH, DONE, YOU, UH HUH, LIKE, YOUR, SURE, HOLD, WHAT?"}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The display shows the phrase \"HOLD ON\" in green text. The six buttons below the display are labeled as follows:\n- Top left: NEXT\n- Top right: YOU\n- Middle left: UH HUH\n- Middle right: WAIT\n- Bottom left: LEFT\n- Bottom right: FIRST\n\nExpert, could you please provide the instructions for the phrase \"HOLD ON\"?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"FIRST\") and tell me."}
+{"from": "SOLVER", "value": "The label of the bottom right button is \"FIRST\". What should I do next?"}
+{"from": "EXPERT", "value": "Push the button labeled \"LEFT\"."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

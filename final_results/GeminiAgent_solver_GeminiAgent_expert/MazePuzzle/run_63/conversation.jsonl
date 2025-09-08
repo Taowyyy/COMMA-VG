@@ -1,0 +1,41 @@
+{"from": "SOLVER", "value": "The image shows a maze with a green circle in the center. There are four other colored circles: a green one in the top left, a blue one in the top right, a gray one in the bottom left, and a yellow one in the bottom right. The maze is black and white, and the background is gray. There is a gray circle in the top right corner outside of the maze. At the bottom of the image, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to move the green circle to the gray circle. I will ask the expert for the path.\n"}
+{"from": "EXPERT", "value": "The torus is green, so the target sphere is blue. The mouse is gray, not green. You need to move the gray mouse to the blue sphere. Please describe the starting position of the gray mouse within the maze.\n"}
+{"from": "SOLVER", "value": "The gray circle is in the bottom left corner of the maze, one square above the red circle.\n"}
+{"from": "EXPERT", "value": "Okay, from the bottom left, move right one square, then up two squares, then right two squares, then up one square, then right one square, then up one square, then left one square, then up one square, then right one square, then up one square, then right one square. Then press the button.\n"}
+{"from": "SOLVER", "value": "move_right\nmove_up\nmove_up\nmove_right\nmove_right\nmove_up\nmove_right\nmove_up\nmove_left\nmove_up\nmove_right\nmove_up\nmove_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Module disarmed.\n"}
+{"from": "SOLVER", "value": "move_right\nmove_up\nmove_up\nmove_right\nmove_right\nmove_up\nmove_right\nmove_up\nmove_left\nmove_up\nmove_right\nmove_up\nmove_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

@@ -1,0 +1,53 @@
+{"from": "SOLVER", "value": "I see an ATM interface with options to select a transaction type (Deposit or Withdrawal) using up and down arrows, and an ENTER button to confirm the selection. There is also a numeric keypad and a delete button. The screen currently shows \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to Deposit.\n\nI need to select Withdrawal and then enter the PIN number 8443.\n\npress_down_arrow\npress_enter\npress_8\npress_4\npress_4\npress_3\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You need to check your balance first. Use the up or down arrow to find the \"Check Balance\" option and press ENTER. If your balance is $500 or more, proceed with the withdrawal. If less, proceed with the deposit.\n\n1. Press down arrow to select \"Check Balance.\"\n2. Press ENTER.\n3. If balance \u2265 $500, select \"Withdrawal\" and press ENTER.\n4. Enter $300 and press ENTER.\n5. If balance < $500, select \"Deposit\" and press ENTER.\n6. Enter $100 and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You need to check your balance first. Use the up or down arrow to find the \"Check Balance\" option and press ENTER. If your balance is $500 or more, proceed with the withdrawal. If less, proceed with the deposit.\n\n1. Press down arrow to select \"Check Balance.\"\n2. Press ENTER.\n3. If balance \u2265 $500, select \"Withdrawal\" and press ENTER.\n4. Enter $300 and press ENTER.\n5. If balance < $500, select \"Deposit\" and press ENTER.\n6. Enter $100 and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "1. If your balance is $500 or more, press the up or down arrow to select \"Withdrawal\" and press ENTER. Enter $300 and press ENTER.\n2. If your balance is less than $500, press the up or down arrow to select \"Deposit\" and press ENTER. Enter $100 and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Did you check your balance? If your balance is $500 or more, you should withdraw $300. If it's less than $500, you should deposit $100. \n\n1. If balance \u2265 $500, select \"Withdrawal\" and press ENTER. Enter $300 and press ENTER.\n2. If balance < $500, select \"Deposit\" and press ENTER. Enter $100 and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "1. If your balance is $500 or more, press the up or down arrow to select \"Withdrawal\" and press ENTER. Enter $300 and press ENTER.\n2. If your balance is less than $500, press the up or down arrow to select \"Deposit\" and press ENTER. Enter $100 and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "1. If your balance is $500 or more, press the up or down arrow to select \"Withdrawal\" and press ENTER. Enter $300 and press ENTER.\n2. If your balance is less than $500, press the up or down arrow to select \"Deposit\" and press ENTER. Enter $100 and press ENTER."}
+{"from": "SOLVER", "value": "I see an ATM interface with a prompt to enter my PIN for making a withdrawal. The screen shows \"Making a Withdrawal... Enter your PIN: Go Back.\" The available actions are pressing the numeric keys, up and down arrows, ENTER, and DELETE. The serial number is 135790.\n\nWhat should I do next?"}
+{"from": "EXPERT", "value": "Enter your PIN using the numeric keys. \n\n1. Press 8\n2. Press 4\n3. Press 4\n4. Press 3\n5. Press ENTER\n\nIf your balance is $500 or more, proceed to enter $300 and press ENTER. If not, go back and select \"Deposit,\" then enter $100 and press ENTER."}
+{"from": "SOLVER", "value": "press_8\npress_4\npress_4\npress_3\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "If your balance is $500 or more, enter $300 and press ENTER. If not, go back, select \"Deposit,\" and enter $100, then press ENTER."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

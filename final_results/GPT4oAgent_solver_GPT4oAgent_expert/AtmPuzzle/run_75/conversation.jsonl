@@ -1,0 +1,62 @@
+{"from": "SOLVER", "value": "I see an ATM interface with options to select a transaction type (Deposit or Withdrawal) using up and down arrows, and an enter button to confirm the selection. There is also a numeric keypad and a delete button. The screen shows \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to Deposit. The time left is 50:00 and the serial number is 135790.\n\nEXPERT: How should I proceed to select the transaction type and enter the PIN?"}
+{"from": "EXPERT", "value": "Use the down arrow to move the selection to \"Withdrawal\" and press ENTER. If your balance is at least $500, enter 300 and press ENTER to withdraw. If your balance is less than $500, use the up arrow to move the selection to \"Deposit\" and press ENTER. Enter 100 and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Enter 300 using the numeric keypad and press ENTER."}
+{"from": "SOLVER", "value": "press_2\npress_4\npress_1\npress_5\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You entered an incorrect amount. Please enter 300 using the numeric keypad and press ENTER."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please confirm if the transaction was successful. If not, check your balance to ensure it is at least $500. If the balance is insufficient, switch to \"Deposit\" using the up arrow, press ENTER, enter 100, and press ENTER."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please confirm if the withdrawal was successful. If not, check your balance. If it's less than $500, switch to \"Deposit\" using the up arrow, press ENTER, enter 100, and press ENTER."}
+{"from": "SOLVER", "value": "I see an ATM interface with the following details:\n- The screen says \"Making a Withdrawal...\"\n- Current Balance: $483\n- Enter Amount: 30030\n- Options: Go Back\n- Time Left: 50:00\n- Serial Number: 135790\n\nThe available actions are:\n- press_0\n- press_1\n- press_2\n- press_3\n- press_4\n- press_5\n- press_6\n- press_7\n- press_8\n- press_9\n- press_up_arrow\n- press_down_arrow\n- press_enter\n- press_delete\n\nHow should I proceed to enter a valid withdrawal amount?"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "EXPERT: Press the delete button to clear the incorrect amount. Then, enter 300 using the numeric keypad and press ENTER. If the balance is insufficient, use the up arrow to select \"Deposit,\" press ENTER, enter 100, and press ENTER."}
+{"from": "SOLVER", "value": "press_delete\npress_delete\npress_delete\npress_delete\npress_delete\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You entered 100 for withdrawal, which is incorrect. Press the delete button to clear the amount. Use the up arrow to select \"Deposit,\" press ENTER, enter 100 using the numeric keypad, and press ENTER. Confirm if the deposit was successful."}
+{"from": "SOLVER", "value": "press_delete\npress_delete\npress_delete\npress_delete\npress_delete\npress_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

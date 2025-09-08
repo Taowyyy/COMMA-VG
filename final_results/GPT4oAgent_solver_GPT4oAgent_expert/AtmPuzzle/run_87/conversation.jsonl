@@ -1,0 +1,28 @@
+{"from": "SOLVER", "value": "I see an ATM interface with options to select a transaction type (Deposit or Withdrawal) using up and down arrows, and an enter button to confirm the selection. There is also a numeric keypad and a delete button. The screen shows \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to Deposit.\n\nEXPERT: The screen shows an ATM interface with options to select a transaction type (Deposit or Withdrawal) using up and down arrows, and an enter button to confirm the selection. There is also a numeric keypad and a delete button. The screen shows \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to Deposit. What should I do next?"}
+{"from": "EXPERT", "value": "Use the down arrow to move the selection to \"Withdrawal\" and press ENTER. Check your balance. If it is at least $500, enter 300 and press ENTER to withdraw. If the balance is less than $500, use the up arrow to select \"Deposit\" and press ENTER. Enter 100 and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it is at least $500, enter 300 using the numeric keypad and press ENTER to withdraw. If the balance is less than $500, use the up arrow to select \"Deposit\" and press ENTER. Enter 100 using the numeric keypad and press ENTER to deposit."}
+{"from": "SOLVER", "value": "The screen now shows \"Making a Withdrawal... Enter your PIN: Go Back\" with a numeric keypad and an enter button. The time left is 50:00 and the serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Enter your PIN using the numeric keypad and press ENTER. After entering the PIN, check your balance. If it is at least $500, enter 300 and press ENTER to withdraw. If the balance is less than $500, use the up arrow to select \"Go Back\" and press ENTER. Then, select \"Deposit\" and press ENTER. Enter 100 and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_8\npress_4\npress_9\npress_1\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check your balance. If it is at least $500, enter 300 using the numeric keypad and press ENTER to withdraw. If the balance is less than $500, use the up arrow to select \"Go Back\" and press ENTER. Then, select \"Deposit\" and press ENTER. Enter 100 using the numeric keypad and press ENTER to deposit."}
+{"from": "SOLVER", "value": "The screen now shows \"Making a Withdrawal... Your Current Balance is $59 Enter Amount: Go Back\" with a numeric keypad and an enter button. The time left is 50:00 and the serial number is 135790. What should I do next?"}
+{"from": "EXPERT", "value": "Use the up arrow to select \"Go Back\" and press ENTER. Then, use the up arrow to select \"Deposit\" and press ENTER. Enter 100 using the numeric keypad and press ENTER to deposit."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_enter\npress_up_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

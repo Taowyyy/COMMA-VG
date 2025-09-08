@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see five horizontal wires between the left and right terminals, in order from top to bottom: black, red, blue, blue, and yellow. The serial number is 123456. Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the first wire (the top black wire)."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

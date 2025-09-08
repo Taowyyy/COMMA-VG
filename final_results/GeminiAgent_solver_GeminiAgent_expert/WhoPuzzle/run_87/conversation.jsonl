@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"THERE\" in green. Below that are six buttons arranged in two columns and three rows. The buttons, from top to bottom and left to right, are labeled \"BLANK\", \"YOUR\", \"UHHH\", \"WAIT\", \"HOLD\", and \"DONE\". At the bottom of the screen, there is text that reads \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a circle in the top right corner. I need to press the button that corresponds to the word displayed at the top. In this case, the word is \"THERE\", which is not on any of the buttons. I need to ask the expert what to do.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"THERE\" in step 1. Then, using that label, push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the word at the top is \"THERE\". I need to find the button that corresponds to \"THERE\". Since \"THERE\" is not on any of the buttons, I need to ask the expert what to do.\n"}
+{"from": "EXPERT", "value": "The button label to read is \"Bottom Right\". What is the label of the button in the bottom right position?\n"}
+{"from": "SOLVER", "value": "The button in the bottom right position is labeled \"DONE\".\n"}
+{"from": "EXPERT", "value": "Now, using \"DONE\", push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "press_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, the button to press is \"SURE\".\n"}
+{"from": "SOLVER", "value": "Okay, the button to press is \"SURE\". There is no \"SURE\" button. I need to ask the expert what to do.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"SURE\" in step 2. Then, using that label, push the button indicated by step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the button to read is \"SURE\". There is no \"SURE\" button. I need to ask the expert what to do.\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

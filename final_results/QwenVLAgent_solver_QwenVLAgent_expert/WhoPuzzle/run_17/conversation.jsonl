@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a digital display at the top displaying \"HOLD ON\". Below the display, there are six buttons labeled \"NO\", \"BLANK\", \"NEXT\", \"YOU\", \"NOTHING\", and \"WHAT\". At the bottom, there is a timer showing \"Time Left: 50:00\" and a serial number \"Serial Number: 123456\". The expert should be able to solve this puzzle by pressing the \"BLANK\" button."}
+{"from": "EXPERT", "value": "Based on the display \"HOLD ON\", ask the solver to read the label of the \"BLANK\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"BLANK\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"BLANK\" button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

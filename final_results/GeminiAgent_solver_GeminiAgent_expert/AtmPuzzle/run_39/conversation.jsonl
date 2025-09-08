@@ -1,0 +1,39 @@
+{"from": "SOLVER", "value": "The image shows an ATM screen. The screen displays \"Welcome to COMMA Bank\" and \"Please Select Transaction Type:\". There are two options: \"Deposit\" and \"Withdrawal\", with a yellow arrow pointing to \"Deposit\". Below the screen is a keypad with numbers 0-9, an up arrow, a down arrow, \"ENTER\", and \"DEL\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to enter my PIN, which is 1922, but I don't see a place to enter it yet. I need to select a transaction type first. I will ask the expert if I should select deposit or withdrawal first.\n"}
+{"from": "EXPERT", "value": "Given the goal, you need to determine if you should deposit or withdraw. Since you haven't revealed your balance, I cannot tell you which option to select. If you have at least $500, select \"Withdrawal\". Otherwise, select \"Deposit\". Once you have selected the correct option, press ENTER.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. I will select \"Deposit\" since I don't know my balance.\npress_down_arrow\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "The screen should now display \"Please Enter Amount:\". Use the keypad to enter \"100\" and then press ENTER.\n"}
+{"from": "SOLVER", "value": "Okay, I see the screen now says \"Making a Withdrawal...\" and \"Enter your PIN:\". I will now enter my PIN, which is 1922.\npress_1\npress_9\npress_2\npress_2\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You should not have entered your PIN yet. The screen should have displayed \"Please Enter Amount:\" after you selected \"Deposit\". You should have entered \"100\" and pressed ENTER. Now, you need to press DEL to clear the PIN and then press ENTER to submit the deposit.\n"}
+{"from": "SOLVER", "value": "press_delete\npress_delete\npress_delete\npress_delete\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The screen should now display \"Deposit Successful\". The puzzle is complete.\n"}
+{"from": "SOLVER", "value": "press_1\npress_9\npress_2\npress_2\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You should not be entering your PIN. The puzzle is complete.\n"}
+{"from": "SOLVER", "value": "press_1\npress_0\npress_0\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The screen should now display \"Deposit Successful\". The puzzle is complete.\n"}
+{"from": "SOLVER", "value": "press_1\npress_0\npress_0\npress_enter\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

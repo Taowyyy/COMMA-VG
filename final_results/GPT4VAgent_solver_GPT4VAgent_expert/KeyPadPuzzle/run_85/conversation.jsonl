@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a panel with four buttons, each featuring a different symbol. The top left button has the symbol \"\u00e6,\" the top right button has the Greek letter \"\u03a8\" (Psi), the bottom left button has a symbol that looks like a smiley face \"\u0903\" (with two dots above a curved line), and the bottom right button has a symbol that resembles an \"\u0418\" with a small \"c\" above it.\n\nThere is also a timer indicating \"Time Left: 50:00\" and a \"Serial Number: 135790\" displayed at the bottom of the panel. Above the panel, there is a small circle which could possibly indicate a light or a sensor.\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the buttons in this order: Psi (\u03a8), Ae (\u00e6), Smiley face (\u0903), and then the \u0418 with a small c."}
+{"from": "SOLVER", "value": "action_press_top_right_button\n\\naction_press_top_left_button\n\\naction_press_bottom_left_button\n\\naction_press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

@@ -1,0 +1,24 @@
+{"from": "SOLVER", "value": "I see a square maze of white corridors on a black background, enclosed by a gray frame. In the maze\u2019s four \u201ccorners\u201d are four small dots: green at top\u2011left, blue at top\u2011right, yellow at bottom\u2011right, and red at bottom\u2011left. Within the maze there is a large red circle roughly in the center and a small gray circle just to its right. Outside the maze, in the frame\u2019s upper\u2011right area, is an empty gray circle. The display reads \u201cTime Left: 100:00\u201d and \u201cSerial Number: 123456.\u201d \n\nWhat should I do next?"}
+{"from": "EXPERT", "value": "Since the torus is red, your accepting spot is the green sphere at the top\u2011left corner. To give step\u2011by\u2011step moves, what direction is the mouse currently facing (north/up, east/right, south/down, or west/left)?"}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please tell me which way the mouse is facing: north (up), east (right), south (down), or west (left)?"}
+{"from": "SOLVER", "value": "I don\u2019t see any arrow or notch on the gray circle\u2014it\u2019s just a plain dot. How can I tell which way it\u2019s facing?"}
+{"from": "EXPERT", "value": "There is no visible arrow because at the start the mouse is always oriented north (up). So assume it\u2019s facing upward. Now we need to navigate from its current cell (facing north) to the green dot at the top\u2011left corner and then press the button."}
+{"from": "SOLVER", "value": "Expert, from the gray starting cell (the mouse) immediately east of the red circle, which of the four directions\u2014north, east, south, or west\u2014are open corridors?"}
+{"from": "EXPERT", "value": "Only north and west are open corridors; east and south are both walled off."}
+{"from": "SOLVER", "value": "move_north"}
+{"from": "EXPERT", "value": "Now that you\u2019ve moved north one step, which adjacent corridors are open from your current cell: north, east, south, or west?"}
+{"from": "SOLVER", "value": "Only north and west are open; east and south are blocked."}
+{"from": "EXPERT", "value": "Turn left (now facing west) and move forward one step. Then tell me which of the four directions\u2014north, east, south, or west\u2014have open corridors from your new cell."}
+{"from": "SOLVER", "value": "move_west"}
+{"from": "EXPERT", "value": "Which adjacent corridors are open from your current cell\u2014north, east, south, or west?"}
+{"from": "SOLVER", "value": "Only north and west are open."}
+{"from": "EXPERT", "value": "Turn right (now facing north) and move forward one step. Then tell me which of the four directions\u2014north, east, south, or west\u2014are open corridors from your new cell."}
+{"from": "SOLVER", "value": "Only west, east, and south are open."}
+{"from": "EXPERT", "value": "Turn left (now facing west) and move forward one step. Then tell me which adjacent corridors\u2014north, east, south, or west\u2014are open."}
+{"from": "SOLVER", "value": "Expert, I\u2019m currently facing west in a cell with open corridors to the west, east, and south. Which direction should I move next?"}
+{"from": "EXPERT", "value": "Move west one step. If west remains open, keep moving west until it blocks. Then turn right (now facing north) and move forward until you reach the green dot in the top\u2010left corner. Press the button there."}
+{"from": "SOLVER", "value": "move_west"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

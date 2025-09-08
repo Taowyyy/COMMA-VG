@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The image shows a module with a display and six buttons arranged in two columns and three rows. The display reads \"THEY ARE\" in green text. To the right of the display is a circular indicator that is unlit. Below the display are the six buttons, each with a word on them. From top to bottom, left to right, the words are: \"BLANK\", \"UH UH\", \"LEFT\", \"U\", \"HOLD\", \"MIDDLE\". At the bottom of the module, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790\". \n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button labeled \"MIDDLE.\""}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Incorrect. Let's try again. Tell me the word on the bottom left button."}
+{"from": "SOLVER", "value": "The word on the bottom left button is \"HOLD\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU ARE.\""}
+{"from": "SOLVER", "value": "There is no button labeled \"YOU ARE.\" The available buttons are \"BLANK\", \"UH UH\", \"LEFT\", \"U\", \"HOLD\", and \"MIDDLE\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"UH UH.\""}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Incorrect. Let's try again. What is the word on the display now?"}
+{"from": "SOLVER", "value": "The display still reads \"THEY ARE\"."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "I have a skin lesion on my chest, which seems to mostly be brown spots. The lesion doesn't itch, hasn't grown recently, and doesn't hurt. It doesn't bleed and has slight elevation."}
+{"from": "EXPERT", "value": "Based on your description, it sounds like it could be Seborrheic Keratosis (SEK). These are typically harmless and don't require treatment unless they become irritated or start bleeding. If it does become bothersome, cryotherapy can be used. However, if you notice any changes in size, color, or symptoms, consult a healthcare professional to rule out other conditions."}
+{"from": "SOLVER", "value": "diagnose_SEK"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on your description, it seems consistent with Seborrheic Keratosis (SEK). These are generally harmless and don't need treatment unless they become irritated or start bleeding. If that happens, cryotherapy can be used. Monitor for any changes in size, color, or symptoms, and consult a healthcare professional if you notice any changes to rule out other conditions."}
+{"from": "SOLVER", "value": "It wasn't SEK, any other ideas?"}
+{"from": "EXPERT", "value": "EXPERT: Given the lesion's characteristics, it might be a Nevus (NEV). Moles can be brown, slightly elevated, and typically don't itch or hurt. They usually don't need treatment unless they change in size, color, or symptoms. Monitor for any changes and consult a healthcare professional if you notice any. If it doesn't match NEV, consider Actinic Keratosis (ACK) if it's rough or scaly, or Squamous Cell Carcinoma (SCC) if it develops a crust or sore."}
+{"from": "SOLVER", "value": "diagnose_NEV"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Based on your description, it could be a Nevus (NEV). Moles can be brown, slightly elevated, and typically don't itch or hurt. They usually don't need treatment unless they change in size, color, or symptoms. Monitor for any changes and consult a healthcare professional if you notice any. If it doesn't match NEV, consider Actinic Keratosis (ACK) if it's rough or scaly, or Squamous Cell Carcinoma (SCC) if it develops a crust or sore."}
+{"from": "SOLVER", "value": "treat_no_treatment"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1"}

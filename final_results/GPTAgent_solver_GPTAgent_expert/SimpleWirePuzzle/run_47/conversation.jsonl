@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "I see a five\u2010wire module. From top (wire\u00a01) to bottom (wire\u00a05), the colors are:\n\u2022 1: Red  \n\u2022 2: Blue  \n\u2022 3: Black  \n\u2022 4: Blue  \n\u2022 5: Blue  \n\nThe bomb\u2019s serial number ends in 6 (even). Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the first (top) wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "That\u2019s incorrect. For a 5\u2011wire module with those colors and an even serial, the rules default to cutting the first (top) wire."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "I\u2019m looking at a Keypads module with four symbols. From top\u2010left, going clockwise they are:\n\n\u2022 A flowing, cursive \u201cx\u201d\u2010like shape with a tail  \n\u2022 A reversed \u201cE\u201d with two dots above it  \n\u2022 A circle with a vertical stem (like a plain \u03c6)  \n\u2022 Two loops side by side (like overlapping circles)\n\nSerial is 123456. What order should I press these?"}
+{"from": "EXPERT", "value": "You don\u2019t have to pull anything or do any arithmetic here \u2013 you simply look at the six columns of seven symbols each and see which one contains exactly all four of the \u201ckeypad\u201d symbols.  In the picture above those four are\n\n  1) the little \u201cE\u2011with\u2011two\u2011dots\u2011and\u2011breve\u201d  \n  2) the plain Q  \n  3) the reversed\u2011C (\u2184)  \n  4) the small two\u2011loop swirl with a tick\u2010mark  \n\nOnly the second column (the one whose very top is the \u201cE\u2011with\u2011two\u2011dots\u2011and\u2011breve\u201d) contains all four.  So you must press, in that order from top\u2010to\u2010bottom in that column:\n\n  \u2022 Row\u00a01: \u201cE with two dots and a breve\u201d  \n  \u2022 Row\u00a02: Q  \n  \u2022 Row\u00a03: \u2184  \n  \u2022 Row\u00a06: the little curly two\u2011loop rune  \n\nThat is exactly the order you press those four buttons to solve."}
+{"from": "SOLVER", "value": "press_top_right_button\npress_bottom_right_button\npress_bottom_left_button\npress_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

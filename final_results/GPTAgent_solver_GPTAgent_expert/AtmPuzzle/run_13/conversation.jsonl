@@ -1,0 +1,39 @@
+{"from": "SOLVER", "value": "I\u2019m looking at an ATM\u2010style screen that says:\n\n\u201cWelcome to COMMA Bank  \nPlease Select Transaction Type:\u201d\n\nBelow that are two options stacked vertically:  \n\u2022 Deposit  \n\u2022 Withdrawal\n\nA yellow arrow is pointing at \u201cDeposit.\u201d  \nThere are up/down arrows and an Enter key to change or confirm the selection.\n\nWhich transaction would you like me to choose?"}
+{"from": "EXPERT", "value": "Do you know whether your balance is at least \\$500?  \n- If yes, move the arrow down to \u201cWithdrawal\u201d and press ENTER.  \n- If no (under \\$500), leave it on \u201cDeposit\u201d and press ENTER."}
+{"from": "SOLVER", "value": "Is my account balance at least $500?"}
+{"from": "EXPERT", "value": "I can\u2019t see your balance for security. Use the ATM\u2019s \u201cBalance Inquiry\u201d option (or check online/mobile banking) to confirm if you have at least \\$500. Then:  \n\u2022 If \u2265 \\$500 \u2192 move arrow to Withdrawal, press ENTER  \n\u2022 If < \\$500 \u2192 leave on Deposit, press ENTER"}
+{"from": "SOLVER", "value": "I only see \u201cDeposit\u201d and \u201cWithdrawal\u201d as options. How can I perform a balance inquiry on this ATM?"}
+{"from": "EXPERT", "value": "Press CANCEL (or BACK) to return to the main menu. Use UP/DOWN to select \u201cBalance Inquiry\u201d or \u201cCheck Balance,\u201d then press ENTER to view your balance. If that option isn\u2019t available, exit and check via your bank\u2019s website, mobile app, or call customer service. Once you know if you have \u2265\u00a0$500, return here and choose Withdrawal; otherwise choose Deposit."}
+{"from": "SOLVER", "value": "I only see \u201cDeposit\u201d and \u201cWithdrawal\u201d with an up/down arrow, ENTER, the digits, and DEL. There\u2019s no CANCEL or BACK key listed. How can I return to a main menu or access a balance inquiry from here?"}
+{"from": "EXPERT", "value": "Press the DEL key repeatedly to back out of the Deposit/Withdrawal screen\u2014each DEL tap acts like \u201cBack.\u201d When you return to the main transaction menu, you should see \u201cBalance Inquiry\u201d (or similar). Use UP/DOWN to highlight it and press ENTER to view your balance. Once you know if you have \u2265\u00a0$500, come back here, select Withdrawal (if \u2265\u00a0$500) or Deposit (if <\u00a0$500), then press ENTER."}
+{"from": "SOLVER", "value": "press_delete"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Now that you\u2019ve backed out, use the UP/DOWN arrows to highlight \u201cBalance Inquiry\u201d (or \u201cCheck Balance\u201d) and press ENTER. Note your balance.  \n\u2022 If it\u2019s \u2265\u00a0$500: return here, move the arrow to \u201cWithdrawal,\u201d press ENTER, enter 300, then press ENTER.  \n\u2022 If it\u2019s <\u00a0$500: leave the arrow on \u201cDeposit,\u201d press ENTER, enter 100, then press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Enter \u201c300\u201d using the number keys, then press ENTER to confirm the $300 withdrawal."}
+{"from": "SOLVER", "value": "press_3\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Your $300 withdrawal is processing.  \nPlease take your cash, receipt, and ATM card.  \nVerify your new balance on the screen.  \nLet me know if you need anything else."}
+{"from": "SOLVER", "value": "press_9\npress_9\npress_2\npress_7\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "It looks like you\u2019ve entered digits where none were required. What does the ATM screen show now? If it\u2019s an error or a blank field, press DEL to clear those numbers. Then:\n\n\u2022 If you see \u201cFinish Transaction\u201d or \u201cReturn Card,\u201d highlight it with UP/DOWN and press ENTER.  \n\u2022 Otherwise, tell me the exact text on the display so I can guide you."}
+{"from": "SOLVER", "value": "I\u2019m seeing a PIN\u2010entry screen that reads:\n\n\u201cMaking a Withdrawal\u2026  \n\u2192 Enter your PIN: ****  \nGo Back\u201d\n\nThere\u2019s no \u201cFinish Transaction\u201d or \u201cReturn Card.\u201d Should I press the down arrow to highlight \u201cGo Back\u201d and then press ENTER?"}
+{"from": "EXPERT", "value": "No\u2014don\u2019t highlight \u201cGo Back.\u201d Type your 4\u2011digit PIN with the number keys (you\u2019ll see asterisks fill in) then press ENTER. The ATM will process your $300 withdrawal and then prompt you to finish the transaction or return your card. Follow those on\u2011screen prompts."}
+{"from": "SOLVER", "value": "press_9\npress_9\npress_2\npress_7\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

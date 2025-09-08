@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see six horizontal wires stretched between two vertical posts, labeled from top to bottom as wires 1 through 6. Their colors are, in order:\n1. Yellow  \n2. Red  \n3. Black  \n4. Black  \n5. Black  \n6. Black  \n\nThe background is gray, there\u2019s a circle drawn in the upper right, and the serial number is 123456. Which wire should I cut?"}
+{"from": "EXPERT", "value": "Cut the fourth wire."}
+{"from": "SOLVER", "value": "cut_wire_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "The display shows \"YOU ARE\" in green text. The six buttons below it are labeled as follows:\n- Top left: MIDDLE\n- Top right: YOU'RE\n- Middle left: UH HUH\n- Middle right: YES\n- Bottom left: WHAT?\n- Bottom right: FIRST\n\nExpert, what should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"FIRST\") and tell me what it says."}
+{"from": "SOLVER", "value": "FIRST"}
+{"from": "EXPERT", "value": "Push the button labeled \"LEFT.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What does the display show now?"}
+{"from": "SOLVER", "value": "The display still shows \"YOU ARE\" in green text. The six buttons below it are labeled as follows:\n- Top left: MIDDLE\n- Top right: YOU'RE\n- Middle left: UH HUH\n- Middle right: YES\n- Bottom left: WHAT?\n- Bottom right: FIRST\n\nExpert, what should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"FIRST\") and tell me what it says."}
+{"from": "SOLVER", "value": "FIRST"}
+{"from": "EXPERT", "value": "Push the button labeled \"LEFT.\""}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

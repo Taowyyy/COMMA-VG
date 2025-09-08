@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a gray background with two vertical bars on the left and right. Five wires run diagonally from left to right between the bars. The wires are colored blue, black, blue, white, and blue from top to bottom. Each wire has a \"CUT\" label next to it. The time left is 100:00 and the serial number is 123456. I believe I need to cut the wires in a specific order. I will ask the expert for the correct order.\n"}
+{"from": "EXPERT", "value": "The last digit of the serial number is even. There are three blue wires. Cut the first wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_1\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

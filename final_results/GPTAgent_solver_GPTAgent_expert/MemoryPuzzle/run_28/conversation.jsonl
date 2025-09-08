@@ -1,0 +1,28 @@
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What number is showing on the display right now? I need that to tell you which button to press."}
+{"from": "SOLVER", "value": "The display is showing a green \u201c1\u201d on the black screen."}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "That press was incorrect and the module reset to stage\u00a01. What number is showing on the display now?"}
+{"from": "SOLVER", "value": "3"}
+{"from": "EXPERT", "value": "Press the button in the third position."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "That was incorrect and the module has reset to stage\u00a01. What number is showing on the display now?"}
+{"from": "SOLVER", "value": "The display is showing a green \u201c2\u201d on the black screen."}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What number is showing on the display now?"}
+{"from": "SOLVER", "value": "I see a green digit on a black background, but I can\u2019t make out which number it is. What number is showing on the display now?"}
+{"from": "EXPERT", "value": "I need the exact digit to proceed. Please adjust your view if possible and tell me which number (1, 2, 3, or 4) is displayed."}
+{"from": "SOLVER", "value": "The display is showing a green \u201c3.\u201d"}
+{"from": "EXPERT", "value": "Press the button in the first position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What number is showing on the display now?"}
+{"from": "SOLVER", "value": "2"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.4"}

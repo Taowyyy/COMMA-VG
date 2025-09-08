@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a 5x5 grid with some cells blocked by walls. There are four colored balls: green, gray, blue, and red, each in a different cell. The goal is to move the blue ball to the exit. The expert should guide me on the next move."}
+{"from": "EXPERT", "value": "Understood. Start by identifying the walls and the exit. The blue ball is in the center. Your next move should be to move the blue ball one step to the right."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Great move! Now, move the blue ball one step down. You are getting closer to the exit."}
+{"from": "SOLVER", "value": "move_down"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Excellent! Now, move the blue ball one step to the right again. You are almost there."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You're almost there! Your next move should be to move the blue ball one step to the left. You will reach the exit and disarm the module."}
+{"from": "SOLVER", "value": "move_left"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Congratulations! You have successfully navigated the blue ball to the exit and disarmed the module. Well done!"}
+{"from": "SOLVER", "value": "move_left"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

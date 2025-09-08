@@ -1,0 +1,30 @@
+{"from": "SOLVER", "value": "I see a 4x4 grid of colored squares: red, blue, green, yellow | magenta, red, red, green | blue, blue, blue, yellow | green, yellow, yellow, yellow"}
+{"from": "EXPERT", "value": "Press the magenta square first, as it is the color with the fewest squares. How many squares are white now?"}
+{"from": "SOLVER", "value": "click_row_1_col_0"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "How many squares are white now?"}
+{"from": "SOLVER", "value": "There is just one white square where I just clicked"}
+{"from": "EXPERT", "value": "Press the blue squares next. How many squares are white now?"}
+{"from": "SOLVER", "value": "click_row_0_col_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the square in row 2, column 0. How many squares are white now?"}
+{"from": "SOLVER", "value": "There are now 5 white squares (the entire first row), and row 1 col 0"}
+{"from": "EXPERT", "value": "Press the yellow squares next. How many squares are white now?"}
+{"from": "SOLVER", "value": "click_row_2_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the squares in row 3, column 1, and row 3, column 2. How many squares are white now?"}
+{"from": "SOLVER", "value": "My progress got reset, let me get back\\nclick_row_1_col_0\\nclick_row_0_col_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the blue squares again. How many squares are white now?"}
+{"from": "SOLVER", "value": "click_row_1_col_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the squares in row 2, column 0, and row 2, column 1. How many squares are white now?"}
+{"from": "SOLVER", "value": "click_row_1_col_0\\nclick_row_0_col_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the squares in row 2, column 0, and row 2, column 1. How many squares are white now?"}
+{"from": "SOLVER", "value": "click_row_1_col_3"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.3125"}

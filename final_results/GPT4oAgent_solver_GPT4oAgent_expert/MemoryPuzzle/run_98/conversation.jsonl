@@ -1,0 +1,28 @@
+{"from": "SOLVER", "value": "I see a display with the number 4 and four buttons below it labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I do?"}
+{"from": "EXPERT", "value": "Press the button in the fourth position."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "The display now shows the number 2. The buttons below it are labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I do?"}
+{"from": "EXPERT", "value": "Press the button in the fourth position."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "The display now shows the number 1. The buttons below it are labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I do?"}
+{"from": "EXPERT", "value": "Press the button labeled \"4\"."}
+{"from": "SOLVER", "value": "press_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "The display now shows the number 3. The buttons below it are labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I do?"}
+{"from": "EXPERT", "value": "Press the button in the third position."}
+{"from": "SOLVER", "value": "press_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "The display now shows the number 1. The buttons below it are labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I do?"}
+{"from": "EXPERT", "value": "Press the button in the second position."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "What is the display number now?"}
+{"from": "SOLVER", "value": "The display now shows the number 4. The buttons below it are labeled 3, 1, 2, and 4 from left to right. The serial number is 135790. What should I do?"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.2"}

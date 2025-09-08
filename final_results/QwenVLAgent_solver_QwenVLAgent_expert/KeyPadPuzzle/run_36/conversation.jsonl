@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a different symbol. The symbols are arranged in a 2x2 grid. The top left button has a small dot, the top right button has a vertical line, the bottom left button has a horizontal line with a dot, and the bottom right button has a complex symbol resembling a combination of letters or characters. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "The puzzle requires you to press the buttons in the correct order based on the symbols. Look for the column that contains all four symbols from the keypad. The correct order is top left, top right, bottom left, and bottom right. Press the buttons in that sequence."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

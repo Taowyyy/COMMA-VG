@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a symbol. The symbols are a circle, a star, a letter 'Q', and a letter 'K'. The time left is 50 minutes and 0 seconds, and the serial number is 123456. I need to determine the correct sequence to press the buttons to solve the puzzle."}
+{"from": "EXPERT", "value": "Look at the symbols in each column. The column with the circle, star, 'Q', and 'K' is the correct one. Press the buttons in the order of their symbols from top to bottom: circle, star, 'Q', and 'K'."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_left_button\npress_top_right_button\npress_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

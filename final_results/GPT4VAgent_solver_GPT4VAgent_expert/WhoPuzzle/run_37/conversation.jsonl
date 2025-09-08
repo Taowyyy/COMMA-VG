@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image displays a panel with a word displayed in a green screen at the top, six buttons with words on them, a timer, and a serial number. The word on the green screen is \"NOTHING\". The six buttons are arranged in two columns and three rows. The words on the buttons from top to bottom, left to right are: \"YOU ARE\", \"HOLD\", \"UHHH\", \"U\", \"RIGHT\", \"YOU'RE\". The timer reads \"Time Left: 50:00\" and the serial number at the bottom is \"135790\".\n\nBased on the game \"Keep Talking and Nobody Explodes\", I need to use the manual to find out which button to press. Since I can't see the manual, I will describe the situation to the expert.\n\nEXPERT: Based on the word \"NOTHING\" on the display, please consult the manual and tell me which button to press."}
+{"from": "EXPERT", "value": "Press the button labeled \"UHHH\"."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. Now, what does the display show?"}
+{"from": "SOLVER", "value": "The display still shows \"NOTHING\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"UHHH\" again."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Correct. What's next on the display?"}
+{"from": "SOLVER", "value": "The display still shows \"NOTHING\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"UHHH\" again."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

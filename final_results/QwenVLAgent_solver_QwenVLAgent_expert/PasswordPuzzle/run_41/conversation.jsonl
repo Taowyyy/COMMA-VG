@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "The puzzle consists of five white boxes arranged in a row, each containing a letter. The letters are T, P, F, L, and K. There are arrows pointing up and down at the top and bottom of the puzzle, respectively. The \"SUBMIT\" button is located at the bottom center. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Please describe the arrangement of the letters and the direction of the arrows."}
+{"from": "SOLVER", "value": "The letters are arranged as follows: T, P, F, L, K. The arrows point up at the top and down at the bottom."}
+{"from": "EXPERT", "value": "Understood. Please cycle through the letters in each box to find the correct combination that matches a word from the list. Remember, only one combination will work. Once you find the correct word, press the \"SUBMIT\" button."}
+{"from": "SOLVER", "value": "up_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Great, you've cycled through the letters in the first box. Please continue with the next box and follow the same procedure."}
+{"from": "SOLVER", "value": "up_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Excellent. Keep going through the boxes and arrows. You're getting close."}
+{"from": "SOLVER", "value": "up_button_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You're almost there. Double-check the letters and arrows in each box. Remember, the correct word will be the only one that matches. Press \"SUBMIT\" when you're ready."}
+{"from": "SOLVER", "value": "up_button_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"FIRST\" in green. Below that are six white buttons arranged in two columns of three. The left column has buttons labeled \"RIGHT\", \"UH UH\", and \"UH HUH\" from top to bottom. The right column has buttons labeled \"U\", \"YES\", and \"LIKE\" from top to bottom. At the bottom of the screen, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a circle in the top right corner. I need to press the button that corresponds to the word displayed at the top, which is \"FIRST\". I don't see a button labeled \"FIRST\". I need to ask the expert for help.\n"}
+{"from": "EXPERT", "value": "Okay, read the label of the button indicated by \"FIRST\" in Step 1. Then, using that label, push the button indicated by Step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the word at the top is \"FIRST\". I need to find the button that corresponds to \"FIRST\". I don't see a button labeled \"FIRST\". I need to ask the expert for help.\n"}
+{"from": "EXPERT", "value": "Based on the display \"FIRST\", read the label of the Top Right button. Then, using that label, push the button indicated by Step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the word at the top is \"FIRST\". The top right button is labeled \"U\". I need to press the button labeled \"U\".\npress_top_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Now, using the label \"U\", push the button indicated by Step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the current label at the top is \"U\". I need to press the button labeled \"U\".\npress_top_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Okay, using the label \"U\", push the button indicated by Step 2.\n"}
+{"from": "SOLVER", "value": "Okay, the current label at the top is \"U\". I need to press the button labeled \"U\".\npress_top_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

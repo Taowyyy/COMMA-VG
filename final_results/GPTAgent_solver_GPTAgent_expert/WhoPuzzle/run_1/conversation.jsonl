@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I\u2019m looking at a \u201cWho\u2019s on First\u201d module. The display reads \u201cTHEY\u2019RE\u201d in green. The six buttons (arranged TL to TR, ML to MR, BL to BR) are:\n\n\u2022 Top\u2011left: FIRST  \n\u2022 Top\u2011right: UH\u00a0UH  \n\u2022 Middle\u2011left: OKAY  \n\u2022 Middle\u2011right: DONE  \n\u2022 Bottom\u2011left: RIGHT  \n\u2022 Bottom\u2011right: NEXT  \n\nWhich button should I press first?"}
+{"from": "EXPERT", "value": "Read the bottom\u2011left button label (it\u2019s \u201cRIGHT\u201d).  \nNow, in the \u201cRIGHT\u201d list, the first entry is YES\u2014press the YES button."}
+{"from": "SOLVER", "value": "I don\u2019t see a YES button. The six buttons are labeled FIRST, UH\u00a0UH, OKAY, DONE, RIGHT, and NEXT. Which one is the YES button?"}
+{"from": "EXPERT", "value": "There isn\u2019t a \u201cYES\u201d button, so go down the \u201cRIGHT\u201d list until you find a matching label. The first one you have is RIGHT \u2013 press the RIGHT button."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,28 @@
+{"from": "SOLVER", "value": "I see a square maze on a gray background, divided into white path\u2011tiles and black walls. In the maze:\n\n- A large red circle sits roughly in the center on a white tile (my current position).\n- Smaller colored circles mark goals: green near the top\u2011left corner, blue near the top\u2011right, yellow near the bottom\u2011right, and a small red near the bottom\u2011left.\n- There is also a small gray circle just inside the left wall, a few rows below the top.\n- The maze corridors wind between these markers.\n\nSerial number is 123456 and time left is 100:00.\n\nCan you tell me which colored marker I should head to first, or what the order of visits should be?"}
+{"from": "EXPERT", "value": "The torus is red, so your accepting sphere is green. Head to the green marker near the top\u2011left corner and press the button there."}
+{"from": "SOLVER", "value": "move_up\nmove_up\nmove_left\nmove_left\ncheck_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "If your current tile shows the green sphere, press the circular labyrinth button now.  \nIf not, do this:  \n1. move_up until you hit a wall  \n2. move_left down the next corridor  \n3. follow that path until you step onto the green marker  \nOnce you\u2019re on green, press the button."}
+{"from": "SOLVER", "value": "I\u2019m not on the green marker yet. I\u2019m currently on the white tile two steps above and two steps left of the central red start (the tile just left of a vertical wall corridor). Can you give me the exact sequence of moves from here to step onto the green marker?"}
+{"from": "EXPERT", "value": "From here enter exactly these moves:\n\nmove_up  \nmove_up  \nmove_up  \nmove_left  \nmove_left  \nmove_left  \nmove_left  \nmove_up  \n\nYou will then be standing on the green sphere. Press the circular labyrinth button."}
+{"from": "SOLVER", "value": "move_up\nmove_up\nmove_up\nmove_left\nmove_left\nmove_left\nmove_left\nmove_up"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You should now be standing on the green sphere. Press the circular labyrinth button to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You are standing on the green sphere. Press the circular labyrinth button now to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

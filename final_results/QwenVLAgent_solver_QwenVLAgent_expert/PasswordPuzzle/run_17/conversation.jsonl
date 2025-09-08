@@ -1,0 +1,17 @@
+{"from": "SOLVER", "value": "The puzzle consists of five white boxes arranged in a row, each containing a letter. The letters are O, E, U, V, and R. There are arrows pointing up and down on the sides of the boxes, indicating that the letters can be moved up or down. The \"SUBMIT\" button is located at the bottom center. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. Please describe the current arrangement of the letters in the boxes."}
+{"from": "SOLVER", "value": "The current arrangement is O E U V R."}
+{"from": "EXPERT", "value": "Great, you have the correct starting position. Please cycle through the letters in each box to find the correct combination that matches a password from the list. Remember, only one combination will work."}
+{"from": "SOLVER", "value": "up_button_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Please cycle through the letters in box 1 and check if any of the passwords match. If not, try the other options."}
+{"from": "SOLVER", "value": "up_button_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Continue cycling through the letters in box 1 until you find a match. If no match is found, move on to box 2 and repeat the process."}
+{"from": "SOLVER", "value": "up_button_3"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Keep cycling through the letters in box 1 until you find a match. If no match is found, move on to box 2 and repeat the process."}
+{"from": "SOLVER", "value": "up_button_4"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

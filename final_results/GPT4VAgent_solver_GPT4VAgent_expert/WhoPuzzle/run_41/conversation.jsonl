@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The image displays a module with a screen at the top that reads \"BLANK\" in green letters. Below the screen, there are six buttons arranged in two columns and three rows. The buttons have the following labels from top to bottom, left to right: \"UHHH,\" \"SURE,\" \"UH UH\" in the left column, and \"UH HUH,\" \"NEXT,\" \"FIRST\" in the right column. To the right of the module, there is a circular indicator that is unlit. At the bottom of the module, there is additional information: \"Time Left: 50:00\" and \"Serial Number: 135790.\"\n\nEXPERT:"}
+{"from": "EXPERT", "value": "Press the button labeled \"WAIT.\""}
+{"from": "SOLVER", "value": "action_name"}
+{"from": "EXPERT", "value": "What is the label of the button in the bottom right position?"}
+{"from": "SOLVER", "value": "The label of the button in the bottom right position is \"FIRST.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"LEFT.\""}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "What is the label of the button in the middle left position?"}
+{"from": "SOLVER", "value": "The label of the button in the middle left position is \"SURE.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"UH HUH.\""}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

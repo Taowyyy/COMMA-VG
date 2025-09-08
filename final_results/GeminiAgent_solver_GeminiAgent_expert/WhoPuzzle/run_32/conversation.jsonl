@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The image shows a screen with a black rectangle at the top displaying the word \"LEED\" in green. Below that are six white buttons arranged in two columns of three. The buttons from top to bottom and left to right read \"UHHH\", \"LEFT\", \"HOLD\", \"YOU\", \"DONE\", and \"OKAY\". At the bottom of the screen, it says \"Time Left: 100:00\" and \"Serial Number: 123456\". There is also a small circle in the top right corner of the screen. I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Read the label of the button indicated by \"LEED\" in step 1. Then, using that label, tell me which button to press according to step 2.\n"}
+{"from": "SOLVER", "value": "The label of the button indicated by \"LEED\" is \"LEFT\". I need to know which button to press according to step 2.\n"}
+{"from": "EXPERT", "value": "Press the \"RIGHT\" button.\n"}
+{"from": "SOLVER", "value": "I need to know which button to press according to step 2. The expert said to press the \"RIGHT\" button, but there is no \"RIGHT\" button. I will ask the expert again.\n"}
+{"from": "EXPERT", "value": "My apologies. Based on \"LEFT\" in step 2, press the button labeled \"RIGHT\".\n"}
+{"from": "SOLVER", "value": "There is no \"RIGHT\" button. I will ask the expert again.\n"}
+{"from": "EXPERT", "value": "My apologies. Based on \"LEFT\" in step 2, press the button labeled \"RIGHT\".\n"}
+{"from": "SOLVER", "value": "There is no \"RIGHT\" button. I will ask the expert again.\n"}
+{"from": "EXPERT", "value": "My apologies. Based on \"LEFT\" in step 2, press the button labeled \"LEFT\".\n"}
+{"from": "SOLVER", "value": "press_top_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

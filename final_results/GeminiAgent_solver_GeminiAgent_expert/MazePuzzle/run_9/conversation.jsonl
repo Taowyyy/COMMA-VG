@@ -1,0 +1,27 @@
+{"from": "SOLVER", "value": "The image shows a maze with a red circle in the center. There are four other colored circles: green in the top left, blue in the top right, red in the bottom left, and yellow in the bottom right. There is also a gray circle near the center. The maze is black and white, and there is a gray background. There is a timer at the bottom that says \"Time Left: 100:00\" and a serial number \"Serial Number: 123456\". There is also a gray circle in the top right corner outside of the maze. I need to know what the goal of the game is.\ncheck_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The goal is to navigate the gray circle (the mouse) to the colored sphere that matches the torus color according to the table. The torus is red, so the goal is the green sphere. Move the mouse to the green sphere and press the button.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. The goal is to move the gray circle to the green circle. I need to move the gray circle up, left, up, left, up, left.\nmove_up\nmove_left\nmove_up\nmove_left\nmove_up\nmove_left\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, continue moving the mouse up, left, up, left, up, left. Then press the button.\n"}
+{"from": "SOLVER", "value": "move_up\nmove_left\nmove_up\nmove_left\nmove_up\nmove_left\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Now press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have successfully disarmed the module.\n"}
+{"from": "SOLVER", "value": "Okay, I understand. I have successfully disarmed the module.\n"}
+{"from": "EXPERT", "value": "Okay, great! Let me know when you're ready for the next module.\n"}
+{"from": "SOLVER", "value": "Okay, I'm ready for the next module.\n"}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "I see the display reads \u201cNOTHING.\u201d The six buttons, in reading order, are:\n\n\u2022 Top left: HOLD  \n\u2022 Top right: YES  \n\u2022 Middle left: DONE  \n\u2022 Middle right: U  \n\u2022 Bottom left: YOU\u2019RE  \n\u2022 Bottom right: YOU ARE  \n\nAccording to the \u201cWho\u2019s on First\u201d rules, which button should I press?"}
+{"from": "EXPERT", "value": "Display \u201cNOTHING\u201d tells you to read the middle\u2010left button, which is \u201cDONE.\u201d In the \u201cDONE\u201d list the first entry is \u201cSURE.\u201d Press the button labeled \u201cSURE.\u201d"}
+{"from": "SOLVER", "value": "I don\u2019t see a button labeled \u201cSURE.\u201d The six buttons read: HOLD, YES, DONE, U, YOU\u2019RE, and YOU ARE. Which one should I press?"}
+{"from": "EXPERT", "value": "\u201cSURE\u201d isn\u2019t one of your buttons. Scan the \u201cDONE\u201d list in order: UH HUH, NEXT, WHAT?, YOUR, UR \u2013 none match. The first label you do have is \u201cYOU\u2019RE.\u201d Press YOU\u2019RE."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

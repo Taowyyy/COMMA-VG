@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "BLANK"}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label of the button labeled \"BLANK\". Using this label, the SOLVER should push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"BLANK\", the SOLVER should push the button labeled \"LEFT\"."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"LEFT\", the SOLVER should push the button labeled \"READY\"."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

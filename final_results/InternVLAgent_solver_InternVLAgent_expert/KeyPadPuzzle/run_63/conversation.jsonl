@@ -1,0 +1,13 @@
+{"from": "SOLVER", "value": "The image shows a 2x2 grid with four symbols in it. The top left symbol is a smiley face, the top right symbol is a Greek letter Psi (\u03a8), the bottom left symbol is a Hebrew letter Aleph (\u05d0), and the bottom right symbol is a Greek letter Eta (\u0397). There is also a circle with a line through it in the top right corner, and a timer indicating 50:00 seconds left. The serial number is 123456.\n\nI will attempt to solve the puzzle by pressing the top right button.\n\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You pressed the top right button. Next, you should press the bottom right button."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You pressed the bottom right button. Now, you should press the bottom left button."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You pressed the bottom left button. Finally, you should press the top left button.\n\nSOLVER: press_top_left_button"}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.25"}

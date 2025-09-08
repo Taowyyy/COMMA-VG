@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a screen displaying the word \"THEY'RE\" in green text. Below the screen, there are six buttons labeled \"NO,\" \"UH UH,\" \"YOU ARE,\" \"YOU'RE,\" \"WHAT?\" and \"UHHH.\" At the bottom of the interface, there is a timer showing \"Time Left: 50:00\" and a serial number \"123456.\""}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"NO\" button. Then, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"NO\" button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with walls and open spaces. There are four colored balls: green, blue, red, and yellow. The green ball is in the top left corner, the blue ball is in the top right corner, the red ball is in the bottom left corner, and the yellow ball is in the center. The goal is to move the yellow ball to the bottom right corner. The time left is 50:00 and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. The yellow ball is the accepting position. Start at the center and move the yellow ball to the bottom right corner. Avoid walls and follow the path of the yellow ball. Once in the bottom right corner, press the circular button with the yellow ball."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the yellow ball to the bottom right corner. Once there, press the circular button with the yellow ball."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the yellow ball to the bottom right corner. Once there, press the circular button with the yellow ball."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the yellow ball to the bottom right corner. Once there, press the circular button with the yellow ball."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move the yellow ball to the bottom right corner. Once there, press the circular button with the yellow ball."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

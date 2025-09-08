@@ -1,0 +1,46 @@
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- A screen displaying \"Welcome to COMMA Bank\" and \"Please Select Transaction Type: Deposit Withdrawal\" with an arrow pointing to \"Deposit\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer at the bottom showing \"Time Left: 50:00\".\n- A serial number \"135790\".\n\nThe current selection is \"Deposit\". \n\nI need to select \"Withdrawal\" and then enter the PIN number 4146.\n\npress_down_arrow\npress_enter\npress_4\npress_1\npress_4\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Press the down arrow to select \"Withdrawal\" and then press Enter. After that, enter the PIN number 4146 by pressing the corresponding number buttons and then press Enter."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_4\npress_1\npress_4\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it's $500 or more, press the down arrow to select \"Withdraw $300\" and press Enter. If it's less than $500, press the up arrow to select \"Deposit $100\" and press Enter."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- A screen displaying \"Making a Deposit...\" and \"Enter your PIN: Go Back\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer at the bottom showing \"Time Left: 50:00\".\n- A serial number \"135790\".\n\nThe current selection is \"Enter your PIN\".\n\nI need to enter the PIN number 4146.\n\npress_4\npress_1\npress_4\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Enter the PIN number 4146 by pressing the corresponding number buttons and then press Enter."}
+{"from": "SOLVER", "value": "press_4\npress_1\npress_4\npress_6\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Check the balance displayed. If it's $500 or more, press the down arrow to select \"Withdraw $300\" and press Enter. If it's less than $500, press the up arrow to select \"Deposit $100\" and press Enter."}
+{"from": "SOLVER", "value": "The image shows an ATM interface with the following details:\n\n- A screen displaying \"Making a Deposit...\" and \"Your Current Balance is $169\" with an arrow pointing to \"Enter Amount: 4146\".\n- A keypad with numbers 0-9, an up arrow, a down arrow, an enter button, and a delete button.\n- A timer at the bottom showing \"Time Left: 50:00\".\n- A serial number \"135790\".\n\nThe current selection is \"Enter Amount: 4146\".\n\nI need to enter the amount 4146 and press Enter.\n\npress_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Delete the current amount by pressing the delete button until the field is clear. Then, enter 100 by pressing 1, 0, 0, and press Enter."}
+{"from": "SOLVER", "value": "press_delete\npress_delete\npress_delete\npress_delete\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

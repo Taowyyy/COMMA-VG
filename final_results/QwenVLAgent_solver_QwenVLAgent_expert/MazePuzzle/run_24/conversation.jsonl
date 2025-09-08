@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "The puzzle is a 5x5 grid with walls and four colored tokens: green, blue, red, and yellow. The green token is in the center, the blue token is on the top right, the red token is on the bottom left, and the yellow token is on the bottom right. The expert should guide me on the next move."}
+{"from": "EXPERT", "value": "Start at the bottom left white square. Move right, then up, then right again. You are now in the accepting position for the green token. Press the circular button with the green sphere to disarm the module."}
+{"from": "SOLVER", "value": "move_right\\nmove_up\\nmove_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You are now in the accepting position for the green token. Press the circular button with the green sphere to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

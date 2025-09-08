@@ -1,0 +1,8 @@
+{"from": "SOLVER", "value": "The wires are colored black, red, black, black from top to bottom. Which one do I cut?"}
+{"from": "EXPERT", "value": "What is the last digit of the serial number?"}
+{"from": "SOLVER", "value": "The last digit is 0"}
+{"from": "EXPERT", "value": "Since the last digit of the serial number is even, follow these steps for 4 wires:\n- There is more than one red wire and the last digit is even, so skip the first condition.\n- The last wire is not yellow, so skip the second condition.\n- There is no blue wire, so skip the third condition.\n- There are no yellow wires, so skip the fourth condition.\n- Therefore, cut the second wire."}
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

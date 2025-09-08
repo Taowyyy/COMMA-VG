@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1. There are four squares with the letters 'G', 'K', 'L', and 'K'. The expert should be able to solve this puzzle."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. The correct button is 'G' because 2 * 6 (G's value) modulo 26 equals 6, which is the regular value of 'G'. Press 'G' to proceed."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "At stage 2, the multiplier is 3. The correct button is 'K' because 3 * 10 (K's value) modulo 26 equals 10, which is the regular value of 'K'. Press 'K' to proceed."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 3, the multiplier is 4. The correct button is 'L' because 4 * 11 (L's value) modulo 26 equals 11, which is the regular value of 'L'. Press 'L' to proceed."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "At stage 4, the multiplier is 5. The correct button is 'K' because 5 * 10 (K's value) modulo 26 equals 10, which is the regular value of 'K'. Press 'K' to proceed."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "At stage 5, the multiplier is 6. The correct button is 'G' because 6 * 6 (G's value) modulo 26 equals 6, which is the regular value of 'G'. Press 'G' to proceed."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.75"}

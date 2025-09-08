@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The display shows \"YOU ARE\" in green text. The six buttons below it are labeled as follows:\n- Top left: \"YOU'RE\"\n- Top right: \"RIGHT\"\n- Middle left: \"YOU\"\n- Middle right: \"U\"\n- Bottom left: \"NOTHING\"\n- Bottom right: \"DONE\"\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the bottom right button (\"DONE\") and tell me what it says."}
+{"from": "SOLVER", "value": "The bottom right button says \"DONE\"."}
+{"from": "EXPERT", "value": "Press the first button in this list: \"SURE\", \"UH HUH\", \"NEXT\", \"WHAT?\", \"YOUR\", \"UR\", \"YOU'RE\", \"HOLD\", \"LIKE\", \"YOU\", \"U\", \"YOU ARE\", \"UH UH\", \"DONE\"."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"U\" button."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the \"U\" button."}
+{"from": "SOLVER", "value": "press_middle_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

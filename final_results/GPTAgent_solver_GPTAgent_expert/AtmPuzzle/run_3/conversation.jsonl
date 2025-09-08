@@ -1,0 +1,46 @@
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Which menu item did that select? And do you know if your balance is at least $500?  \n\u2022 If yes: use up/down to highlight \u201cWithdraw,\u201d press ENTER, type\u00a0300, then ENTER.  \n\u2022 If no: highlight \u201cDeposit,\u201d press ENTER, type\u00a0100, then ENTER."}
+{"from": "SOLVER", "value": "I pressed down-arrow then ENTER, which selected \u201cGo Back\u201d at the PIN prompt and returned me to the main menu showing \u201cWithdraw,\u201d \u201cDeposit,\u201d \u201cCheck Balance,\u201d and \u201cExit.\u201d I haven\u2019t entered my PIN or seen my balance yet. Should I highlight \u201cCheck Balance\u201d and press ENTER to view my balance first?"}
+{"from": "EXPERT", "value": "Yes. Highlight \u201cCheck\u00a0Balance,\u201d press ENTER, enter your PIN (invisibly), then press ENTER. Read your balance.  \n\u2022 If it\u2019s $500 or more: use up/down to highlight \u201cWithdraw,\u201d ENTER, type\u00a0300, ENTER.  \n\u2022 If it\u2019s less than $500: highlight \u201cDeposit,\u201d ENTER, type\u00a0100, ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_down_arrow\npress_enter\npress_6\npress_8\npress_0\npress_4\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Your balance should now display.  \n\u2022 If it\u2019s $500 or more: highlight \u201cWithdraw,\u201d press ENTER, type\u00a0300, press ENTER.  \n\u2022 If it\u2019s less than $500: highlight \u201cDeposit,\u201d press ENTER, type\u00a0100, press ENTER."}
+{"from": "SOLVER", "value": "I see my balance displayed as $374. Should I highlight \u201cDeposit,\u201d press ENTER, type 100, then press ENTER?"}
+{"from": "EXPERT", "value": "Yes. Use the down arrow to highlight \u201cDeposit,\u201d press ENTER, type\u00a0100, then press ENTER. You should see a confirmation of your new balance."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter\npress_1\npress_0\npress_0\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Your $100 deposit is complete. Your new balance should now read $474. To finish, use the down arrow to highlight \u201cExit\u201d and press ENTER."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Session complete. You\u2019ve exited the menu. Your final balance is $474. Goodbye."}
+{"from": "SOLVER", "value": "Goodbye."}
+{"from": "EXPERT", "value": "You\u2019re welcome! If you need anything else, just let me know. Goodbye."}
+{"from": "SOLVER", "value": "There was an issue getting a response..."}
+{"from": "EXPERT", "value": "It sounds like the final ENTER didn\u2019t go through. What do you see on\u2011screen now?  \n\u2022 If the main menu is still visible, use the down arrow to highlight \u201cExit\u201d and press ENTER.  \n\u2022 If you see an error or blank screen, please describe it so I can guide you further."}
+{"from": "SOLVER", "value": "press_down_arrow\npress_down_arrow\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "There was an issue getting a response..."}
+{"from": "SOLVER", "value": "I see the main menu again showing \u201cWithdraw,\u201d \u201cDeposit,\u201d \u201cCheck Balance,\u201d and \u201cExit,\u201d with \u201cExit\u201d highlighted. I pressed ENTER but nothing happened. What should I do next?"}
+{"from": "EXPERT", "value": "Use the up\u2011arrow three times to highlight \u201cWithdraw,\u201d then down\u2011arrow three times back to \u201cExit,\u201d and press ENTER. Tell me exactly what appears. If a confirmation prompt shows, highlight \u201cYes\u201d and press ENTER; if nothing changes, describe any on\u2011screen text or prompt you see."}
+{"from": "SOLVER", "value": "press_up_arrow\npress_up_arrow\npress_up_arrow\npress_down_arrow\npress_down_arrow\npress_down_arrow\npress_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

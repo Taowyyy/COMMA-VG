@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "I see a display with the word \"CEE\" and six buttons labeled as follows:\n- Top left: \"UH UH\"\n- Top right: \"YOU ARE\"\n- Middle left: \"WAIT\"\n- Middle right: \"FIRST\"\n- Bottom left: \"U\"\n- Bottom right: \"YOU'RE\"\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the button at the bottom right (\"YOU'RE\") and use it to determine which button to press.\n\nPress the first button that appears in this list for \"YOU'RE\":\n- YOU\n- YOU'RE\n- UR\n- NEXT\n- UH UH\n- YOU ARE\n- YOUR\n- WHAT?\n- UH HUH\n- SURE\n- DONE\n- LIKE\n- HOLD\n\nSo, press the button labeled \"YOU\"."}
+{"from": "SOLVER", "value": "press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Please clarify the label of the bottom left button."}
+{"from": "SOLVER", "value": "The label of the bottom left button is \"U\"."}
+{"from": "EXPERT", "value": "Press the button labeled \"UH HUH\"."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "EXPERT: What is the display now?"}
+{"from": "SOLVER", "value": "The display now shows \"CEE\". The buttons are labeled as follows:\n- Top left: \"UH UH\"\n- Top right: \"YOU ARE\"\n- Middle left: \"WAIT\"\n- Middle right: \"FIRST\"\n- Bottom left: \"U\"\n- Bottom right: \"YOU'RE\"\n\nWhich button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the button at the bottom right (\"YOU'RE\") and use it to determine which button to press.\n\nPress the first button that appears in this list for \"YOU'RE\":\n- YOU\n- YOU'RE\n- UR\n- NEXT\n- UH UH\n- YOU ARE\n- YOUR\n- WHAT?\n- UH HUH\n- SURE\n- DONE\n- LIKE\n- HOLD\n\nSo, press the button labeled \"YOU\"."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

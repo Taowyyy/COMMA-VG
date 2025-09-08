@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "I see a puzzle interface with buttons labeled \"WHAT,\" \"U,\" \"BLANK,\" \"UR,\" \"UHHH,\" and \"YOUR.\" There is also a timer showing \"Time Left: 50:00\" and a serial number \"123456.\" The screen displays \"THEY ARE\" in green text. What should I do next?"}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"WHAT\" button. Then, using the label from step 1, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"WHAT\" from step 1, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Based on the label \"WHAT\" from step 1, push the first button that appears in its corresponding list."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

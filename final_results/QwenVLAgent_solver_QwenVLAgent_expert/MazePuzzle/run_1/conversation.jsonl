@@ -1,0 +1,18 @@
+{"from": "SOLVER", "value": "The puzzle consists of a grid with black and white tiles. There are four colored balls: green, blue, red, and yellow. The green ball is in the center, the blue ball is on the right side, the red ball is on the bottom left, and the yellow ball is on the bottom right. The goal is to move the balls to specific positions. The expert should guide me on how to move the balls to solve the puzzle."}
+{"from": "EXPERT", "value": "Understood. The green ball is in the center. Your task is to move the balls to the positions marked with the same color as the torus. Start by moving the blue ball to the right side. Then, move the red ball to the bottom left. Finally, move the yellow ball to the bottom right. Once all balls are in their correct positions, the puzzle is solved."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Great job! Now, move the red ball to the bottom left."}
+{"from": "SOLVER", "value": "move_left"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Excellent! Now, move the yellow ball to the bottom right."}
+{"from": "SOLVER", "value": "move_right"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Well done! The puzzle is now solved. The balls are in their correct positions, and the accepting position is marked with the green sphere. Press the circular button with the labyrinth to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The accepting position is marked with the green sphere. Press the circular button with the labyrinth to disarm the module."}
+{"from": "SOLVER", "value": "check_position"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "0.0"}

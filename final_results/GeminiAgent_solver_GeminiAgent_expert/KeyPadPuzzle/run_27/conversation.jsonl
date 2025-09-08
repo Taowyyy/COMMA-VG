@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a gray square with four white squares inside, arranged in a 2x2 grid. Each white square contains a unique symbol. The top left symbol looks like a stylized 'z' with a curved top. The top right symbol is a vertical line with a filled circle at the top. The bottom left symbol is a 'T' with a 'B' below it. The bottom right symbol is a 'C' with a small square inside. There is a circle in the top right corner of the gray square. Below the grid, there is text that says \"Time Left: 100:00\" and \"Serial Number: 123456\". I need to know which button to press.\n"}
+{"from": "EXPERT", "value": "Okay, the symbols on the keypad are: top left is a 'z' with a curved top, top right is a vertical line with a filled circle at the top, bottom left is a 'T' with a 'B' below it, and bottom right is a 'C' with a small square inside.\n\nThe column with all four of those symbols is the fourth column from the left. Press the buttons in the following order: the top symbol, then the second symbol, then the third symbol, and finally the bottom symbol.\n"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Okay, you have successfully disarmed the module.\n"}
+{"from": "SOLVER", "value": "press_top_left_button\npress_top_right_button\npress_bottom_left_button\npress_bottom_right_button\n"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.5"}

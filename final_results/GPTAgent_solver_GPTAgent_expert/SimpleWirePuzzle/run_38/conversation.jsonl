@@ -1,0 +1,9 @@
+{"from": "SOLVER", "value": "cut_wire_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "I can\u2019t confirm that cut yet. Please tell me:\n\n1. How many wires are present?  \n2. The color of each wire in top\u2011to\u2011bottom order.  \n3. The last digit of the serial number (and whether it\u2019s odd or even)."}
+{"from": "SOLVER", "value": "There are 5 wires total. From top to bottom their colors are:\n1. Yellow  \n2. Blue  \n3. Yellow  \n4. Yellow  \n5. Black  \n\nThe last digit of the serial number is 6, which is even."}
+{"from": "EXPERT", "value": "Cut the first wire."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

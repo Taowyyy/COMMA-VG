@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The display shows the word \"LED\" in green text. The six buttons below it are labeled as follows:\n- Top left: YOU\n- Top right: HOLD\n- Middle left: UH HUH\n- Middle right: LIKE\n- Bottom left: UR\n- Bottom right: BLANK\n\nEXPERT: What should I do next?"}
+{"from": "EXPERT", "value": "Read the label of the \"Middle Left\" button, which is \"UH HUH.\" Now, push the first button that appears in the list for \"UH HUH\": UH HUH, YOUR, YOU ARE, YOU, DONE, HOLD, UH UH, NEXT, SURE, LIKE, YOU'RE, UR, U, WHAT?"}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,16 @@
+{"from": "SOLVER", "value": "The puzzle is at stage 1, and there are four buttons labeled D, W, K, and L. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "At stage 1, the multiplier is 2. Calculate the value of each letter, multiply by 2, and find the modulo 26. Press the correct button."}
+{"from": "SOLVER", "value": "D = 3, W = 22, K = 10, L = 11. 3 * 2 = 6, 22 * 2 = 44, 10 * 2 = 20, 11 * 2 = 22. 6 % 26 = 6, 44 % 26 = 18, 20 % 26 = 20, 22 % 26 = 22. Press the top left button."}
+{"from": "EXPERT", "value": "Correct! Press the top left button."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Good job! You've completed stage 1. Move on to stage 2 and repeat the process."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "At stage 2, the multiplier is 3. Calculate the value of each letter, multiply by 3, and find the modulo 26. Press the correct button."}
+{"from": "SOLVER", "value": "D = 3, W = 22, K = 10, L = 11. 3 * 3 = 9, 22 * 3 = 66, 10 * 3 = 30, 11 * 3 = 33. 9 % 26 = 9, 66 % 26 = 6, 30 % 26 = 4, 33 % 26 = 7. Press the top right button."}
+{"from": "EXPERT", "value": "Correct! Press the top right button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

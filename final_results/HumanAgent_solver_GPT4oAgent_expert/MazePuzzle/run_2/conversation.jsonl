@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "I see a maze with 5 colored balls. The top left ball is green. The top right ball is blue. The bottom right ball is yellow. The bottom left ball is red. The center ball is bigger and red"}
+{"from": "EXPERT", "value": "The center ball is red, so navigate the mouse to the green sphere in the top left corner. Move the mouse carefully through the white squares, avoiding the dark walls. Once the mouse reaches the green sphere, press the circular button with the labyrinth to disarm the module."}
+{"from": "SOLVER", "value": "move_left\\nmove_left\\nmove_up\\nmove_up\\nmove_left\\nmove_left\\nmove_up\\nmove_up\\ncheck_position"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

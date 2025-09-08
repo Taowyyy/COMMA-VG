@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "I see a module with five wires running from left to right at a slight downward angle. From top to bottom the wire colors are:\n\n1. Blue  \n2. Black  \n3. Red  \n4. White  \n5. White  \n\nThe serial number on the bomb is 123456. Which wires should I cut?"}
+{"from": "EXPERT", "value": "Cut the first wire (the blue one)."}
+{"from": "SOLVER", "value": "cut_wire_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

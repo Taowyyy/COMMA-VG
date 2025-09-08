@@ -1,0 +1,30 @@
+{"from": "SOLVER", "value": "The image shows a maze with a yellow circle in the center. There are four other colored circles: green in the top left, blue in the top right, red in the bottom left, and yellow in the bottom right. There is also a gray circle slightly above and to the right of the yellow center circle. The maze is black and white, and the background is gray. There is a timer at the bottom that reads \"Time Left: 100:00\" and a serial number \"Serial Number: 123456\". There is also a gray circle in the top right corner outside of the maze. I'm not sure what the goal is, so I will ask the expert.\n"}
+{"from": "EXPERT", "value": "The goal is to navigate the gray sphere to the colored sphere that matches the torus color according to the table. Since the torus is yellow, the target sphere is yellow. Move the gray sphere to the bottom right yellow sphere and press the button.\n"}
+{"from": "SOLVER", "value": "move_down\nmove_right\nmove_right\nmove_down\nmove_down\nmove_left\nmove_left\nmove_down\nmove_right\nmove_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "Move down, right, right, down, down, left, left, down, right, right. Now press the button.\n"}
+{"from": "SOLVER", "value": "move_down\nmove_right\nmove_right\nmove_down\nmove_down\nmove_left\nmove_left\nmove_down\nmove_right\nmove_right\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You've already given the moves. Now press the button.\n"}
+{"from": "SOLVER", "value": "check_position\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "1.0"}

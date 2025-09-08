@@ -1,0 +1,15 @@
+{"from": "SOLVER", "value": "I see a display with the word \"SAYS\" and six buttons labeled \"NEXT,\" \"LIKE,\" \"FIRST,\" \"YOU'RE,\" \"WAIT,\" and \"RIGHT.\" The serial number is 135790. Which button should I press?"}
+{"from": "EXPERT", "value": "Read the label of the Bottom Right button."}
+{"from": "SOLVER", "value": "The label of the Bottom Right button is \"RIGHT.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YES.\""}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You should press the button labeled \"YES.\""}
+{"from": "SOLVER", "value": "I see a display with the word \"SAYS\" and six buttons labeled \"NEXT,\" \"LIKE,\" \"FIRST,\" \"YOU'RE,\" \"WAIT,\" and \"RIGHT.\" The serial number is 135790. The label of the Bottom Right button is \"RIGHT.\" What should I do next?"}
+{"from": "EXPERT", "value": "Press the button labeled \"YES.\""}
+{"from": "SOLVER", "value": "The label \"YES\" is not present among the buttons. Could you please provide further instructions?"}
+{"from": "EXPERT", "value": "EXPERT: My apologies. Press the first button that appears in this list: YES, NOTHING, READY, PRESS, NO, WAIT, WHAT, RIGHT, MIDDLE, LEFT, UHHH, BLANK, OKAY, FIRST."}
+{"from": "SOLVER", "value": "press_bottom_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has reached the maximum number of steps. Moving on to the next puzzle."}
+{"from": "ENVIRONMENT", "score": "None"}

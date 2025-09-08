@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "The image shows a puzzle interface with a blank screen, a timer, and a serial number. There are six buttons labeled \"MIDDLE,\" \"YES,\" \"LEFT,\" \"NO,\" \"PRESS,\" and \"DONE.\" The timer indicates 50 minutes and 0 seconds left, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Based on the display, read the label of the \"MIDDLE\" button."}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Using the label \"MIDDLE,\" push the first button that appears in its corresponding list: \"MIDDLE.\""}
+{"from": "SOLVER", "value": "press_middle_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have successfully completed the first step. Please proceed to the next step by reading the label of the \"YES\" button and following the instructions accordingly."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

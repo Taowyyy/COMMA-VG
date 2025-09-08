@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "The image shows a puzzle with four buttons, each containing a symbol. The symbols are in a non-Latin script, possibly Cyrillic. The buttons are arranged in a 2x2 grid. The top left button has a symbol that looks like a combination of a capital letter 'K' and a capital letter 'A'. The top right button has a symbol that resembles a capital letter 'B'. The bottom left button has a symbol that looks like a capital letter 'B'. The bottom right button has a symbol that resembles a capital letter 'K'. The time left is 50:00 and the serial number is 123456.\npress_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The correct column is the one with the symbols that match the keypad. Press the buttons in the order they appear from top to bottom within that column."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have pressed the top left button. Now, press the top right button, then the bottom left button, and finally the bottom right button."}
+{"from": "SOLVER", "value": "press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0.0"}

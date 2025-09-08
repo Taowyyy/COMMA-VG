@@ -1,0 +1,12 @@
+{"from": "SOLVER", "value": "I see a screen with a message \"YOU ARE\" and several buttons labeled \"SURE\", \"U\", \"DONE\", \"NEXT\", \"YES\", and \"UHHH\". There is also a timer showing \"Time Left: 50:00\" and a serial number \"123456\". I am not sure which button to press next."}
+{"from": "EXPERT", "value": "Based on the display, the SOLVER should read the label \"SURE\" from the list of buttons. Then, using the label \"SURE\", they should push the first button that appears in its corresponding list, which is \"SURE\"."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"SURE\" on the top left of the screen."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Press the button labeled \"SURE\" on the top left of the screen."}
+{"from": "SOLVER", "value": "press_top_left_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

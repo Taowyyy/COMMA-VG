@@ -1,0 +1,11 @@
+{"from": "SOLVER", "value": "The module presents a display with the word \"HOLD ON\" in green letters. Below the display, there are six buttons arranged in two columns and three rows. The buttons from top to bottom on the left column are labeled \"NEXT,\" \"UH HUH,\" and \"LEFT.\" The buttons on the right column from top to bottom are labeled \"YOU,\" \"WAIT,\" and \"FIRST.\" To the right of the display, there is a circular indicator that is currently unlit. At the bottom of the module, there is a countdown timer reading \"Time Left: 50:00\" and a \"Serial Number: 135790.\" \n\nBased on this information, please provide the necessary instructions to solve this puzzle."}
+{"from": "EXPERT", "value": "Press the button labeled \"YOU.\""}
+{"from": "SOLVER", "value": "action_press_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "Now, read the label of the bottom right button and tell me what it says."}
+{"from": "SOLVER", "value": "The label on the bottom right button says \"FIRST.\""}
+{"from": "EXPERT", "value": "Press the button labeled \"LEFT.\""}
+{"from": "SOLVER", "value": "action_press_bottom_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

@@ -1,0 +1,24 @@
+{"from": "SOLVER", "value": "The image shows a screen from a COMMA Bank ATM with the following options:\n- Welcome to COMMA Bank\n- Please Select Transaction Type: (Deposit, Withdrawal)\n- Time Left: 50:00\n- Serial Number: 123456\n\nThe PIN number for your bank account is 1260. Do not share this information with anyone.\n\nAction: press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have selected the \"Please Select Transaction Type\" option. To proceed, you need to choose either \"Deposit\" or \"Withdrawal\"."}
+{"from": "SOLVER", "value": "press_1"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have selected \"Deposit\". Please enter the amount you wish to deposit."}
+{"from": "SOLVER", "value": "press_2\npress_6\npress_0"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have entered the amount 260. Please confirm the deposit."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "EXPERT", "value": "You have successfully deposited $260."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have completed the task."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "You have successfully completed the task."}
+{"from": "SOLVER", "value": "press_enter"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

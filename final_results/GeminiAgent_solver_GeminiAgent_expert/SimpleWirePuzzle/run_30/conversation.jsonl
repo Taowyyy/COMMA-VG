@@ -1,0 +1,6 @@
+{"from": "SOLVER", "value": "The image shows a panel with six wires running diagonally from left to right. The wires are colored red, red, yellow, blue, yellow, and red from top to bottom. Each wire has a \"CUT\" label next to it. There is a circle in the top right corner. The time left is 100:00 and the serial number is 123456. I need to know which wires to cut.\n"}
+{"from": "EXPERT", "value": "The last digit of the serial number is even. There are multiple red wires. There are also multiple yellow wires. Cut the fourth wire.\n"}
+{"from": "SOLVER", "value": "cut_wire_4\n"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "Puzzle successfully finished, moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "None"}

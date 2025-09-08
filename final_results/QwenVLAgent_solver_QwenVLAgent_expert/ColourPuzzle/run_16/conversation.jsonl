@@ -1,0 +1,14 @@
+{"from": "SOLVER", "value": "The puzzle consists of a 4x4 grid of squares, each colored with one of the following colors: red, blue, green, yellow, pink, or purple. The goal is to solve the puzzle by clicking on the squares in a specific sequence. The time left is 50:00, and the serial number is 123456."}
+{"from": "EXPERT", "value": "Understood. Please describe the current state of the puzzle."}
+{"from": "SOLVER", "value": "The puzzle grid is partially filled with colors. The top row has red, blue, green, and yellow squares. The second row has pink, blue, green, and red squares. The third row has blue, pink, red, and purple squares. The fourth row is empty."}
+{"from": "EXPERT", "value": "Great. Since the top row has the fewest squares, start by pressing the red square."}
+{"from": "SOLVER", "value": "click_row_0_col_0"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The top row now has all white squares. Next, press the blue square in the second row."}
+{"from": "SOLVER", "value": "click_row_1_col_1"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "EXPERT", "value": "The second row now has all white squares. Press the green square in the third row."}
+{"from": "SOLVER", "value": "click_row_2_col_2"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "Solver has made 3 mistakes. Moving on to the next puzzle ..."}
+{"from": "ENVIRONMENT", "score": "0"}
