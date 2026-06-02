@@ -1,0 +1,130 @@
+{
+  "episode_id": "conservative_keypad_0000",
+  "baseline_name": "conservative",
+  "puzzle_name": "keypad",
+  "episode_index": 0,
+  "seed": 42,
+  "solver_model": "gpt-4o",
+  "expert_model": "gpt-4o",
+  "api_provider": "mock",
+  "timestamp": "2026-06-02T02:28:41.010172+00:00",
+  "success": false,
+  "final_score": 0.25,
+  "num_turns": 2,
+  "num_mistakes": 3,
+  "token_usage": {
+    "solver": {
+      "prompt_tokens": 180,
+      "completion_tokens": 60,
+      "total_tokens": 240
+    },
+    "expert": {
+      "prompt_tokens": 90,
+      "completion_tokens": 30,
+      "total_tokens": 120
+    },
+    "combined_total": 360
+  },
+  "puzzle_metadata": {
+    "seed": 42,
+    "grid_symbols_TL_TR_BL_BR": [
+      "=",
+      "#",
+      "}",
+      "\\"
+    ],
+    "n_columns": 4,
+    "correct_column_index": 1,
+    "correct_press_order_action_indices": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "correct_press_order_action_names": [
+      "press_bottom_right_button",
+      "press_top_left_button",
+      "press_bottom_left_button",
+      "press_top_right_button"
+    ],
+    "columns": [
+      [
+        "]",
+        "/",
+        "#",
+        "@"
+      ],
+      [
+        "\\",
+        "=",
+        "}",
+        "#"
+      ],
+      [
+        "+",
+        "?",
+        "}",
+        "A"
+      ],
+      [
+        "[",
+        "+",
+        "D",
+        "B"
+      ]
+    ]
+  },
+  "conversation": [
+    {
+      "from": "SOLVER",
+      "value": "There is a grid with four characters: A, $, %, &. Can you tell me the correct order to press?",
+      "turn": 0,
+      "image_path": "pilot_results_mock/conservative/episode_0000/images/turn_00.png",
+      "is_communication": true
+    },
+    {
+      "from": "EXPERT",
+      "value": "Press the buttons in this order:\npress_bottom_right_button\npress_top_right_button\npress_bottom_left_button\npress_top_left_button",
+      "turn": 0
+    },
+    {
+      "from": "SOLVER",
+      "value": "press_top_right_button\npress_bottom_right_button\npress_bottom_left_button\npress_top_left_button",
+      "turn": 1,
+      "image_path": "pilot_results_mock/conservative/episode_0000/images/turn_01.png",
+      "is_communication": false
+    },
+    {
+      "from": "ENVIRONMENT",
+      "value": "That action seems to have been a mistake.",
+      "turn": 1,
+      "action": "press_top_right_button",
+      "is_mistake": true
+    },
+    {
+      "from": "ENVIRONMENT",
+      "value": "The action was performed successfully.",
+      "turn": 1,
+      "action": "press_bottom_right_button",
+      "is_mistake": false
+    },
+    {
+      "from": "ENVIRONMENT",
+      "value": "That action seems to have been a mistake.",
+      "turn": 1,
+      "action": "press_bottom_left_button",
+      "is_mistake": true
+    },
+    {
+      "from": "ENVIRONMENT",
+      "value": "That action seems to have been a mistake.",
+      "turn": 1,
+      "action": "press_top_left_button",
+      "is_mistake": true
+    }
+  ],
+  "image_paths": [
+    "pilot_results_mock/conservative/episode_0000/images/turn_00.png",
+    "pilot_results_mock/conservative/episode_0000/images/turn_01.png"
+  ]
+}

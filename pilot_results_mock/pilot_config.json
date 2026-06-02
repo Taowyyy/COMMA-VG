@@ -1,0 +1,18 @@
+{
+  "baselines": [
+    "free_form",
+    "conservative"
+  ],
+  "puzzles": [
+    "keypad"
+  ],
+  "num_episodes": 3,
+  "base_seed": 42,
+  "solver_model": "gpt-4o",
+  "expert_model": "gpt-4o",
+  "api_provider": "mock",
+  "max_turns": 10,
+  "max_mistakes": 3,
+  "output_dir": "pilot_results_mock",
+  "save_images": true
+}

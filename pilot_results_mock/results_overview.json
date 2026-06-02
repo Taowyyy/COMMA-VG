@@ -1,0 +1,33 @@
+{
+  "config": {
+    "baselines": [
+      "free_form",
+      "conservative"
+    ],
+    "puzzles": [
+      "keypad"
+    ],
+    "num_episodes": 3,
+    "base_seed": 42,
+    "solver_model": "gpt-4o",
+    "expert_model": "gpt-4o",
+    "api_provider": "mock",
+    "max_turns": 10,
+    "max_mistakes": 3,
+    "output_dir": "pilot_results_mock",
+    "save_images": true
+  },
+  "results": {
+    "free_form/keypad": {
+      "success_count": 0,
+      "num_episodes": 3,
+      "success_rate": 0.0
+    },
+    "conservative/keypad": {
+      "success_count": 0,
+      "num_episodes": 3,
+      "success_rate": 0.0
+    }
+  },
+  "finished_at": "2026-06-02T02:28:41.120406+00:00"
+}

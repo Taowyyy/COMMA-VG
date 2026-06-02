@@ -1,0 +1,10 @@
+{"from": "SOLVER", "value": "There is a grid with four characters: A, $, %, &. Can you tell me the correct order to press?"}
+{"from": "EXPERT", "value": "Press the buttons in this order:\npress_bottom_right_button\npress_top_right_button\npress_bottom_left_button\npress_top_left_button"}
+{"from": "SOLVER", "value": "press_top_right_button\npress_bottom_right_button\npress_bottom_left_button\npress_top_left_button"}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "The action was performed successfully."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "SOLVER", "value": "press_top_left_button\npress_bottom_right_button\npress_bottom_left_button\npress_top_right_button"}
+{"from": "ENVIRONMENT", "value": "That action seems to have been a mistake."}
+{"from": "ENVIRONMENT", "score": "0.5"}

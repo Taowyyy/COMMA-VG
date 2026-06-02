@@ -1,0 +1,18 @@
+{
+  "_comment": "Example pilot config. Pass with --config to run_pilot_headless.py. All fields are optional; defaults live in pilot/pilot_config.py.",
+
+  "baselines": ["free_form", "conservative"],
+  "puzzles": ["keypad"],
+  "num_episodes": 30,
+  "base_seed": 42,
+
+  "solver_model": "gpt-4o",
+  "expert_model": "gpt-4o",
+  "api_provider": "openai",
+
+  "max_turns": 10,
+  "max_mistakes": 3,
+
+  "output_dir": "pilot_results",
+  "save_images": true
+}
