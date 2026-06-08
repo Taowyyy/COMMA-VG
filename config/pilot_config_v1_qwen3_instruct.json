@@ -1,0 +1,17 @@
+{
+    "output_dir": "/mnt/store/wtao7/results/comma_pilot/qwen3-vl-30b",
+
+    "puzzles": ["keypad"],
+    "baselines": ["original", "free_form", "conservative", "guided_action", "no_expert"],
+  
+    "solver_model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "expert_model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+  
+    "api_provider": "huggingface",
+  
+    "num_episodes": 30,
+    "base_seed": 42,
+    "max_turns": 10,
+    "max_mistakes": 3,
+    "save_images": true
+  }

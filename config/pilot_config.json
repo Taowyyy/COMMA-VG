@@ -1,0 +1,13 @@
+{
+  "baselines":    ["free_form","conservative","original"],
+  "puzzles":      ["keypad"],
+  "num_episodes": 30,
+  "base_seed":    42,
+  "solver_model": "Qwen/Qwen2-VL-7B-Instruct",
+  "expert_model": "Qwen/Qwen2-VL-7B-Instruct",
+  "api_provider": "huggingface",
+  "max_turns":    10,
+  "max_mistakes": 3,
+  "output_dir":   "pilot_results_qwen_7B",
+  "save_images":  true
+}

@@ -1,0 +1,18 @@
+{
+  "_comment": "Reproduces COMMA paper Table 1/3: Qwen2-VL-7B on KeypadPuzzle. Expected: ~25% PSR, ~6% SR (paper: 25±2.5%, 6±2.4%). Single baseline 'original' = exact COMMA Appendix D prompt.",
+
+  "baselines":     ["original"],
+  "puzzles":       ["keypad"],
+  "num_episodes":  30,
+  "base_seed":     42,
+
+  "solver_model":  "Qwen/Qwen2-VL-7B-Instruct",
+  "expert_model":  "Qwen/Qwen2-VL-7B-Instruct",
+  "api_provider":  "huggingface",
+
+  "max_turns":    10,
+  "max_mistakes":  3,
+
+  "output_dir":   "results_reproduce_qwen7b",
+  "save_images":   true
+}

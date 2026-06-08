@@ -72,10 +72,23 @@ def run_episode(
         + puzzle.get_manual()
     )
 
+    # Interpretation B of no_expert ablation:
+    # The single agent receives full information (image + manual + actions),
+    # isolating the effect of communication from the effect of having manual access.
+    # For all other baselines, solver_prompt is used unchanged (solver never sees manual).
+    if baseline_name == "no_expert":
+        solver_system_prompt = (
+            solver_prompt
+            + "\n\nHere is the puzzle manual you have access to:\n"
+            + puzzle.get_manual()
+        )
+    else:
+        solver_system_prompt = solver_prompt
+
     solver = SolverAgent(
         role="SOLVER",
         model=cfg.solver_model,
-        system_prompt=solver_prompt,
+        system_prompt=solver_system_prompt,
         provider=cfg.api_provider,
     )
     expert = ExpertAgent(
@@ -156,16 +169,21 @@ def run_episode(
                     break
         else:
             # 4b. Pure communication turn — get expert reply.
-            try:
-                expert_text = expert.respond()
-            except Exception as exc:
-                _append({"from": "ENVIRONMENT", "value": f"Expert call failed: {exc}",
-                         "turn": turn, "is_error": True})
-                break
+            # For the no_expert ablation, skip the expert entirely so the solver
+            # must reason from the image alone (single-agent baseline).
+            if baseline_name == "no_expert":
+                pass  # solver sees its own history but no expert reply
+            else:
+                try:
+                    expert_text = expert.respond()
+                except Exception as exc:
+                    _append({"from": "ENVIRONMENT", "value": f"Expert call failed: {exc}",
+                             "turn": turn, "is_error": True})
+                    break
 
-            _append({"from": "EXPERT", "value": expert_text, "turn": turn})
-            solver.conversation.append({"from": "EXPERT", "value": expert_text})
-            expert.conversation.append({"from": "EXPERT", "value": expert_text})
+                _append({"from": "EXPERT", "value": expert_text, "turn": turn})
+                solver.conversation.append({"from": "EXPERT", "value": expert_text})
+                expert.conversation.append({"from": "EXPERT", "value": expert_text})
 
         turn += 1
 
@@ -236,8 +254,8 @@ def run_pilot(cfg: PilotConfig):
             n_success = 0
             for ep_idx in range(cfg.num_episodes):
                 seed = cfg.base_seed + ep_idx
-                base_dir = os.path.join(cfg.output_dir, baseline_name,
-                                        f"episode_{ep_idx:04d}")
+                base_dir = os.path.join(cfg.output_dir, puzzle_name,
+                                        baseline_name, f"episode_{ep_idx:04d}")
                 img_dir = os.path.join(base_dir, "images")
                 os.makedirs(base_dir, exist_ok=True)
                 if cfg.save_images:
